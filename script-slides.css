@@ -346,3 +346,11 @@
 .pring .crashx{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.3) rotate(-8deg);opacity:0;font:900 110px Montserrat;color:var(--red);
   padding:4px 26px;border:8px solid var(--red);border-radius:18px;background:rgba(5,13,38,.85);transition:transform .5s cubic-bezier(.3,1.6,.5,1) .5s,opacity .3s .5s}
 .pring.crash .crashx{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-8deg)}
+/* dilemma: question sits in the flow under the banner */
+.dlm{gap:24px}
+.seesaw2{margin-top:80px;height:200px}
+.bigask{position:static;font-size:46px;margin-top:4px}
+.seesaw2{width:1340px}
+.seesaw2 .sl,.seesaw2 .sr{width:320px}
+.dlm .banner{font-size:34px;padding:24px 40px}
+.bigask{font-size:44px}
