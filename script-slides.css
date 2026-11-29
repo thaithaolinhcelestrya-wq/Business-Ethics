@@ -320,3 +320,29 @@
 .lphone .lmap i.me{background:var(--blue);color:#fff;width:52px;height:52px;margin:-26px 0 0 -26px;font-size:13px;line-height:52px}
 .lphone small{padding:10px 14px 16px;font:500 14px Inter;color:#8a96b4;text-align:center}
 .src.top{top:76px}
+
+/* Minsky: circular Ponzi loop that speeds up, then shatters */
+.pring{position:relative;width:520px;height:520px;margin:0 auto}
+.pring svg{position:absolute;inset:0;width:520px;height:520px;overflow:visible}
+.pring .sg{fill:none;stroke:var(--yellow);stroke-width:26;stroke-linecap:round;transform-box:fill-box;transform-origin:center;
+  transition:stroke .8s,transform 1.2s cubic-bezier(.5,0,.75,0) var(--dl),opacity 1s ease calc(var(--dl) + .5s)}
+.pring.p2 .sg{stroke:#ff8a3d}
+.pring.p2 svg{animation:ringpulse .9s ease-in-out infinite;transform-origin:center}
+@keyframes ringpulse{50%{transform:scale(1.05)}}
+.pring.crash svg{animation:none}
+.pring.crash .sg{stroke:var(--red);transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:.25}
+.pring .orb{position:absolute;inset:60px;animation:spin 6s linear infinite}
+.pring.p2 .orb{animation-duration:1.6s}
+.pring .orb i{position:absolute;left:50%;top:-30px;width:56px;height:56px;margin-left:-28px;border-radius:50%;background:var(--yellow);box-shadow:0 0 20px rgba(255,216,77,.7);
+  transform-origin:28px 230px;transition:opacity .4s}
+.pring .orb i::before{content:"$";display:block;text-align:center;font:900 30px/56px Montserrat;color:#5a4300}
+.pring .orb i:nth-child(2){transform:rotate(120deg)} .pring .orb i:nth-child(3){transform:rotate(240deg)}
+.pring .orb i.x{opacity:0;background:#ff8a3d}
+.pring .orb i.x:nth-child(4){transform:rotate(60deg)} .pring .orb i.x:nth-child(5){transform:rotate(180deg)} .pring .orb i.x:nth-child(6){transform:rotate(300deg)}
+.pring.p2 .orb i.x{opacity:1}
+.pring.crash .orb{animation:none;opacity:0;transition:opacity .4s}
+.pring .pc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;font:800 34px/1.2 Montserrat;color:#fff;transition:opacity .4s}
+.pring .c2{opacity:0;color:#ffb27d} .pring.p2 .c1{opacity:0} .pring.p2 .c2{opacity:1} .pring.crash .c2{opacity:0}
+.pring .crashx{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.3) rotate(-8deg);opacity:0;font:900 110px Montserrat;color:var(--red);
+  padding:4px 26px;border:8px solid var(--red);border-radius:18px;background:rgba(5,13,38,.85);transition:transform .5s cubic-bezier(.3,1.6,.5,1) .5s,opacity .3s .5s}
+.pring.crash .crashx{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-8deg)}
