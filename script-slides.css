@@ -292,3 +292,30 @@
 .reader .page.p2{transform:translateY(var(--p2,-200px))}
 .reader .page.p3{transform:translateY(var(--p3,-560px))}
 .reader .page{--p2:-560px;--p3:-880px}
+
+/* Minsky: upside-down tower of Ponzi debt that collapses */
+.ptower{position:relative;width:620px;height:520px;margin:0 auto}
+.ptower .pb{position:absolute;left:calc((620px - var(--w)) / 2);width:var(--w);height:66px;border-radius:12px;display:grid;place-items:center;
+  font:800 22px Montserrat;color:#fff;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.4);
+  transform:translateY(-320px);opacity:0;transition:transform .8s cubic-bezier(.3,1.4,.5,1) var(--d),opacity .4s var(--d)}
+.ptower .pb.shown{transform:none;opacity:1}
+.ptower .b1{bottom:30px;background:#2f6fd6} .ptower .b2{bottom:102px;background:#5a63d0}
+.ptower .b3{bottom:174px;background:#8a55c4} .ptower .b4{bottom:246px;background:#c2476f} .ptower .b5{bottom:318px;background:#e23b4f}
+.ptower .ground{position:absolute;left:60px;right:60px;bottom:22px;height:6px;border-radius:3px;background:rgba(255,255,255,.4)}
+.ptower.wob{animation:towerwob 1.6s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes towerwob{25%{transform:rotate(-2.5deg)}75%{transform:rotate(2.5deg)}}
+.ptower.crash{animation:none}
+.ptower.crash .pb.shown{transform:translate(var(--cx),var(--cy)) rotate(var(--cr));opacity:.35;transition:transform 1.1s cubic-bezier(.5,0,.75,0) calc(var(--d) / 3),opacity 1.2s ease .6s}
+.ptower .crashx{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%) scale(.3) rotate(-8deg);opacity:0;font:900 110px Montserrat;color:var(--red);
+  padding:4px 26px;border:8px solid var(--red);border-radius:18px;background:rgba(5,13,38,.85);transition:transform .5s cubic-bezier(.3,1.6,.5,1) .7s,opacity .3s .7s}
+.ptower.crash .crashx{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-8deg)}
+.minsky .ptower{overflow:visible}
+
+/* Loopt phone illustration */
+.lphone{width:250px;height:470px;border-radius:38px;background:#0b0f1c;border:9px solid #1f2637;box-shadow:0 30px 70px rgba(0,0,0,.55);overflow:hidden;display:flex;flex-direction:column}
+.lphone .lbar{padding:22px 18px 12px;font:900 30px Montserrat;color:#ffb020;letter-spacing:.02em}
+.lphone .lmap{position:relative;flex:1;margin:0 10px;border-radius:18px;
+  background:linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(160deg,#1d3a5f,#16304d)}
+.lphone .lmap i{position:absolute;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffb020;display:grid;place-items:center;font:900 16px/42px Montserrat;color:#3d2600;font-style:normal;text-align:center}
+.lphone .lmap i.me{background:var(--blue);color:#fff;width:52px;height:52px;margin:-26px 0 0 -26px;font-size:13px;line-height:52px}
+.lphone small{padding:10px 14px 16px;font:500 14px Inter;color:#8a96b4;text-align:center}
