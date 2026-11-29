@@ -23,7 +23,7 @@
 @keyframes wipein{to{transform:none}}
 
 /* lower third */
-.l3{position:absolute;left:70px;right:70px;bottom:120px;z-index:4}
+.tv .l3{position:absolute;left:70px;right:70px;bottom:120px;z-index:4}
 .l3tag{display:inline-block;padding:12px 26px;background:#c8102e;font:900 34px Montserrat;letter-spacing:.08em;transform:translateX(-120%);opacity:0}
 .l3main{padding:22px 34px;background:#fff;color:#0a1a45;font:900 72px/1.05 Montserrat;transform:scaleX(0);transform-origin:left}
 .l3main span{color:#c8102e}
