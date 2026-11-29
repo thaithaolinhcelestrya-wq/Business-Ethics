@@ -80,23 +80,6 @@
     return list.concat($$('.count', root));
   }
 
-  /* ---------- bubble pop sound (synthesised, no file) ---------- */
-  let actx = null;
-  function popSound() {
-    try {
-      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
-      const t = actx.currentTime;
-      const o = actx.createOscillator(), g = actx.createGain();
-      o.type = 'sine'; o.frequency.setValueAtTime(900, t); o.frequency.exponentialRampToValueAtTime(120, t + 0.12);
-      g.gain.setValueAtTime(0.5, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.16);
-      o.connect(g).connect(actx.destination); o.start(t); o.stop(t + 0.18);
-      const len = actx.sampleRate * 0.08, buf = actx.createBuffer(1, len, actx.sampleRate), d = buf.getChannelData(0);
-      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3);
-      const nz = actx.createBufferSource(), ng = actx.createGain();
-      nz.buffer = buf; ng.gain.value = 0.35; nz.connect(ng).connect(actx.destination); nz.start(t);
-    } catch (e) { /* audio not available */ }
-  }
-
   /* ---------- apply a step ---------- */
   function apply(s, n, entering) {
     s.dataset.at = n;
@@ -108,7 +91,6 @@
     $$('[data-on]', s).forEach(e => {
       const was = e.classList.contains('on'), on = e._on.has(n);
       e.classList.toggle('on', on);
-      if (on && !was && !entering && e.dataset.sound === 'pop') popSound();
     });
     $$('[data-k]', s).forEach(e => {
       const [x, y, sc = 1, op = 1] = latest(e._k, n);
@@ -121,6 +103,20 @@
       e.classList.remove(...e._call);
       let v = ''; for (const [k, val] of e._c) if (k <= n) v = val;
       if (v) e.classList.add(...v.split(' '));
+    });
+  }
+
+  /* ---------- section track (shown on every slide) ---------- */
+  const SECS = [['Opening', 'Khánh'], ['AI bubble', 'Hà'], ['OpenAI', 'Linh'], ['Stakeholders', 'Raine'],
+    ['Virtue ethics', 'Hà'], ['CSR', 'Linh'], ['Verdict', 'Linh · Raine · Ngọc']];
+  const track = document.getElementById('track');
+  track.innerHTML = SECS.map((s, k) => `<div class="tk" data-i="${k}"><i class="tf"></i><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+  function updTrack() {
+    const sec = +(slides[cur].dataset.sec || 0);
+    const inSec = slides.filter(s => +(s.dataset.sec || 0) === sec), pos = inSec.indexOf(slides[cur]);
+    track.querySelectorAll('.tk').forEach((el, k) => {
+      el.classList.toggle('done', k < sec); el.classList.toggle('cur', k === sec);
+      el.querySelector('.tf').style.width = k < sec ? '100%' : k === sec ? ((pos + 1) / inSec.length * 100) + '%' : '0%';
     });
   }
 
@@ -139,6 +135,7 @@
     document.getElementById('num').textContent = String(cur + 1).padStart(2, '0') + ' / ' + slides.length;
     document.getElementById('progress').style.width = ((cur + 1) / slides.length * 100) + '%';
     history.replaceState(null, '', '#' + (cur + 1));
+    updTrack();
   }
   function next() {
     const s = slides[cur];
