@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Bubble &amp; OpenAI — Who Carries the Risk? · Group 8</title>
+<meta name="description" content="Final case study presentation, MANA3021 Business Ethics, Group 8: the AI bubble, OpenAI's circular deals, stakeholders, Utilitarian and Kantian analysis, and six recommendations.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5'%3E%3Cstop offset='.55' stop-color='%2322d3ee' stop-opacity='.05'/%3E%3Cstop offset='.85' stop-color='%238b5cf6' stop-opacity='.5'/%3E%3Cstop offset='1' stop-color='%2314c27a'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='29' fill='url(%23g)' stroke='%2322d3ee' stroke-width='2'/%3E%3Ccircle cx='22' cy='20' r='5' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- shared SVG: icons + gradients -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="gIri" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7fd6ff" stop-opacity=".04"/>
+      <stop offset=".62" stop-color="#60a5fa" stop-opacity=".10"/>
+      <stop offset=".84" stop-color="#a78bfa" stop-opacity=".30"/>
+      <stop offset=".95" stop-color="#22d3ee" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3ee6a0" stop-opacity=".9"/>
+    </radialGradient>
+    <radialGradient id="gIri2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3ee6a0" stop-opacity=".08"/>
+      <stop offset=".8" stop-color="#3ee6a0" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#3ee6a0" stop-opacity=".95"/>
+    </radialGradient>
+    <linearGradient id="gGauge" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#3ee6a0"/><stop offset=".55" stop-color="#f59e0b"/><stop offset="1" stop-color="#ff4d6d"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M14 17h7v-7"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="6" rx="6" ry="2.6"/><path d="M3 6v4c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6V6"/><path d="M3 10v4c0 1.4 2.7 2.6 6 2.6"/><path d="M3 14v4c0 1.4 2.7 2.6 6 2.6"/><circle cx="17" cy="16" r="4.5"/><path d="M17 14v4"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.7 10v8M14.3 10v8M19 10v8"/><path d="M3 20h18"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M16 14.5h2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.3.2 4 1.8 4.5 4.5"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/></symbol>
+  <symbol id="i-gov" viewBox="0 0 24 24"><path d="M12 3v3"/><path d="M4 11h16"/><path d="M7 11a5 5 0 0 1 10 0"/><path d="M6 11v7M10 11v7M14 11v7M18 11v7"/><path d="M4 20h16"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3.2 3.7M6.6 6.6C4.2 8.1 3 12 3 12s4 6 9 6c1.6 0 3-.4 4.3-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9z"/><path d="M12 12v6a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0z"/><path d="M19 7l-3 7a3.5 3.5 0 0 0 6 0z"/><path d="M8 21h8"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 8h12l-1.5 12h-9z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2.4"/><path d="M9 4l1 4M13 3v5"/></symbol>
+  <symbol id="i-handshake" viewBox="0 0 24 24"><path d="M2 12l4-4 4 2 3-2 3 1 4-1 2 4"/><path d="M6 8l-4 4 6 6 2-1 2 2 2-1 2 1 4-5"/><path d="M10 13l2 2M12 11l3 3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-gavel" viewBox="0 0 24 24"><path d="M14.5 3.5l6 6"/><path d="M11 7l6 6"/><path d="M12.7 5.3l-5.4 5.4 6 6 5.4-5.4"/><path d="M10.3 13.7L3 21"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></symbol>
+</svg>
+
+<div id="progress"></div>
+
+<div id="stage" class="dark no-chrome">
+  <div class="bg bg-light"></div>
+  <div class="bg bg-dark"></div>
+  <canvas id="bubbles" width="1280" height="720"></canvas>
+
+  <nav id="topnav" aria-label="Sections">
+    <div class="tabs" id="tabs" style="display:flex;gap:4px"></div>
+    <div class="brand"><i></i>AI BUBBLE · GROUP 8</div>
+  </nav>
+
+<!-- ============ 1. TITLE ============ -->
+<section class="slide s-title dark" data-section="intro" data-chrome="none" data-title="Title">
+  <div class="tl">
+    <div class="kicker rise">MANA3021 Business Ethics · Final Case Study</div>
+    <h1 class="rise" style="--d:150">The AI Bubble <span class="l2">&amp; OpenAI</span></h1>
+    <div class="sub rise" style="--d:350"><span class="scramble" data-text="Who carries the risk?">Who carries the risk?</span></div>
+    <div class="team rise" style="--d:600">
+      <div class="g8">Group 8 · Section 1</div>
+      <ul>
+        <li>Thai Thao Linh</li><li>Duong Khanh Ha</li><li>Nguyen Quang Khanh</li><li>Pham Khanh Ngoc</li><li>Ethan Raine Montellano Abad</li>
+      </ul>
+    </div>
+  </div>
+  <div class="hero pop-in" style="--d:300">
+    <div class="sphere" id="heroSphere" title="Click me"></div>
+    <svg class="net" id="heroNet" viewBox="0 0 100 100"></svg>
+    <div class="in">
+      <small>promised in compute</small>
+      <strong>$1.4T</strong>
+      <div class="vs">vs <b>≈$20B</b> revenue a year</div>
+      <div class="vs" style="font-size:11.5px;opacity:.7;margin-top:4px">(stated Nov 2025)</div>
+    </div>
+    <div class="shadow"></div>
+  </div>
+  <div class="hint">Press <kbd>→</kbd> or <kbd>Space</kbd> to start · <kbd>F</kbd> fullscreen · <kbd>O</kbd> overview · <kbd>?</kbd> all shortcuts · click a bubble to pop it</div>
+  <div class="asof">Figures as of 27 Nov 2026 · OpenAI's figures are unaudited</div>
+</section>
+
+<!-- ============ 2. ROADMAP ============ -->
+<section class="slide" data-section="intro" data-title="Roadmap">
+  <div class="kicker">Roadmap</div>
+  <h2 class="ttl">Five steps through <em>one case</em></h2>
+  <div class="road">
+    <div class="chev rise" style="--d:100"><div class="n">01</div><div class="h">The bubble</div><div class="s">What it is, and where it already shows</div></div>
+    <div class="chev rise" style="--d:250"><div class="n">02</div><div class="h">OpenAI</div><div class="s">Promises, losses and circular deals</div></div>
+    <div class="chev rise" style="--d:400"><div class="n">03</div><div class="h">Stakeholders</div><div class="s">Who decides, and who pays?</div></div>
+    <div class="chev rise" style="--d:550"><div class="n">04</div><div class="h">Ethics</div><div class="s">Utilitarianism vs Kantian ethics</div></div>
+    <div class="chev rise" style="--d:700"><div class="n">05</div><div class="h">Verdict</div><div class="s">Six actions OpenAI must take</div></div>
+  </div>
+  <div class="corearg rise" style="--d:950">
+    <div class="ql">“</div>
+    <div>
+      <div class="cl">Our core argument</div>
+      <div class="ct">The people who carry OpenAI's risk <span class="hr">cannot see how large that risk is.</span></div>
+    </div>
+  </div>
+  <div class="method rise" style="--d:1150">
+    <span class="chip"><svg class="ic" style="width:15px;height:15px"><use href="#i-doc"/></svg>50 sources: Fed, IMF, BIS, CRS, company filings, press</span>
+    <span class="chip"><svg class="ic" style="width:15px;height:15px"><use href="#i-target"/></svg>Figures as of 27 November 2026</span>
+    <span class="chip"><svg class="ic" style="width:15px;height:15px"><use href="#i-alert"/></svg>OpenAI's numbers are unaudited (executives, leaks, press)</span>
+  </div>
+  <div class="teaser">
+    <div class="tz rise" style="--d:1300"><b class="count" data-to="1.4" data-dec="1" data-prefix="$" data-suffix="T" data-delay="1300">$1.4T</b><span>compute promised by OpenAI (Nov 2025)</span></div>
+    <div class="tz rise" style="--d:1400"><b class="count g" data-to="55.2" data-dec="1" data-suffix="%" data-delay="1400">55.2%</b><span>of AI-firm funding came from other AI firms</span></div>
+    <div class="tz rise" style="--d:1500"><b class="r">−38.5%</b><span>Korea's KOSPI value, Jun–Oct 2026</span></div>
+    <div class="tz rise" style="--d:1600"><b class="count a" data-to="87" data-suffix="%" data-delay="1600">87%</b><span>of Fed-surveyed experts see AI as a stability risk</span></div>
+  </div>
+  <div class="src">Bort (2025); Frost et al., BIS (2026); Money Today (2026); Axios (2026).</div>
+</section>
+
+<!-- ============ 3. SUMMARY ============ -->
+<section class="slide" data-section="intro" data-title="The case in one minute">
+  <div class="kicker">Executive summary</div>
+  <h2 class="ttl">The case in <em>one minute</em></h2>
+  <div class="sum">
+    <div class="card" data-step="1">
+      <span class="tag">1 · Promises ≫ revenue</span>
+      <div class="ico"><svg class="ic"><use href="#i-trend"/></svg></div>
+      <div class="vs"><span class="big">$1.4T</span><span>vs</span><span class="big g" style="font-size:34px">≈$20B</span></div>
+      <p>Compute commitments over <b>8 years</b> (Nov 2025), against yearly revenue of about <b>$20 billion</b> at the time.</p>
+      <p>Revenue has grown since — but so have losses.</p>
+      <div class="foot-line">Q3 2026: <b class="hb">$10B</b> revenue, <b class="hr">$10.9B</b> operating loss</div>
+    </div>
+    <div class="card gb" data-step="2">
+      <span class="tag g">2 · Circular money</span>
+      <div class="ico"><svg class="ic"><use href="#i-loop"/></svg></div>
+      <h3>Suppliers fund OpenAI — OpenAI buys from them</h3>
+      <p>Chip and cloud partners invest in OpenAI; OpenAI then spends that money with them. The CRS calls it <b class="hg">“circular financing”</b>.</p>
+      <p>Valuations stay high, but risk spreads to <b>partners, lenders, small investors</b> — possibly <b>taxpayers</b>.</p>
+      <div class="foot-line">Source of the label: Congressional Research Service</div>
+    </div>
+    <div class="card rb" data-step="3">
+      <span class="tag r">3 · Legal ≠ ethical</span>
+      <div class="ico"><svg class="ic"><use href="#i-scale"/></svg></div>
+      <h3>No law broken — but the risk is hidden</h3>
+      <p>We found <b>no evidence</b> OpenAI broke the law. As a private firm it need not publish audited accounts.</p>
+      <p>Our test: <b class="hb">Kantian ethics</b> (main) and <b class="hg">Utilitarianism</b> (scale of harm).</p>
+      <div class="foot-line">→ <b>6 recommendations</b>, starting with full disclosure before any IPO</div>
+    </div>
+  </div>
+  <div class="src">Bort (2025); Cohen (2026); CRS (2026a).</div>
+</section>
+
+<!-- ============ 4. WHAT IS A BUBBLE ============ -->
+<section class="slide" data-section="bubble" data-title="What is a bubble?">
+  <div class="kicker">Part 1 · The bubble</div>
+  <h2 class="ttl">A price that <em>outruns its profits</em></h2>
+  <div class="three">
+    <div class="card rise" style="--d:100">
+      <span class="tag">Definition</span>
+      <p class="defn">A bubble forms when an asset's price rises <span class="hb">far above what its future profits can justify.</span></p>
+      <p class="defn2">Prices keep rising mainly because buyers <b class="hg">expect them to keep rising</b>.</p>
+      <div class="bubble-mini"><div class="b"></div><div class="pr">price<br>vs<br>profits</div></div>
+      <p class="note" style="margin-top:18px">Brunnermeier &amp; Oehmke (2013)</p>
+    </div>
+    <div class="card rise" style="--d:250">
+      <span class="tag r">Dotcom bubble · 2000–2002</span>
+      <div class="defl">
+        <div class="col"><div class="ghost"></div><div class="bar"></div></div>
+        <div class="lbls">
+          <div><div class="d">Nasdaq Composite · Mar 2000</div><div class="v">5,048</div></div>
+          <div><div class="d">Oct 2002</div><div class="v count" data-from="5048" data-to="1139" data-delay="900" data-dur="2200">1,139</div></div>
+        </div>
+      </div>
+      <div class="drop"><span class="big r">−77%</span><span class="small muted">in two and a half years — most listed internet firms went out of business</span></div>
+      <p class="note" style="margin-top:6px">Britannica (n.d.)</p>
+    </div>
+    <div class="card gb rise" style="--d:400">
+      <span class="tag g">2008 lesson</span>
+      <p class="defn">Bubbles funded by <span class="hr">borrowed money</span> do the most damage.</p>
+      <div class="stat2"><div class="s"><b>17</b><span>countries</span></div><div class="s"><b>140</b><span>years of data</span></div></div>
+      <p style="font-size:14px;line-height:1.48">Credit-fuelled bubbles make a <b>financial crisis more likely</b>, and the recession after is <b>deeper and longer</b>.</p>
+      <div class="keyq">So for AI the key question is: <span class="hg">who holds the debt?</span></div>
+      <p class="note" style="margin-top:10px">Jordà, Schularick &amp; Taylor (2015)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. FOUR WARNING SIGNS ============ -->
+<section class="slide" data-section="bubble" data-title="Four warning signs">
+  <div class="kicker">Part 1 · The bubble</div>
+  <h2 class="ttl">Four <em>warning signs</em> today</h2>
+  <div class="signs">
+    <div class="card" data-step="1">
+      <div class="hd"><div class="num">1</div><h3>Spending races ahead of revenue</h3></div>
+      <div class="big">$725–735B</div>
+      <p>planned 2026 spending by the <b>4 largest US cloud firms</b> — roughly <b class="hb">5× 2023</b></p>
+      <div class="blocks"><i class="o" style="height:12px"></i><i style="height:60px"></i><span class="lb">2023 → 2026 (≈5×)</span></div>
+      <div class="extra">Gary Gensler (ex-SEC chair): total AI infrastructure spending of about <b>$800B a year</b>.</div>
+    </div>
+    <div class="card" data-step="2">
+      <div class="hd"><div class="num">2</div><h3>Value concentrated in a few firms</h3></div>
+      <div class="big count" data-to="51.5" data-dec="1" data-suffix="%">51.5%</div>
+      <p>of Korea's <b>KOSPI 200</b> was just two chipmakers, <b>Samsung + SK hynix</b>, by May 2026</p>
+      <div class="conc">
+        <div class="row">Jan<div class="track"><div class="fill" style="--w:39%"></div></div><b>39%</b></div>
+        <div class="row">May<div class="track"><div class="fill hot" style="--w:51.5%"></div></div><b>51.5%</b></div>
+      </div>
+      <div class="extra">Up from 39% at the start of 2026.</div>
+    </div>
+    <div class="card" data-step="3">
+      <div class="hd"><div class="num">3</div><h3>Debt is rising</h3></div>
+      <div class="big"><span class="count" data-to="680" data-prefix="$" data-suffix="B">$680B</span>+</div>
+      <p>of debt linked to advanced computing <b>issued by Oct 2026</b></p>
+      <div class="loopic"><svg viewBox="0 0 24 24" class="ic" style="animation:none;color:var(--red)"><use href="#i-coins"/></svg></div>
+      <div class="extra">More than <b class="hr">$1.1 trillion</b> of this kind of public debt is now outstanding.</div>
+    </div>
+    <div class="card gb" data-step="4">
+      <div class="hd"><div class="num" style="background:linear-gradient(135deg,#0b8f7a,var(--green))">4</div><h3>The money goes round in a circle</h3></div>
+      <div class="big g count" data-to="55.2" data-dec="1" data-suffix="%">55.2%</div>
+      <p>of money invested in <b>1,246 AI firms</b> (2021–25) came from <b>other AI firms</b></p>
+      <div class="loopic"><svg viewBox="0 0 24 24" class="ic"><use href="#i-loop"/></svg></div>
+      <div class="extra"><b class="hg">46.4%</b> of AI-to-AI deal value involved firms that also <b>supply each other</b> (BIS).</div>
+    </div>
+  </div>
+  <div class="src">Yahoo Finance (2026); CFA Institute (2026); Contreras (2026); Asia Economy (2026); Federal Reserve (2026); Frost et al., BIS (2026).</div>
+</section>
+
+<!-- ============ 6. WHERE IT SHOWS ============ -->
+<section class="slide dark" data-section="bubble" data-title="Where the bubble shows up">
+  <div class="kicker">Part 1 · The bubble</div>
+  <h2 class="ttl">Asia fell first — <em>and hardest</em></h2>
+  <div class="mk">
+    <div class="dd">
+      <div class="dd-row"><div class="dd-lab"><b>Korea · KOSPI</b><span>market value, 22 Jun – 15 Oct 2026</span></div><div class="dd-track"><div class="dd-bar" style="--w:38.5;--d:200"></div></div><div class="dd-val">−38.5%</div></div>
+      <div class="dd-note">after <b>+76%</b> in 2025 · Samsung + SK hynix ≈ <b>70%</b> of the fall</div>
+      <div class="dd-row"><div class="dd-lab"><b>China · STAR 50</b><span>early-July peak → late Oct 2026</span></div><div class="dd-track"><div class="dd-bar" style="--w:40;--d:400"></div></div><div class="dd-val">≈−40%</div></div>
+      <div class="dd-note">≈ <b>$480B</b> wiped out · peak valuation ≈ <b>250×</b> earnings (Nasdaq 100 ≈ 30×)</div>
+      <div class="dd-row"><div class="dd-lab"><b>US · Chip stocks (SOX)</b><span>late June → early Aug 2026</span></div><div class="dd-track"><div class="dd-bar" style="--w:24;--d:600"></div></div><div class="dd-val">≈−24%</div></div>
+      <div class="dd-note">while healthcare and financial stocks went up</div>
+      <div class="dd-row"><div class="dd-lab"><b>US · S&amp;P 500</b><span>below its record, 17 Nov 2026</span></div><div class="dd-track"><div class="dd-bar" style="--w:6;--d:800"></div></div><div class="dd-val">≈−6%</div></div>
+      <div class="dd-note">5 Nov: <b>−4.4%</b> in one day, the worst since April 2025</div>
+      <div class="dd-sep"></div>
+      <div class="dd-row"><div class="dd-lab"><b style="color:rgba(214,226,255,.75)">Benchmark · Nasdaq</b><span>dotcom crash, 2000 – 2002</span></div><div class="dd-track"><div class="dd-bar ghost" style="--w:77;--d:1000"></div></div><div class="dd-val gh">−77%</div></div>
+    </div>
+    <div>
+      <div class="card gauge">
+        <span class="tag r">Federal Reserve survey</span>
+        <svg viewBox="0 0 240 132">
+          <path class="arc-bg" d="M20 120 A100 100 0 0 1 220 120" fill="none" stroke-width="16" stroke-linecap="round"/>
+          <path class="arc" d="M20 120 A100 100 0 0 1 220 120" fill="none" stroke-width="16" stroke-linecap="round"/>
+          <line x1="120" y1="12" x2="120" y2="30" stroke="#ffc65c" stroke-width="2.5"/>
+          <text x="120" y="8" fill="#ffc65c" font-size="9" font-weight="700" text-anchor="middle" font-family="Inter">50% six months earlier</text>
+          <g class="needle"><line x1="120" y1="120" x2="120" y2="42" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="120" cy="120" r="7" fill="#fff"/></g>
+        </svg>
+        <div class="g-num"><span class="count" data-from="50" data-to="87" data-suffix="%" data-delay="500" data-dur="2000">87%</span></div>
+        <div class="g-lbl">of market experts now call AI a <b>risk to financial stability</b></div>
+      </div>
+      <div class="card why" data-step="1">
+        <span class="tag">Why has the US fallen less? (unproven)</span>
+        <ul>
+          <li>US shares are <b>cheaper vs profits</b> (≈30× vs ≈250× at STAR 50's peak)</li>
+          <li>Big US firms paid with <b>their own cash</b> — though they now borrow more</li>
+          <li>IMF stress test: US banks <b>broadly able to absorb losses</b></li>
+        </ul>
+        <p class="note" style="margin-top:6px">But a correction can still become a crash: the Nasdaq took 2.5 years to lose 77%.</p>
+      </div>
+    </div>
+  </div>
+  <div class="src">The Korea Times (2026); Money Today (2026); Caixin (2026); Reuters via Business Day (2026); LA Business Journal (2026); AP (2026a); Britannica (n.d.); Axios (2026); Yahoo Finance (2026); IMF (2026).</div>
+</section>
+
+<!-- ============ 7. WHY A BURST HURTS ============ -->
+<section class="slide" data-section="bubble" data-title="Why a burst hurts">
+  <div class="kicker">Part 1 · The bubble</div>
+  <h2 class="ttl">If it bursts: <em>four ways</em> the damage spreads</h2>
+  <div class="chan">
+    <div class="ch rise" style="--d:100"><svg class="ic"><use href="#i-wallet"/></svg><h4>People feel poorer</h4><p>Falling prices make households and firms spend less.</p></div>
+    <div class="ch rise" style="--d:250"><svg class="ic"><use href="#i-server"/></svg><h4>Wasted capacity</h4><p>Money sunk into data centres and chips nobody needs.</p></div>
+    <div class="ch rise" style="--d:400"><svg class="ic"><use href="#i-down"/></svg><h4>Investor losses</h4><p>Including pension funds and ordinary savers.</p></div>
+    <div class="ch worst rise" style="--d:550"><span class="flag">Most damaging</span><svg class="ic"><use href="#i-bank"/></svg><h4>Banks stop lending</h4><p>If banks hold the debt, they cut lending to everyone else.</p></div>
+  </div>
+  <div class="vis">
+    <div class="card rb" data-step="1">
+      <span class="tag r">Already visible</span>
+      <div class="big r" style="font-size:52px;margin-top:14px">≈$1T</div>
+      <p style="font-size:14px;line-height:1.48;margin-top:10px">exposure of the <b>largest US banks</b> to big tech, data-centre builders, private lenders and utilities.</p>
+      <p class="note" style="margin-top:10px">Federal Reserve (2026)</p>
+    </div>
+    <div class="card" data-step="2">
+      <span class="tag">The weakest link: “neoclouds”</span>
+      <p style="font-size:13.5px;line-height:1.45;margin-top:6px">Smaller firms that <b>borrow heavily</b> to buy AI chips, then rent the computing power to AI developers.</p>
+      <div class="flow">
+        <div class="st">Borrow heavily</div><span class="ar">→</span>
+        <div class="st">Buy AI chips</div><span class="ar">→</span>
+        <div class="st">Rent compute to AI firms</div><span class="ar">→</span>
+        <div class="st bad">AI firms cut spending: customers gone, loans stay</div>
+      </div>
+      <p style="font-size:13.5px;margin-top:12px">Gensler: big tech should survive — but he expects <b class="hr">some neoclouds to go bankrupt</b>.</p>
+    </div>
+    <div class="card" data-step="3">
+      <span class="tag a">Households too</span>
+      <div style="display:flex;align-items:center;gap:10px;margin-top:10px"><svg class="ic" style="width:34px;height:34px;color:var(--amber)"><use href="#i-bolt"/></svg><span class="big" style="font-size:36px;color:#b86e00">&gt;2×</span></div>
+      <p style="font-size:13.5px;line-height:1.45;margin-top:8px">IEA: data-centre electricity demand will <b>more than double by 2030</b>.</p>
+      <p class="note" style="margin-top:8px">Some estimates link data centres to higher power bills; the US Energy Secretary disputes this.</p>
+    </div>
+  </div>
+  <div class="src">Jordà et al. (2015); Federal Reserve (2026); Contreras (2026); AP (2026b).</div>
+</section>
+
+<!-- ============ 8. DEBATE ============ -->
+<section class="slide" data-section="bubble" data-title="Is it really a bubble?">
+  <div class="kicker">Part 1 · The bubble</div>
+  <h2 class="ttl">Is it really a bubble? <em>Both sides</em></h2>
+  <div class="debate">
+    <div class="side pro rise" style="--d:100">
+      <h3><svg class="ic"><use href="#i-trend"/></svg>“Not so fast”</h3>
+      <div class="bigstat"><span class="big g">+103%</span><span>Nvidia's revenue growth in its latest quarter</span></div>
+      <ul>
+        <li><svg class="ic"><use href="#i-check"/></svg><span>The IMF notes the <b>core AI companies have made profits</b> so far.</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Economist Ed Yardeni calls it <span class="qt">“a self-correcting bubble”</span>.</span></li>
+      </ul>
+    </div>
+    <div class="vsdot rise" style="--d:300"><span>VS</span></div>
+    <div class="side con rise" style="--d:450">
+      <h3><svg class="ic"><use href="#i-alert"/></svg>“But a fall would be amplified”</h3>
+      <p style="font-size:15px;line-height:1.5;margin-bottom:12px">The IMF warns a fall in AI stocks would be made worse by three things:</p>
+      <div class="amp">
+        <div><svg class="ic"><use href="#i-coins"/></svg><b>High debt</b></div>
+        <div><svg class="ic"><use href="#i-layers"/></svg><b>Risk concentrated in a few firms</b></div>
+        <div><svg class="ic"><use href="#i-loop"/></svg><b>Circular financing</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="banner" data-step="1" style="margin-top:24px">
+    <svg class="ic"><use href="#i-target"/></svg>
+    <span>OpenAI is a <b>clear example of all three</b> amplifiers — which is why the rest of our case focuses on it.</span>
+    <span class="arrows" style="margin-left:auto"><i></i><i></i><i></i></span>
+  </div>
+  <div class="src">MPA (2026); IMF (2026).</div>
+</section>
+
+<!-- ============ 9. MEET OPENAI ============ -->
+<section class="slide" data-section="openai" data-title="Meet OpenAI">
+  <div class="kicker">Part 2 · OpenAI at the centre</div>
+  <h2 class="ttl">From non-profit lab to a <em>$1.25 trillion</em> company</h2>
+  <div class="tline">
+    <div class="tl-i rise" style="--d:100"><div class="y">2015</div><p>Starts as a <b>non-profit research lab</b>.</p></div>
+    <div class="tl-i rise" style="--d:250"><div class="y">May 2019</div><p>Before ChatGPT: Altman says there are <b>“no current plans to make revenue”</b>.</p></div>
+    <div class="tl-i rise" style="--d:400"><div class="y">Today</div><p>A <b>for-profit company</b>, still controlled by a non-profit; maker of ChatGPT.</p></div>
+    <div class="tl-i rise" style="--d:550"><div class="y">Nov 2026</div><p>Valued at about <b class="hg">$1.25 trillion</b>.</p></div>
+  </div>
+  <div class="oa">
+    <div class="card val rise" style="--d:700">
+      <span class="tag">Valuation · Nov 2026</span>
+      <div class="big"><span class="count" data-to="1.25" data-dec="2" data-prefix="$" data-suffix="T">$1.25T</span></div>
+      <p style="font-size:14px;margin-top:14px;line-height:1.45">Still a <b>private company</b>: its value is set in private funding deals, not on a stock market.</p>
+      <p class="note" style="margin-top:8px">Cohen (2026)</p>
+    </div>
+    <div class="card rise" style="--d:850">
+      <span class="tag">Biggest shareholder</span>
+      <div class="donut">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#e0e8f8" stroke-width="14"/><circle class="seg" cx="60" cy="60" r="50" fill="none" stroke="#1d4ed8" stroke-width="14" stroke-linecap="round"/></svg>
+        <div><div class="big" style="font-size:34px">≈24%</div><p class="small muted">owned by<br><b style="color:var(--navy2)">Microsoft</b></p></div>
+      </div>
+      <p class="note" style="margin-top:8px">24/7 Wall St (2026)</p>
+    </div>
+    <div class="card gb rise" style="--d:1000">
+      <span class="tag g">Making money was not the first priority</span>
+      <div class="quote" style="margin-top:6px">
+        <div class="qm">“</div>
+        <div>
+          <div class="qt">no current plans to make revenue</div>
+          <div class="who">Sam Altman, <b>May 2019</b> — plus a “soft promise” to ask its future AI how to earn investors a return (Loizos, 2019)</div>
+        </div>
+      </div>
+      <p style="font-size:14px;margin-top:12px"><b>The products changed a lot. The gap between plans and income did not.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. PROMISE vs REVENUE ============ -->
+<section class="slide dark" data-section="openai" data-title="Promises vs revenue">
+  <div class="kicker">Part 2 · OpenAI at the centre</div>
+  <h2 class="ttl">The promise is about <em>70×</em> the revenue</h2>
+  <div class="pv">
+    <div class="pv-vis">
+      <svg viewBox="0 0 600 520">
+        <g class="bigc"><circle cx="240" cy="250" r="210" fill="url(#gIri)" stroke="rgba(160,220,255,.55)" stroke-width="1.5"/>
+          <ellipse cx="170" cy="140" rx="42" ry="18" fill="rgba(255,255,255,.18)" transform="rotate(-30 170 140)"/><circle cx="148" cy="160" r="6" fill="rgba(255,255,255,.75)"/></g>
+        <g class="smc"><circle cx="520" cy="400" r="25.1" fill="url(#gIri2)" stroke="#3ee6a0" stroke-width="1.5"/><circle cx="512" cy="392" r="3" fill="#fff"/></g>
+        <path d="M455 330 Q500 345 505 372" fill="none" stroke="rgba(214,226,255,.35)" stroke-width="1.5" stroke-dasharray="4 4"/>
+      </svg>
+      <div class="lbl l1"><span>compute commitments, 8 years</span><b>$1.4T</b><span>stated November 2025</span></div>
+      <div class="lbl l2"><b>≈$20B</b><span>revenue a year (Nov 2025)</span></div>
+      <div class="ratio"><b>70×</b><span>$1.4T ÷ $20B<br>(our calculation)</span><span class="cap2">circle areas drawn to scale</span></div>
+    </div>
+    <div class="pv-side">
+      <div class="card" data-step="1">
+        <span class="tag g">Even at today's faster pace</span>
+        <div class="calc"><span>$1.4T</span><span class="op">÷</span><span>($10B × 4 quarters)</span><span class="op">≈</span><span class="eq">35 years</span></div>
+        <p>At the Q3 2026 pace of $10B a quarter, the commitments equal about <b>35 years of revenue</b> (our calculation).</p>
+      </div>
+      <div class="card rb" data-step="2">
+        <span class="tag r">HSBC's optimistic case</span>
+        <p style="margin-top:6px">Even if OpenAI reaches <b>3 billion users by 2030</b>, it would still be about</p>
+        <div class="big r" style="margin:10px 0 6px">$207B short</div>
+        <p class="note">of the money it needs.</p>
+      </div>
+      <p class="note" style="margin-top:-6px">Note: estimates of OpenAI's total commitments range from $1.0T (The Decoder, 2025) to $1.4T (Bort, 2025).</p>
+    </div>
+  </div>
+  <div class="src">Bort (2025); Cohen (2026); Fortune (2025); The Decoder (2025). OpenAI's figures are unaudited.</div>
+</section>
+
+<!-- ============ 11. REVENUE vs LOSS ============ -->
+<section class="slide" data-section="openai" data-title="Revenue vs losses">
+  <div class="kicker">Part 2 · OpenAI at the centre</div>
+  <h2 class="ttl">Losses are still <em>bigger than revenue</em></h2>
+  <div class="rl">
+    <div class="card solid chart">
+      <span class="tag">Revenue vs operating loss ($ billions)</span>
+      <div class="legend"><span><i style="background:var(--blue)"></i>Revenue</span><span><i style="background:var(--red)"></i>Operating loss</span></div>
+      <div class="bars">
+        <div class="grp"><div class="pair"><div class="bar rev" style="--h:144px;--d:200"><span>13.1</span></div><div class="bar loss" style="--h:230px;--d:350"><span>20.9</span></div></div><div class="gl">2025 · full year</div></div>
+        <div class="vsep"><span class="a">Annual</span><span class="b">Quarterly</span></div>
+        <div class="grp"><div class="pair"><div class="bar rev" style="--h:74px;--d:600"><span>6.7</span></div><div class="bar loss" style="--h:111px;--d:750"><span>10.1</span></div></div><div class="gl">Q2 2026</div></div>
+        <div class="grp"><div class="pair"><div class="bar rev" style="--h:110px;--d:1000"><span>10.0</span></div><div class="bar loss" style="--h:120px;--d:1150"><span>10.9</span></div></div><div class="gl">Q3 2026</div></div>
+      </div>
+      <p class="note">Unaudited: 2025 from leaked accounts; 2026 quarters from documents reviewed by the WSJ. Don't compare the annual bar with quarterly bars.</p>
+    </div>
+    <div class="rl-side">
+      <div class="card gb rise" style="--d:500">
+        <span class="tag g">To be fair: it is improving</span>
+        <div class="margin"><span class="big r">−150%</span><span class="to">→</span><span class="big g">−109%</span></div>
+        <p class="small muted">operating margin, Q2 → Q3 2026</p>
+        <div class="coin"><div class="c">$1.09</div><span>Still lost about <b>$1.09 for every $1</b> it earned in Q3 2026.</span></div>
+      </div>
+      <div class="card" data-step="1">
+        <span class="tag">Losses this big are not unavoidable</span>
+        <p style="font-size:13.5px;margin-top:4px">Rival <b>Anthropic</b>, same quarter (reported):</p>
+        <div class="cmp">
+          <div class="x"><b class="hb">≈$17B</b><span>revenue</span></div>
+          <div class="x"><b class="hg">$567M</b><span>operating loss</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Tolomia (2026); Cohen (2026); AI Business Weekly (2026).</div>
+</section>
+
+<!-- ============ 12. CIRCULAR DEALS ============ -->
+<section class="slide dark" data-section="openai" data-title="Circular deals">
+  <div class="kicker">Part 2 · OpenAI at the centre</div>
+  <h2 class="ttl" style="margin-bottom:6px">Circular deals: <em>the money goes round</em></h2>
+  <p class="muted" style="font-size:14px;margin-bottom:6px"><svg class="ic" style="width:16px;height:16px;vertical-align:-3px;color:#ffd166"><use href="#i-cup"/></svg> Like giving a friend <b style="color:#ffd166">$10,000</b> to spend at your lemonade stand — then reporting $10,000 of “sales”. The money was yours to begin with.</p>
+  <div class="circ">
+    <div class="net-wrap" id="netWrap">
+      <div class="net-legend"><span><i style="background:var(--neon)"></i>money, shares or guarantees into OpenAI</span><span><i style="background:var(--ice)"></i>OpenAI's spending flowing back</span><span style="opacity:.7">click a company</span></div>
+    </div>
+    <div class="circ-side">
+      <div class="card deals" id="dealList" style="padding:20px 16px 10px">
+        <span class="tag g">The main deals</span>
+      </div>
+      <div class="card wl" data-step="1">
+        <span class="tag r">Who wins, who loses?</span>
+        <div class="row"><span class="pill up">IF IT WORKS</span><span>OpenAI keeps <b>most of the gains</b>.</span></div>
+        <div class="row"><span class="pill down">IF IT FAILS</span><span><b>Partners, their lenders and shareholders</b> lose first. OpenAI rents its compute and leaves the borrowing to partners.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Nvidia &amp; OpenAI (2025); The Register (2025b); Fast Company (2026); CRS (2026a); 24/7 Wall St (2026); MarketWatch (2025).</div>
+</section>
+
+<!-- ============ 13. PAPER GAINS & DISCLOSURE ============ -->
+<section class="slide" data-section="openai" data-title="Paper gains, missing numbers">
+  <div class="kicker">Part 2 · OpenAI at the centre</div>
+  <h2 class="ttl">Profits on paper, <em>numbers in the dark</em></h2>
+  <div class="pg">
+    <div class="cyc rise" style="--d:100">
+      <div class="ring"></div>
+      <div class="mid"><b>ASU 2016-01</b><span>US accounting rule (in force since 2018)</span></div>
+      <div class="st s1"><i>1</i>OpenAI raises money at a <b>higher valuation</b>.</div>
+      <div class="st s2"><i>2</i>Existing investors <b>mark up</b> the value of their stakes.</div>
+      <div class="st s3 w"><i>3</i>The mark-up is <b>reported as profit</b> — no cash has changed hands.</div>
+      <div class="st s4 w"><i>4</i>Part of that higher price may have been paid by the <b>same tech firms</b>.</div>
+      <span class="ca a1">→</span><span class="ca a2">↓</span><span class="ca a3">←</span><span class="ca a4">↑</span>
+    </div>
+    <div>
+      <div class="card knows rise" style="--d:300">
+        <span class="tag">What the public knows came indirectly</span>
+        <ul>
+          <li><span class="d">The rule</span><span>Listed firms publish <b>audited results every quarter</b>. OpenAI is private, so it does not have to.</span></li>
+          <li><span class="d">Oct 2025</span><span>Microsoft's filings suggest OpenAI lost <b class="hr">$11.5B or more</b> in a single quarter.</span></li>
+          <li><span class="d">2025 results</span><span>Full-year figures came from <b>leaked documents</b>, not from OpenAI.</span></li>
+          <li><span class="d">8 Jun 2026</span><span>Confidential draft <b>S-1</b> (listing document) sent to the SEC; timing undecided.</span></li>
+          <li><span class="d">Jun 2026</span><span>NYT: wait until 2027 for a <b>$1T valuation</b>, or list sooner and lower. Altman reportedly called a lower value a “non-starter”.</span></li>
+        </ul>
+      </div>
+      <div class="fair" data-step="1"><svg class="ic"><use href="#i-scale"/></svg><span><b>To be fair:</b> filing a confidential draft is normal — Anthropic did the same. Our sources show the public <b>lacks information</b>; they do not prove OpenAI hid anything it was legally required to publish.</span></div>
+    </div>
+  </div>
+  <div class="src">The Register (2025a); Tolomia (2026); OpenAI (2026); Business Standard (2026); Al Jazeera (2026).</div>
+</section>
+
+<!-- ============ 14. SAID vs DID ============ -->
+<section class="slide dark" data-section="openai" data-title="What OpenAI said and did">
+  <div class="kicker">Part 2 · OpenAI at the centre</div>
+  <h2 class="ttl" style="margin-bottom:0">What OpenAI <em>said</em> — and what it <em>did</em></h2>
+  <div class="zz">
+    <div class="axis"></div>
+    <div class="ev up rise" style="left:0;--d:200"><span class="dt">Aug 2025</span><div class="bx"><span class="s">Altman: investors are “overexcited” about AI.</span><span class="d">Yet OpenAI kept signing bigger deals.</span><span class="c">NBC News (2025)</span></div><div class="pin"></div></div>
+    <div class="ev dn rise" style="left:196px;--d:350"><span class="dt">Nov 2025</span><div class="bx"><span class="s">CFO Sarah Friar floats a federal “backstop” for its loans.</span><span class="d">Taken back; Altman: no taxpayer bailouts for bad decisions.</span><span class="c">TechCrunch (2025)</span></div><div class="pin"></div></div>
+    <div class="ev up rise" style="left:392px;--d:500"><span class="dt">Apr 2026</span><div class="bx"><span class="s">WSJ: the CFO privately warned OpenAI might not afford its compute contracts.</span><span class="d">In public, she and Altman called the report “ridiculous”.</span><span class="c">Fortune (2026)</span></div><div class="pin"></div></div>
+    <div class="ev dn rise" style="left:588px;--d:650"><span class="dt">May 2026</span><div class="bx"><span class="s">Court filing: Altman holds &gt;$2B in firms that did business with OpenAI, incl. $1.7B in Helion.</span><span class="d">He says he stayed out; House Oversight asks for documents.</span><span class="c">The Star (2026); House Oversight (2026)</span></div><div class="pin"></div></div>
+    <div class="ev up rise" style="left:784px;--d:800"><span class="dt">May 2026</span><div class="bx"><span class="s">Musk's lawsuit against OpenAI fails.</span><span class="d">Because it was filed too late — not a ruling that OpenAI did nothing wrong.</span><span class="c">PBS (2026)</span></div><div class="pin"></div></div>
+    <div class="ev dn rise" style="left:980px;--d:950"><span class="dt">8 Jun 2026</span><div class="bx"><span class="s">Confidential S-1 sent to the SEC.</span><span class="d">The public still has no audited OpenAI accounts.</span><span class="c">OpenAI (2026)</span></div><div class="pin"></div></div>
+  </div>
+</section>
+
+<!-- ============ 15. CONTROL DILEMMA ============ -->
+<section class="slide" data-section="openai" data-title="The dilemma of control">
+  <div class="kicker">Part 2 · OpenAI at the centre</div>
+  <h2 class="ttl">The dilemma of <em>controlling a bubble</em></h2>
+  <div class="dl">
+    <div class="card rise" style="--d:100">
+      <span class="tag">For regulators</span>
+      <h3>Act early, or wait?</h3>
+      <div class="tt"><div class="o e"><b>Too early</b>may stop useful investment</div><div class="o l"><b>Too late</b>risks a financial crisis</div></div>
+      <p>Ben Bernanke (2002): central banks <b>cannot reliably spot bubbles</b>, so use bank supervision and capital rules — not interest rates.</p>
+    </div>
+    <div class="card rise" style="--d:250">
+      <span class="tag r">Moral hazard</span>
+      <h3>Expecting a rescue changes behaviour</h3>
+      <div class="mh"><div class="st">Firms expect a government rescue</div><div class="dn">↓</div><div class="st r">They borrow more and take bigger risks</div></div>
+      <p>A promise <b>not</b> to rescue may not be believed (Farhi &amp; Tirole, 2012). The CRS has even studied <b>federal stakes in private AI firms</b> — taxpayers would then share any loss.</p>
+    </div>
+    <div class="card gb rise" style="--d:400">
+      <span class="tag g">OpenAI's dilemma</span>
+      <h3>Legal — but the economy now rides on its bets</h3>
+      <div class="seesaw">
+        <div class="beam"></div><div class="pv2"></div>
+        <div class="side2 gain"><b>If the bets pay off</b>OpenAI's leaders and investors gain the most</div>
+        <div class="side2 lose"><b>If they fail</b>much of the cost falls on people never part of the deals</div>
+      </div>
+      <p style="margin-top:18px">OpenAI acts within the law — but the health of the wider economy now depends partly on <b>bets that OpenAI controls</b>.</p>
+    </div>
+  </div>
+  <div class="src">Bernanke (2002); Farhi &amp; Tirole (2012); CRS (2026b); TechCrunch (2025); NBC News (2025).</div>
+</section>
+
+<!-- ============ 16. STAKEHOLDERS ============ -->
+<section class="slide" data-section="stake" data-title="Stakeholder map">
+  <div class="kicker">Part 3 · Stakeholders</div>
+  <h2 class="ttl" style="margin-bottom:12px">Six groups — <em>one power imbalance</em></h2>
+  <button class="btn sh-ctrl" id="flipAll">Flip all cards</button>
+  <div class="sh" id="shGrid"></div>
+  <div class="src">Group analysis (Table 3); Contreras (2026); Federal Reserve (2026); Lovich (2025); AP (2026b). Large investors decide; small investors live with the results.</div>
+</section>
+
+<!-- ============ 17. WHY HARD ============ -->
+<section class="slide dark" data-section="stake" data-title="Why acting ethically is hard">
+  <div class="kicker">Part 3 · Stakeholders</div>
+  <h2 class="ttl">Why acting ethically is <em>hard</em> for OpenAI</h2>
+  <div class="hard">
+    <div class="card" data-step="1"><span class="n">01</span><h3>Honesty could trigger the harm</h3><p>OpenAI is the boom's biggest customer. Openly admitting it might miss its commitments could <b>move markets by itself</b> — which may explain the gap between private warnings and public denial.</p></div>
+    <div class="card" data-step="2"><span class="n">02</span><h3>Every contract deepens the lock-in</h3><p>Pull back now and partners are hurt now; keep going and any future loss grows. Someone is harmed either way — the real issue is <b>who carries it</b>.</p></div>
+    <div class="card" data-step="3"><span class="n">03</span><h3>Partners wear several hats</h3><p>They are investors, suppliers <b>and</b> customers. Altman's own stakes (&gt;$2B, incl. <b>$1.7B in Helion</b>) add to it; he says he stayed out of those decisions.</p></div>
+    <div class="card" data-step="4"><span class="n">04</span><h3>The weakest have the least voice</h3><p>OpenAI can negotiate with Microsoft or Oracle. <b>Taxpayers, pension savers and small investors cannot</b> — as the “backstop” episode showed.</p></div>
+  </div>
+  <div class="banner hard-b" data-step="5"><svg class="ic"><use href="#i-scale"/></svg><span>These points <b>explain</b> why ethical action is difficult. They do <b>not excuse</b> OpenAI from trying.</span></div>
+  <div class="src">Fortune (2026); CRS (2026a); The Star (2026); House Committee on Oversight (2026); TechCrunch (2025).</div>
+</section>
+
+<!-- ============ 18. CONDUCT ============ -->
+<section class="slide" data-section="ethics" data-title="The conduct we judge">
+  <div class="kicker">Part 4 · Two ethical frameworks</div>
+  <h2 class="ttl">Six facts we put <em>to the test</em></h2>
+  <div class="cd">
+    <div class="it rise" style="--d:100"><div class="k"><svg class="ic"><use href="#i-trend"/></svg></div><p><b>Promised ≈$1.4T</b> of computing over 8 years when yearly revenue was ≈$20B.</p></div>
+    <div class="it rise" style="--d:200"><div class="k"><svg class="ic"><use href="#i-loop"/></svg></div><p>Paid for much of it through <b>circular deals</b> with its own suppliers.</p></div>
+    <div class="it rise" style="--d:300"><div class="k"><svg class="ic"><use href="#i-eyeoff"/></svg></div><p>Kept finances <b>out of view</b>: losses came out via Microsoft filings and leaks; S-1 filed in confidence.</p></div>
+    <div class="it rise" style="--d:400"><div class="k"><svg class="ic"><use href="#i-chat"/></svg></div><p>Gave <b>one message in private</b> and another in public on affording its contracts.</p></div>
+    <div class="it rise" style="--d:500"><div class="k"><svg class="ic"><use href="#i-umbrella"/></svg></div><p><b>Raised, then dropped</b>, the idea of a government guarantee for its loans.</p></div>
+    <div class="it rise" style="--d:600"><div class="k"><svg class="ic"><use href="#i-lock"/></svg></div><p>Relied on <b>Altman stepping aside</b>, not an independent check, for his stakes in partner firms.</p></div>
+  </div>
+  <div class="lens">
+    <div class="l l1 rise" style="--d:800"><svg class="ic"><use href="#i-users"/></svg><div><h4>Utilitarianism</h4><p>How many people could be hurt?</p></div><span class="tagm">Supporting</span></div>
+    <div class="l l2 rise" style="--d:950"><svg class="ic"><use href="#i-scale"/></svg><div><h4>Kantian ethics</h4><p>Is the conduct wrong even if the bubble never bursts?</p></div><span class="tagm">Main framework</span></div>
+  </div>
+  <div class="src">Bort (2025); CRS (2026a); OpenAI (2026); Fortune (2026); TechCrunch (2025); The Star (2026).</div>
+</section>
+
+<!-- ============ 19. UTILITARIANISM ============ -->
+<section class="slide" data-section="ethics" data-title="Utilitarianism">
+  <div class="kicker">Part 4 · Theory 1</div>
+  <h2 class="ttl">Utilitarianism: <em>more harm than good?</em></h2>
+  <div class="ut">
+    <div class="card theory rise" style="--d:100">
+      <span class="tag g">The theory</span>
+      <p class="qt">Judge an action only by its results: the right act creates the <span class="hg">most overall good</span> for everyone affected.</p>
+      <p class="note">Sinnott-Armstrong (2023)</p>
+      <p style="margin-top:14px"><b>Ideal firm:</b> grows commitments only as fast as proven revenue, publishes what markets need, avoids passing losses to others.</p>
+      <p style="margin-top:8px"><b class="hr">OpenAI did the opposite</b> in each case.</p>
+    </div>
+    <div class="scale rise" style="--d:250">
+      <div class="post"></div><div class="base"></div><div class="pivot"></div>
+      <div class="beam">
+        <div class="pan l"><div class="str"></div><div class="ptl">Benefits · concentrated</div><div class="dish"><span>Faster AI tools for hundreds of millions</span><span>Jobs at suppliers</span></div></div>
+        <div class="pan r"><div class="str"></div><div class="ptl">Possible costs · spread out</div><div class="dish"><span>Oracle bondholders</span><span>Neocloud lenders</span><span>Banks (≈$1T exposure)</span><span>Pension funds</span><span>Workers</span><span>Possibly taxpayers</span></div></div>
+      </div>
+    </div>
+    <div class="card verdict" data-step="1">
+      <span class="tag r">Our assessment</span>
+      <p class="vh">Building far faster than revenue is <span class="hr">likely to do more harm than good</span>.</p>
+      <p>Gains go to a few firms and investors; losses could reach <b>millions</b>.</p>
+      <p>Hidden risk can't be priced, so <b>more people are drawn in</b> before any fall.</p>
+      <p><b>Should:</b> ask who loses if things go badly; tie commitments to contracted revenue; publish enough to judge the risk.</p>
+      <div class="limit"><b>Limit:</b> the verdict rests on predictions — if the boom pays off, the bets could look justified.</div>
+    </div>
+  </div>
+  <div class="src">Sinnott-Armstrong (2023); Vamvakidis &amp; Wu, IMF (2026); Federal Reserve (2026).</div>
+</section>
+
+<!-- ============ 20. KANT ============ -->
+<section class="slide dark" data-section="ethics" data-title="Kantian ethics">
+  <div class="kicker">Part 4 · Theory 2 — our main framework</div>
+  <h2 class="ttl" style="margin-bottom:10px">Kantian ethics: <em>two tests, two fails</em></h2>
+  <div class="kt-theory"><svg class="ic" style="color:var(--neon)"><use href="#i-scale"/></svg><span>Kant judges the <b>rule behind an action</b>, not its results. Telling the truth and keeping promises are <b>duties in themselves</b>.</span></div>
+  <div class="kt">
+    <div class="card" data-step="1" data-fn="typeMaxim">
+      <span class="tag">Test 1 · Universal law</span>
+      <h3>Could every firm follow this rule?</h3>
+      <div class="q">…without the system breaking down?</div>
+      <div class="maxim" id="maxim" data-text="“When my revenue cannot cover my promises, I will sign bigger deals funded by my own suppliers and keep the losses out of view to protect my valuation.”">“When my revenue cannot cover my promises, I will sign bigger deals funded by my own suppliers and keep the losses out of view to protect my valuation.”</div>
+      <p>If every firm did this, <b>contracts and valuations would stop meaning anything</b>. The rule destroys the trust it depends on.</p>
+      <div class="stamp">FAIL</div>
+    </div>
+    <div class="card" data-step="2">
+      <span class="tag">Test 2 · Humanity</span>
+      <h3>Are people treated as ends?</h3>
+      <div class="q">…agreeing with full information — or used merely as tools?</div>
+      <div class="who"><span class="chip">Oracle shareholders &amp; bondholders</span><span class="chip">Private lenders</span><span class="chip">Pension funds</span><span class="chip">Possibly taxpayers</span></div>
+      <p>They carry OpenAI's risk <b>without knowing its size</b>. Real consent needs information — so they are being used <b>merely as means</b> to keep valuations high.</p>
+      <div class="stamp">FAIL</div>
+    </div>
+  </div>
+  <div class="credit" data-step="3"><svg class="ic"><use href="#i-check"/></svg><span><b>In OpenAI's favour:</b> Altman publicly warned of a bubble and rejected a bailout. Kant gives credit — <b>only if its actions match</b>.</span></div>
+  <div class="src">“Kant's Moral Philosophy” (2025); CRS (2026a).</div>
+</section>
+
+<!-- ============ 21. WHICH FRAMEWORK ============ -->
+<section class="slide" data-section="ethics" data-title="Which framework fits best">
+  <div class="kicker">Part 4 · Which framework fits best</div>
+  <h2 class="ttl">Kant leads, <em>utilitarianism supports</em></h2>
+  <div class="fw">
+    <div class="card gb rise" style="--d:100">
+      <h3><svg class="ic" style="color:var(--green-d)"><use href="#i-users"/></svg>Utilitarianism</h3>
+      <span class="role s">Supporting argument</span>
+      <ul>
+        <li><svg class="ic" style="color:var(--amber)"><use href="#i-alert"/></svg><span>Its answer depends on <b>whether the bubble bursts</b> — and nobody knows that yet.</span></li>
+        <li><svg class="ic" style="color:var(--green-d)"><use href="#i-check"/></svg><span>Still useful: it shows <b>how many people could be harmed</b>.</span></li>
+      </ul>
+      <div class="apply"><b>Apply it:</b><span>Ask who loses if things go badly</span><span>Tie commitments to contracted revenue</span><span>Publish enough to judge the risk</span></div>
+    </div>
+    <div class="card main rise" style="--d:250">
+      <span class="crown">MAIN FRAMEWORK</span>
+      <h3><svg class="ic" style="color:var(--blue)"><use href="#i-scale"/></svg>Kantian ethics</h3>
+      <span class="role m">Main argument</span>
+      <ul>
+        <li><svg class="ic" style="color:var(--green-d)"><use href="#i-check"/></svg><span>Depends only on <b>what OpenAI does now</b>: promises it may not keep, risks others cannot see.</span></li>
+        <li><svg class="ic" style="color:var(--green-d)"><use href="#i-check"/></svg><span>The heart of the case is <b>honesty and consent</b> — exactly what Kant's two tests check.</span></li>
+      </ul>
+      <div class="apply"><b>Apply it:</b><span>Universal-law check before every deal</span><span>Report like a listed company</span><span>Promise only what it can keep</span><span>Independent approval of related deals</span><span>No-bailout promise in writing</span></div>
+    </div>
+  </div>
+  <div class="merge rise" style="--d:500"><svg viewBox="0 0 1168 70" preserveAspectRatio="none"><path d="M280 0 C280 40, 584 30, 584 70"/><path d="M888 0 C888 40, 584 30, 584 70"/></svg></div>
+  <div class="same pop-in" style="--d:700">Both lead to the same advice: <span style="color:#fff59d">disclose before raising money from the public.</span>
+    <small>Utilitarianism: it reduces harm · Kant: investors deserve respect</small></div>
+</section>
+
+<!-- ============ 22. SIX ACTIONS ============ -->
+<section class="slide" data-section="verdict" data-title="Six actions">
+  <div class="kicker">Part 5 · Final verdict</div>
+  <h2 class="ttl" style="margin-bottom:12px">What OpenAI must do: <em>six actions</em></h2>
+  <div class="banner mainrec"><svg class="ic"><use href="#i-target"/></svg><span>Before asking the public for money: <b>disclose its finances and circular deals</b>, and let <b>independent people check</b> its plans.</span></div>
+  <div class="acts" id="acts"></div>
+  <div class="modal" id="actModal"><div class="box"><button class="x" aria-label="Close">×</button><h3></h3><div class="grid"></div></div></div>
+  <div class="src">Group analysis (Tables 4–5); OpenAI (2026); Business Standard (2026); SEC (2024); Farhi &amp; Tirole (2012); The Decoder (2025); Bort (2025). Click a card for details.</div>
+</section>
+
+<!-- ============ 23. CONCLUSION ============ -->
+<section class="slide dark" data-section="verdict" data-title="Conclusion">
+  <div class="kicker">Conclusion</div>
+  <h2 class="ttl">Disclose first, <em>then ask for money</em></h2>
+  <div class="cc">
+    <div>
+      <div class="cpt rise" style="--d:100"><span class="k">1</span><p><b>The AI boom shows the classic bubble signs:</b> spending far ahead of revenue, concentration, rising debt and circular money. Korea and China are down close to 40%; the US correction is not over.</p></div>
+      <div class="cpt rise" style="--d:250"><span class="k">2</span><p><b>OpenAI sits at the centre:</b> ≈$1.4T of commitments, losses larger than revenue, and a structure that passes risk to partners, lenders, small investors and possibly taxpayers.</p></div>
+      <div class="cpt rise" style="--d:400"><span class="k">3</span><p><b>No rule broken — but it fails both Kant tests.</b> It has a duty to disclose, keep promises within what it can afford, and pledge in writing that the public will not cover its losses.</p></div>
+      <div class="bigq rise" style="--d:600">“A valuation that falls once the facts are public was never safe to begin with.”<small>The cost of our advice — a lower valuation and a later IPO — is acceptable.</small></div>
+    </div>
+    <div class="card watch rise" style="--d:500">
+      <h3><svg class="ic" style="color:var(--neon)"><use href="#i-radar"/></svg>Three things to watch</h3>
+      <div class="radar"><i style="left:30%;top:25%"></i><i style="left:66%;top:58%;animation-delay:1s"></i><i style="left:40%;top:72%;animation-delay:2s"></i></div>
+      <div class="wi"><b>1</b><span>Does OpenAI's <b>S-1 become public</b> — and what does it reveal?</span></div>
+      <div class="wi"><b>2</b><span>The Federal Reserve's <b>next survey</b> of market experts.</span></div>
+      <div class="wi"><b>3</b><span>Do <b>neoclouds start defaulting</b> on their loans, as Gensler expects?</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 24. THANK YOU ============ -->
+<section class="slide s-thanks dark" data-section="verdict" data-chrome="none" data-title="Thank you">
+  <div class="top-t"><div class="kicker" style="justify-content:center">Group 8 · MANA3021 Business Ethics</div></div>
+  <div class="qa" id="qaBubble" data-step="1" data-fn="popQA" style="opacity:1;transform:none">
+    <div class="sphere"></div>
+    <div class="in"><b>Questions?</b><span>pop the bubble</span></div>
+  </div>
+  <div class="ty">
+    <h2>Thank you!</h2>
+    <p>Questions &amp; discussion welcome</p>
+    <div class="nm">Thai Thao Linh · Duong Khanh Ha · Nguyen Quang Khanh · Pham Khanh Ngoc · Ethan Raine Montellano Abad</div>
+  </div>
+  <div class="clickme">Click the bubble (or press →) to pop it</div>
+</section>
+
+<!-- ============ 25. REFERENCES ============ -->
+<section class="slide" data-section="verdict" data-chrome="none" data-title="References" style="padding-top:40px">
+  <div class="kicker">References</div>
+  <h2 class="ttl" style="font-size:24px;margin-bottom:12px">Sources <em>(APA 7)</em></h2>
+  <div class="refs">
+    <p>24/7 Wall St. (2026, October 29). [Report on Microsoft's quarterly filing and its OpenAI stake].</p>
+    <p>AI Business Weekly. (2026, November 11). [Report on OpenAI's third-quarter revenue and losses, citing Forbes and The Wall Street Journal]. <a href="https://aibusinessweekly.net/p/openai-q3-revenue-10-billion-losses" target="_blank" rel="noopener">https://aibusinessweekly.net/p/openai-q3-revenue-10-billion-losses</a></p>
+    <p>Al Jazeera. (2026, October 26). [Report on Anthropic's public IPO filing].</p>
+    <p>AP. (2026a, November 5 and 17). [Market reports on US stock declines].</p>
+    <p>AP. (2026b, February 13). [Report on data centres and electricity prices].</p>
+    <p>Asia Economy. (2026, May 14). [Report on Samsung Electronics and SK hynix weight in the KOSPI 200].</p>
+    <p>Axios. (2026, November 16). [Report on the Federal Reserve's Financial Stability Report survey].</p>
+    <p>Bernanke, B. S. (2002, October 15). Asset-price “bubbles” and monetary policy [Speech]. Board of Governors of the Federal Reserve System.</p>
+    <p>Bort, J. (2025, November 6). Sam Altman says OpenAI has $20B ARR and about $1.4 trillion in data center commitments. TechCrunch. <a href="https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/" target="_blank" rel="noopener">https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/</a></p>
+    <p>Britannica. (n.d.). Dot-com bubble. In Encyclopaedia Britannica.</p>
+    <p>Brunnermeier, M. K., &amp; Oehmke, M. (2013). Bubbles, financial crises, and systemic risk. In Handbook of the economics of finance (Vol. 2). Elsevier.</p>
+    <p>Business Standard. (2026, June 26). OpenAI may delay public debut until 2027, targets $1 trillion valuation. <a href="https://www.business-standard.com/world-news/openai-may-delay-public-debut-until-2027-targets-1-trillion-valuation-126062600115_1.html" target="_blank" rel="noopener">https://www.business-standard.com/world-news/openai-may-delay-public-debut-until-2027-targets-1-trillion-valuation-126062600115_1.html</a></p>
+    <p>Caixin. (2026, July 31). [Report on the STAR 50 index decline].</p>
+    <p>CFA Institute. (2026). [Article on AI investment and the US economy].</p>
+    <p>Cohen, T. (2026, November). OpenAI hits $10B quarterly revenue, operating loss widens to $10.9B. ValueAdd VC. <a href="https://valueaddvc.com/pulse/openai-10b-q3-revenue-10-9b-operating-loss-2026" target="_blank" rel="noopener">https://valueaddvc.com/pulse/openai-10b-q3-revenue-10-9b-operating-loss-2026</a></p>
+    <p>Congressional Research Service. (2026a, November 16). The role of circular finance in funding AI investment (IF13349). <a href="https://www.everycrsreport.com/reports/IF13349.html" target="_blank" rel="noopener">https://www.everycrsreport.com/reports/IF13349.html</a></p>
+    <p>Congressional Research Service. (2026b, August 28). AI investments and potential government stakes in private AI firms (IF13301).</p>
+    <p>Contreras, B. (2026, November). Gary Gensler says the tech boom is “already a bubble,” and a recession could be next. Inc. <a href="https://www.inc.com/brian-contreras/gary-gensler-sec-tech-boom-ai-bubble-recession/91437201" target="_blank" rel="noopener">https://www.inc.com/brian-contreras/gary-gensler-sec-tech-boom-ai-bubble-recession/91437201</a></p>
+    <p>The Decoder. (2025, October 7). OpenAI has now signed $1 trillion worth of AI infrastructure contracts. <a href="https://the-decoder.com/openai-has-now-signed-1-trillion-worth-of-ai-infrastructure-contracts/" target="_blank" rel="noopener">https://the-decoder.com/openai-has-now-signed-1-trillion-worth-of-ai-infrastructure-contracts/</a></p>
+    <p>Farhi, E., &amp; Tirole, J. (2012). Collective moral hazard, maturity mismatch, and systemic bailouts. American Economic Review, 102(1), 60-93.</p>
+    <p>Fast Company. (2026). Oracle and the AI boom's hidden debt bomb.</p>
+    <p>Federal Reserve. (2026, November 13). Financial stability report. Board of Governors of the Federal Reserve System.</p>
+    <p>Fortune. (2025, November 26). [HSBC forecast of a $207 billion OpenAI funding gap]. <a href="https://fortune.com/2025/11/26/is-openai-profitable-forecast-data-center-200-billion-shortfall-hsbc/" target="_blank" rel="noopener">https://fortune.com/2025/11/26/is-openai-profitable-forecast-data-center-200-billion-shortfall-hsbc/</a></p>
+    <p>Fortune. (2026, April). [Report, citing The Wall Street Journal, on OpenAI's CFO and missed targets].</p>
+    <p>Frost, J., Kansal, R., Rishabh, K., Shreeti, V., &amp; Zhang, L. S. Y. (2026, October 1). Circular relationships among AI firms (BIS Bulletin No. 137). Bank for International Settlements. <a href="https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms" target="_blank" rel="noopener">https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms</a></p>
+    <p>House Committee on Oversight and Government Reform. (2026, May 8). Letter to Samuel Harris Altman. <a href="https://oversight.house.gov/wp-content/uploads/2026/05/Altman-OpenAI-Letter-050826.pdf" target="_blank" rel="noopener">https://oversight.house.gov/wp-content/uploads/2026/05/Altman-OpenAI-Letter-050826.pdf</a></p>
+    <p>International Monetary Fund. (2026, October). Global financial stability report: Executive summary.</p>
+    <p>Jordà, Ò., Schularick, M., &amp; Taylor, A. M. (2015). Leveraged bubbles. Journal of Monetary Economics, 76, S1-S20.</p>
+    <p>Kant's moral philosophy. (2025, October 2). In Stanford encyclopedia of philosophy. <a href="https://plato.stanford.edu/entries/kant-moral/" target="_blank" rel="noopener">https://plato.stanford.edu/entries/kant-moral/</a></p>
+    <p>The Korea Times. (2026, January 2). [Report on the KOSPI's 2025 gain].</p>
+    <p>Loizos, C. (2019, May 18). Sam Altman's leap of faith. TechCrunch. <a href="https://techcrunch.com/2019/05/18/sam-altmans-leap-of-faith/" target="_blank" rel="noopener">https://techcrunch.com/2019/05/18/sam-altmans-leap-of-faith/</a></p>
+    <p>Los Angeles Business Journal. (2026, August 10). LABJ stock index: August 10. <a href="https://labusinessjournal.com/branded-content/labj-stock-index-august-10/" target="_blank" rel="noopener">https://labusinessjournal.com/branded-content/labj-stock-index-august-10/</a></p>
+    <p>Lovich, D. (2025). [Survey of 1,400 US employees on AI adoption].</p>
+    <p>MarketWatch. (2025). [Article on OpenAI's data-centre financing, via Morningstar].</p>
+    <p>Money Today. (2026, October 15). [Report on the fall in KOSPI market value].</p>
+    <p>MPA. (2026, November). Why a possible AI bubble burst matters for mortgage rates. <a href="https://www.mpamag.com/us/mortgage-industry/industry-trends/why-a-possible-ai-bubble-burst-matters-for-mortgage-rates/597548" target="_blank" rel="noopener">https://www.mpamag.com/us/mortgage-industry/industry-trends/why-a-possible-ai-bubble-burst-matters-for-mortgage-rates/597548</a></p>
+    <p>NBC News. (2025, August). [Report on Sam Altman's comments on an AI bubble].</p>
+    <p>Nvidia &amp; OpenAI. (2025, September 22). [Announcement of a strategic partnership and letter of intent].</p>
+    <p>OpenAI. (2026, June 8). Confidential submission of draft S-1 to the SEC. <a href="https://openai.com/index/openai-submits-confidential-s-1/" target="_blank" rel="noopener">https://openai.com/index/openai-submits-confidential-s-1/</a></p>
+    <p>PBS. (2026, May). [Report on the verdict in Musk v. OpenAI].</p>
+    <p>Reuters via Business Day. (2026, October 26). [Report on China's STAR 50 index].</p>
+    <p>Sinnott-Armstrong, W. (2023, October 4). Consequentialism. In Stanford encyclopedia of philosophy. <a href="https://plato.stanford.edu/entries/consequentialism/" target="_blank" rel="noopener">https://plato.stanford.edu/entries/consequentialism/</a></p>
+    <p>The Register. (2025a, October 29). Microsoft filing reveals OpenAI lost $11.5B+ in a quarter. <a href="https://www.theregister.com/software/2025/10/29/microsoft-earnings-suggest-115b-openai-quarterly-loss/967425" target="_blank" rel="noopener">https://www.theregister.com/software/2025/10/29/microsoft-earnings-suggest-115b-openai-quarterly-loss/967425</a></p>
+    <p>The Register. (2025b, November 4). AI's trillion dollar deal wheel bubbling around Nvidia, OpenAI. <a href="https://www.theregister.com/2025/11/04/the_circular_economy_of_ai/" target="_blank" rel="noopener">https://www.theregister.com/2025/11/04/the_circular_economy_of_ai/</a></p>
+    <p>The Star. (2026, May 14). OpenAI chief Altman has over $2 billion stake in companies that dealt with OpenAI, court filing shows (Reuters). <a href="https://www.thestar.com.my/tech/tech-news/2026/05/14/openai-chief-altman-has-over-2-billion-stake-in-companies-that-dealt-with-openai-court-filing-shows" target="_blank" rel="noopener">https://www.thestar.com.my/tech/tech-news/2026/05/14/openai-chief-altman-has-over-2-billion-stake-in-companies-that-dealt-with-openai-court-filing-shows</a></p>
+    <p>TechCrunch. (2025, November 6). [Report on OpenAI's CFO and a government “backstop”].</p>
+    <p>Tolomia, C. (2026, July 3). OpenAI's leaked financials reveal soaring losses as it prepares to go public. Quartz. <a href="https://qz.com/openai-leaked-financials-losses-revenue-ipo-061626" target="_blank" rel="noopener">https://qz.com/openai-leaked-financials-losses-revenue-ipo-061626</a></p>
+    <p>U.S. Securities and Exchange Commission. (2024, March 18). SEC charges two investment advisers with making false and misleading statements about their use of artificial intelligence (Press release 2024-36). <a href="https://www.sec.gov/newsroom/press-releases/2024-36" target="_blank" rel="noopener">https://www.sec.gov/newsroom/press-releases/2024-36</a></p>
+    <p>Vamvakidis, A., &amp; Wu, J. (2026, October 13). Global financial markets face rising risks from AI, bond yields, and cyberattacks [Blog post]. International Monetary Fund. <a href="https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks" target="_blank" rel="noopener">https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks</a></p>
+    <p>Yahoo Finance. (2026, April 29). [Report on Big Tech's 2026 spending plans].</p>
+  </div>
+</section>
+
+  <canvas id="fx" width="1280" height="720"></canvas>
+  <footer id="foot"><span>The AI Bubble &amp; OpenAI — Who carries the risk? · Group 8</span><span class="num" id="num">01 / 25</span></footer>
+</div>
+
+<!-- overlays -->
+<div id="ctrl">
+  <button id="bPrev" title="Previous (←)"><svg class="ic"><use href="#i-left"/></svg></button>
+  <button id="bNext" title="Next (→)"><svg class="ic"><use href="#i-right"/></svg></button>
+  <button id="bOv" title="Overview (O)"><svg class="ic"><use href="#i-grid"/></svg></button>
+  <button id="bFs" title="Fullscreen (F)"><svg class="ic"><use href="#i-full"/></svg></button>
+  <button id="bHelp" title="Shortcuts (?)"><svg class="ic"><use href="#i-help"/></svg></button>
+</div>
+<div id="timer">00:00</div>
+<div id="laser"></div>
+<div id="black"></div>
+<div id="overview"><h3>All slides — click to jump (Esc to close)</h3><div class="grid"></div></div>
+<div id="help"><div class="box">
+  <h3>Presenter shortcuts</h3>
+  <table>
+    <tr><td><kbd>→</kbd> <kbd>Space</kbd> <kbd>PgDn</kbd></td><td>Next step / slide</td></tr>
+    <tr><td><kbd>←</kbd> <kbd>PgUp</kbd></td><td>Previous step / slide</td></tr>
+    <tr><td><kbd>Home</kbd> / <kbd>End</kbd></td><td>First / last slide</td></tr>
+    <tr><td><kbd>F</kbd></td><td>Fullscreen</td></tr>
+    <tr><td><kbd>O</kbd></td><td>Overview of all slides</td></tr>
+    <tr><td><kbd>B</kbd></td><td>Black screen (pause)</td></tr>
+    <tr><td><kbd>L</kbd></td><td>Laser pointer</td></tr>
+    <tr><td><kbd>T</kbd></td><td>Presentation timer</td></tr>
+    <tr><td><kbd>M</kbd></td><td>Mute / unmute bubble pops</td></tr>
+    <tr><td><kbd>?</kbd> / <kbd>Esc</kbd></td><td>Show / close this help</td></tr>
+  </table>
+  <p class="tip">Tips: click empty space to pop bubbles · click companies on the circular-deals slide · flip stakeholder cards · click an action card for details. A presentation clicker works too (it sends PgUp/PgDn).</p>
+</div></div>
+
+<noscript><p style="color:#fff;padding:20px;font-family:sans-serif">This presentation needs JavaScript.</p></noscript>
+<script src="script.js"></script>
+</body>
+</html>
