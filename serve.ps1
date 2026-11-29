@@ -17,6 +17,7 @@ while ($listener.IsListening) {
     $bytes = [IO.File]::ReadAllBytes($path)
     $ext = [IO.Path]::GetExtension($path).ToLower()
     $res.ContentType = if ($types.ContainsKey($ext)) { $types[$ext] } else { 'application/octet-stream' }
+    $res.Headers.Add('Cache-Control', 'no-store')   # always serve the latest edit
     $res.OutputStream.Write($bytes, 0, $bytes.Length)
   } else { $res.StatusCode = 404 }
   $res.Close()
