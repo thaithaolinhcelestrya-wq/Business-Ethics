@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI Bubble &amp; OpenAI — Who Carries the Risk? · Group 8</title>
+<title>The AI Bubble &amp; OpenAI: Who Carries the Risk? · Group 8</title>
 <meta name="description" content="MANA3021 Business Ethics, Group 8: the AI bubble, OpenAI's circular deals, stakeholders, Utilitarian and Kantian analysis, and six recommendations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,19 +103,6 @@
     <span>Our argument: the people who carry OpenAI's risk <b class="y">cannot see how big it is.</b></span></div>
 </section>
 
-<!-- ================= 3 · FOUR NUMBERS ================= -->
-<section class="slide" data-title="The case in four numbers">
-  <div class="kicker">The case in four numbers</div>
-  <h2 class="t">Remember <em>these four</em></h2>
-  <div class="grid2 stats" style="row-gap:70px">
-    <div class="st" data-step="1"><div class="num count" data-to="1.4" data-dec="1" data-prefix="$" data-suffix="T">$1.4T</div><div class="lbl">computing <b>promised by OpenAI</b> (Nov 2025)</div></div>
-    <div class="st" data-step="2"><div class="num g count" data-to="55.2" data-dec="1" data-suffix="%">55.2%</div><div class="lbl">of AI-firm funding came <b>from other AI firms</b></div></div>
-    <div class="st" data-step="3"><div class="num r count" data-to="-38.5" data-dec="1" data-suffix="%">−38.5%</div><div class="lbl">Korea's <b>KOSPI</b> value, Jun–Oct 2026</div></div>
-    <div class="st" data-step="4"><div class="num bl count" data-to="87" data-suffix="%">87%</div><div class="lbl">of Fed-surveyed experts: AI is a <b>stability risk</b></div></div>
-  </div>
-  <div class="src">Bort (2025); Frost et al., BIS (2026); Money Today (2026); Axios (2026). Figures as of 27 Nov 2026 · OpenAI's figures are unaudited.</div>
-</section>
-
 <!-- ================= 4 · CASE IN ONE MINUTE ================= -->
 <section class="slide" data-title="The case in one minute">
   <div class="kicker">Executive summary</div>
@@ -129,12 +116,12 @@
     <div class="card" data-step="2">
       <div class="icbox"><svg class="ic"><use href="#i-loop"/></svg></div>
       <h3>Circular money</h3>
-      <p>Suppliers fund OpenAI — <b>OpenAI buys from them</b></p>
+      <p>Suppliers fund OpenAI, then <b>OpenAI buys from them</b></p>
     </div>
     <div class="card hot" data-step="3">
       <div class="icbox r"><svg class="ic"><use href="#i-scale"/></svg></div>
       <h3>Legal ≠ ethical</h3>
-      <p>No law broken — but <b>the risk is hidden</b></p>
+      <p>No law broken, but <b>the risk is hidden</b></p>
     </div>
   </div>
   <div class="src">Bort (2025); Cohen (2026); CRS (2026a).</div>
@@ -147,17 +134,44 @@
   <div class="bub">
     <div>
       <p class="def">A price that <span class="y">outruns its profits.</span></p>
-      <p class="lead" style="margin-top:40px" data-step="3">Prices rise because buyers <b>expect them to keep rising</b> — until they don't.</p>
+      <p class="lead" style="margin-top:40px" data-step="2">Prices rise because buyers <b>expect them to keep rising.</b></p>
+      <p class="lead" style="margin-top:24px" data-step="3"><b class="r">Until they don't.</b></p>
     </div>
-    <svg viewBox="0 0 900 600">
+    <svg viewBox="0 0 900 600" style="overflow:visible">
       <line class="ax" x1="60" y1="540" x2="880" y2="540"/><line class="ax" x1="60" y1="40" x2="60" y2="540"/>
-      <path class="gap" data-on="2-9" d="M80 470 C 300 440, 500 330, 640 90 L 640 395 C 500 420, 300 450, 80 470 Z"/>
       <path class="lp profit on" d="M80 470 C 300 450, 500 420, 840 380"/>
-      <path class="lp price" data-on="1-9" d="M80 470 C 300 440, 500 330, 640 90"/>
-      <path class="lp price" data-on="3-9" style="stroke-dasharray:420;stroke-dashoffset:420;transition-delay:.2s" d="M640 90 C 680 300, 700 420, 760 460"/>
-      <text x="720" y="360" fill="#2ee59d" style="fill:#2ee59d">Profits</text>
-      <text class="popl" data-on="1-2" x="470" y="110" style="fill:#ff4d6d">Price</text>
-      <text class="popl" data-on="3-9" x="690" y="80" style="fill:#ff4d6d;font-size:60px">POP!</text>
+      <path class="lp price" data-on="1-2" d="M80 470 C 300 440, 500 330, 640 90"/>
+      <path class="lp price crashl" data-on="3-9" d="M80 470 C 300 440, 500 330, 640 90 C 680 300, 700 420, 760 470"/>
+      <text x="720" y="360" style="fill:#2ee59d">Profits</text>
+      <text class="popl" data-on="1-2" x="660" y="110" style="fill:#ff4d6d">Price</text>
+
+      <!-- the bubble: inflates on steps 1-2, pops on step 3 -->
+      <g class="bb" data-c="1:b1;2:b2;3:b3">
+        <g class="bbin">
+          <circle cx="470" cy="290" r="175" fill="url(#gIri)" stroke="rgba(170,225,255,.75)" stroke-width="3"/>
+          <ellipse cx="400" cy="200" rx="58" ry="24" fill="rgba(255,255,255,.35)" transform="rotate(-32 400 200)"/>
+          <circle cx="372" cy="232" r="9" fill="rgba(255,255,255,.85)"/>
+          <text x="470" y="302" text-anchor="middle" style="font-size:40px;fill:#fff">hype</text>
+        </g>
+      </g>
+      <g class="drops" data-on="3-9" data-sound="pop">
+        <circle class="ring" cx="470" cy="290" r="175"/>
+        <circle cx="470" cy="290" r="11" style="--dx:-250px;--dy:-60px"/>
+        <circle cx="470" cy="290" r="8" style="--dx:-210px;--dy:-190px"/>
+        <circle cx="470" cy="290" r="12" style="--dx:-80px;--dy:-260px"/>
+        <circle cx="470" cy="290" r="7" style="--dx:60px;--dy:-270px"/>
+        <circle cx="470" cy="290" r="10" style="--dx:190px;--dy:-210px"/>
+        <circle cx="470" cy="290" r="8" style="--dx:265px;--dy:-80px"/>
+        <circle cx="470" cy="290" r="11" style="--dx:250px;--dy:70px"/>
+        <circle cx="470" cy="290" r="7" style="--dx:180px;--dy:200px"/>
+        <circle cx="470" cy="290" r="10" style="--dx:40px;--dy:250px"/>
+        <circle cx="470" cy="290" r="8" style="--dx:-120px;--dy:230px"/>
+        <circle cx="470" cy="290" r="12" style="--dx:-240px;--dy:150px"/>
+        <circle cx="470" cy="290" r="6" style="--dx:-150px;--dy:-120px"/>
+        <circle cx="470" cy="290" r="6" style="--dx:130px;--dy:-110px"/>
+        <circle cx="470" cy="290" r="6" style="--dx:120px;--dy:120px"/>
+      </g>
+      <text class="poptxt" data-on="3-9" x="470" y="310" text-anchor="middle">POP!</text>
     </svg>
   </div>
   <div class="src">Brunnermeier &amp; Oehmke (2013).</div>
@@ -168,48 +182,94 @@
   <div class="bgphoto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nasdaq_MarketSite_%2851494550508%29.jpg/960px-Nasdaq_MarketSite_%2851494550508%29.jpg" alt=""></div>
   <div class="kicker">Part 1 · History lesson</div>
   <h2 class="t">The dotcom crash, <em>2000–2002</em></h2>
-  <div class="row" style="align-items:flex-end;gap:80px">
-    <div><div class="lbl" style="margin:0 0 10px">Nasdaq · Mar 2000</div><div class="num w l">5,048</div></div>
-    <div class="num m" style="font-size:120px;padding-bottom:30px">→</div>
-    <div data-step="1"><div class="lbl" style="margin:0 0 10px">Oct 2002</div><div class="num l r count" data-from="5048" data-to="1139" data-dur="2000">1,139</div></div>
+  <div class="dc">
+    <svg class="dc-chart" viewBox="0 0 1140 560">
+      <defs>
+        <linearGradient id="dcUp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ee59d" stop-opacity=".35"/><stop offset="1" stop-color="#2ee59d" stop-opacity="0"/></linearGradient>
+        <linearGradient id="dcDn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d6d" stop-opacity=".35"/><stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/></linearGradient>
+      </defs>
+      <line class="ax" x1="60" y1="500" x2="1110" y2="500"/>
+      <g class="yrs"><text x="60" y="540">1996</text><text x="362" y="540">1998</text><text x="664" y="540">2000</text><text x="966" y="540">2002</text></g>
+      <path class="area up" data-on="1-9" d="M60 461 L211 438 L362 412 L475 426 L513 353 L589 305 L657 175 L695 83 L695 500 L60 500 Z" fill="url(#dcUp)"/>
+      <path class="area dn" data-on="2-9" d="M695 83 L725 248 L755 163 L809 327 L857 405 L902 371 L917 426 L961 376 L1038 428 L1080 452 L1080 500 L695 500 Z" fill="url(#dcDn)"/>
+      <path class="ln up" data-on="1-9" d="M60 461 L211 438 L362 412 L475 426 L513 353 L589 305 L657 175 L695 83"/>
+      <path class="ln dn" data-on="2-9" d="M695 83 L725 248 L755 163 L809 327 L857 405 L902 371 L917 426 L961 376 L1038 428 L1080 452"/>
+      <g class="mk" data-on="1-9"><circle cx="695" cy="83" r="14" fill="#fff"/><text x="560" y="60" class="mkt">5,048</text><text x="560" y="96" class="mks">Mar 2000 · peak</text></g>
+      <g class="mk dn" data-on="2-9"><circle cx="1080" cy="452" r="14" fill="#ff4d6d"/><text x="1000" y="400" class="mkt r">1,139</text><text x="1000" y="436" class="mks">Oct 2002</text></g>
+    </svg>
+    <div class="dc-side">
+      <div class="lbl" style="margin:0">Nasdaq Composite</div>
+      <div class="num xl r pop" data-step="3">−77%</div>
+      <div class="dots" data-c="3:fall">
+        <span>.com</span><span>.com</span><span>.com</span><span>.com</span><span>.com</span><span>.com</span><span>.com</span><span>.com</span><span>.com</span>
+      </div>
+      <p class="lbl" data-step="3">Most listed internet firms <b>went out of business.</b></p>
+    </div>
   </div>
-  <div data-step="2" class="pop" style="margin-top:50px;display:flex;align-items:center;gap:50px">
-    <div class="num xl r">−77%</div>
-    <p class="lead">Most listed internet firms <b>went out of business.</b></p>
-  </div>
-  <div class="src">Britannica (n.d.). Photo: Nasdaq MarketSite, ajay_suresh · CC BY 2.0</div>
+  <div class="src">Britannica (n.d.). Line between the two dates is a simplified shape. Photo: Nasdaq MarketSite, ajay_suresh · CC BY 2.0</div>
 </section>
 
 <!-- ================= 7 · 2008 LESSON ================= -->
 <section class="slide" data-title="The 2008 lesson">
   <div class="kicker">Part 1 · History lesson</div>
-  <h2 class="t">Bubbles built on <em>borrowed money</em> hurt most</h2>
-  <div class="row" style="gap:120px;margin-bottom:80px">
-    <div data-step="1"><div class="num w count" data-to="17">17</div><div class="lbl">countries</div></div>
-    <div data-step="1"><div class="num w count" data-to="140">140</div><div class="lbl">years of data</div></div>
-    <div data-step="2" style="max-width:760px"><div class="num r s">Deeper &amp; longer</div><div class="lbl">recessions after credit-fuelled bubbles</div></div>
+  <h2 class="t">Why <em>borrowed money</em> makes it worse</h2>
+  <div class="lev">
+    <div class="card ok" data-step="1">
+      <div class="tag g">Bubble bought with own cash</div>
+      <div class="chain">
+        <div class="nd"><div class="icbox g"><svg class="ic"><use href="#i-wallet"/></svg></div>Investors</div>
+        <span class="ar">→</span>
+        <div class="nd"><div class="bub2" data-c="2:popped"><span>POP</span></div>Bubble</div>
+      </div>
+      <div class="out" data-step="2"><b class="g">Investors lose.</b> The damage stays there.</div>
+    </div>
+    <div class="card hot" data-step="3">
+      <div class="tag r">Bubble bought with borrowed money</div>
+      <div class="chain">
+        <div class="nd" data-c="4:alarm"><div class="icbox r"><svg class="ic"><use href="#i-bank"/></svg></div>Banks</div>
+        <span class="ar">→</span>
+        <div class="nd"><div class="icbox"><svg class="ic"><use href="#i-wallet"/></svg></div>Investors</div>
+        <span class="ar">→</span>
+        <div class="nd"><div class="bub2" data-c="4:popped"><span>POP</span></div>Bubble</div>
+      </div>
+      <div class="chain spill" data-step="4">
+        <div class="nd"><div class="icbox r"><svg class="ic"><use href="#i-bank"/></svg></div>Banks stop lending</div>
+        <span class="ar r">→</span>
+        <div class="nd"><div class="icbox r"><svg class="ic"><use href="#i-home"/></svg></div>Homes</div>
+        <div class="nd"><div class="icbox r"><svg class="ic"><use href="#i-brief"/></svg></div>Jobs</div>
+        <div class="nd"><div class="icbox r"><svg class="ic"><use href="#i-server"/></svg></div>Businesses</div>
+      </div>
+    </div>
   </div>
-  <div class="banner" data-step="3"><svg class="ic"><use href="#i-coins"/></svg><span>So for AI, the key question is: <b class="y">who holds the debt?</b></span></div>
-  <div class="src">Jordà, Schularick &amp; Taylor (2015).</div>
+  <div class="banner" data-step="5" style="margin-top:34px"><svg class="ic"><use href="#i-coins"/></svg><span>So for AI, the key question is: <b class="y">who holds the debt?</b></span></div>
+  <div class="src">Jordà, Schularick &amp; Taylor (2015): credit-fuelled bubbles bring deeper, longer recessions.</div>
 </section>
 
 <!-- ================= 8 · FOUR WARNING SIGNS ================= -->
 <section class="slide" data-title="Four warning signs">
   <div class="kicker">Part 1 · The bubble</div>
   <h2 class="t">Four <em>warning signs</em> today</h2>
-  <div class="grid4">
-    <div class="card" data-step="1"><div class="icbox y"><svg class="ic"><use href="#i-trend"/></svg></div><div class="num xs">$725–735B</div><p style="margin-top:18px">2026 spending by the <b>4 biggest US cloud firms</b> — ≈5× 2023</p></div>
-    <div class="card" data-step="2"><div class="icbox"><svg class="ic"><use href="#i-layers"/></svg></div><div class="num s bl count" data-to="51.5" data-dec="1" data-suffix="%">51.5%</div><p style="margin-top:18px">of Korea's KOSPI 200 is <b>just two chipmakers</b></p></div>
-    <div class="card hot" data-step="3"><div class="icbox r"><svg class="ic"><use href="#i-coins"/></svg></div><div class="num s r">$680B+</div><p style="margin-top:18px">of <b>AI-computing debt</b> issued by Oct 2026</p></div>
-    <div class="card ok" data-step="4"><div class="icbox g"><svg class="ic"><use href="#i-loop"/></svg></div><div class="num s g count" data-to="55.2" data-dec="1" data-suffix="%">55.2%</div><p style="margin-top:18px">of AI funding came <b>from other AI firms</b></p></div>
+  <div class="grid4 warn">
+    <div class="card" data-step="1">
+      <div class="ill"><div class="mb"><i class="sp"></i><small>Spending</small></div><div class="mb"><i class="rv"></i><small>Revenue</small></div></div>
+      <h3>Spending races ahead</h3><p>Big cloud firms spend <b>≈5× more</b> than in 2023</p></div>
+    <div class="card" data-step="2">
+      <div class="ill"><div class="pie"></div><div class="pl"><b class="r">2 chipmakers</b><br>half of Korea's top index</div></div>
+      <h3>A few firms hold the value</h3><p>Samsung + SK hynix</p></div>
+    <div class="card hot" data-step="3">
+      <div class="ill"><div class="coins"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <h3>Debt is piling up</h3><p>to pay for <b>AI computing</b></p></div>
+    <div class="card ok" data-step="4">
+      <div class="ill"><div class="orbit"><span>AI firms</span><i></i><i></i></div></div>
+      <h3>Money goes in a circle</h3><p>AI firms <b>fund other AI firms</b></p></div>
   </div>
-  <div class="src">Yahoo Finance (2026); CFA Institute (2026); Asia Economy (2026); Federal Reserve (2026); Frost et al., BIS (2026).</div>
+  <div class="src">Yahoo Finance (2026); Asia Economy (2026); Federal Reserve (2026); Frost et al., BIS (2026).</div>
 </section>
 
 <!-- ================= 9 · ASIA FELL FIRST ================= -->
 <section class="slide" data-title="Asia fell first">
   <div class="kicker">Part 1 · Where it shows</div>
-  <h2 class="t">Asia fell first — <em>and hardest</em></h2>
+  <h2 class="t">Asia fell first, <em>and hardest</em></h2>
   <div class="bars">
     <div class="b" data-step="1" style="--w:52%"><div class="nm">Korea · KOSPI<small>Jun → Oct 2026</small></div><div class="tr"><div class="fill"></div></div><div class="v">−38.5%</div></div>
     <div class="b" data-step="2" style="--w:54%"><div class="nm">China · STAR 50<small>Jul → Oct 2026</small></div><div class="tr"><div class="fill"></div></div><div class="v">≈−40%</div></div>
@@ -250,18 +310,19 @@
 <!-- ================= 11 · IF IT BURSTS ================= -->
 <section class="slide" data-title="If it bursts">
   <div class="kicker">Part 1 · The damage</div>
-  <h2 class="t">If it bursts: <em>four ways</em> the damage spreads</h2>
-  <div class="grid4 chan">
-    <div class="card" data-step="1"><div class="icbox"><svg class="ic"><use href="#i-wallet"/></svg></div><h3>People feel poorer</h3><p>and spend less</p></div>
-    <div class="card" data-step="2"><div class="icbox"><svg class="ic"><use href="#i-server"/></svg></div><h3>Wasted capacity</h3><p>chips &amp; data centres nobody needs</p></div>
-    <div class="card" data-step="3"><div class="icbox"><svg class="ic"><use href="#i-down"/></svg></div><h3>Investor losses</h3><p>incl. <b>pension funds</b></p></div>
-    <div class="card hot" data-step="4"><div class="icbox r"><svg class="ic"><use href="#i-bank"/></svg></div><h3 class="r">Banks stop lending</h3><p><b>Most damaging</b></p></div>
+  <h2 class="t">If it bursts, <em>the damage ripples out</em></h2>
+  <div class="ripple">
+    <div class="rg" data-step="1" style="--r:340px"></div>
+    <div class="rg" data-step="2" style="--r:560px"></div>
+    <div class="rg" data-step="3" style="--r:780px"></div>
+    <div class="rg red" data-step="4" style="--r:1000px"></div>
+    <div class="core2"><div class="bub2 popped"><span>POP</span></div></div>
+    <div class="rl2" data-step="1" style="left:720px;top:60px"><div class="icbox"><svg class="ic"><use href="#i-down"/></svg></div><div><h4>Investors lose</h4><p>incl. pension funds</p></div></div>
+    <div class="rl2" data-step="2" style="left:920px;top:210px"><div class="icbox"><svg class="ic"><use href="#i-wallet"/></svg></div><div><h4>People feel poorer</h4><p>and spend less</p></div></div>
+    <div class="rl2" data-step="3" style="left:1100px;top:360px"><div class="icbox"><svg class="ic"><use href="#i-server"/></svg></div><div><h4>Wasted capacity</h4><p>chips nobody needs</p></div></div>
+    <div class="rl2 hot" data-step="4" style="left:1240px;top:510px"><div class="icbox r"><svg class="ic"><use href="#i-bank"/></svg></div><div><h4 class="r">Banks stop lending</h4><p>the most damaging</p></div></div>
   </div>
-  <div class="row" data-step="5" style="margin-top:34px;align-items:center;gap:50px">
-    <div class="num r" style="font-size:150px">≈$1T</div>
-    <p class="lead">exposure of the <b>largest US banks</b> to big tech, data centres, private lenders &amp; utilities</p>
-  </div>
-  <div class="src">Jordà et al. (2015); Federal Reserve (2026).</div>
+  <div class="src">Jordà et al. (2015); Federal Reserve (2026): the largest US banks are already heavily exposed to AI-linked borrowers.</div>
 </section>
 
 <!-- ================= 12 · NEOCLOUD MORPH ================= -->
@@ -301,7 +362,7 @@
 
     <!-- the loan that stays -->
     <div data-k="0:960,820,.5,0; 1:960,820,1,1; 4:960,815,1.3,1"><div class="debt">LOAN</div></div>
-    <div data-k="0:960,915,.5,0; 4:960,910,1,1"><div class="badge r">Customers gone — loans stay</div></div>
+    <div data-k="0:960,915,.5,0; 4:960,910,1,1"><div class="badge r">Customers gone, loans stay</div></div>
 
     <!-- Gensler -->
     <div data-k="0:1590,520,.8,0; 5:1590,500,1,1">
@@ -313,7 +374,7 @@
       <div class="c" data-on="1">It <b>borrows heavily</b> from banks and private lenders…</div>
       <div class="c" data-on="2">…and spends the money on <b>Nvidia AI chips</b>.</div>
       <div class="c" data-on="3">It <b>rents the computing power</b> to AI firms, and uses the rent to repay the loan.</div>
-      <div class="c" data-on="4">If AI firms <b>cut spending</b>, the rent stops — <b>but the loan does not.</b></div>
+      <div class="c" data-on="4">If AI firms <b>cut spending</b>, the rent stops, <b>but the loan does not.</b></div>
       <div class="c" data-on="5">Lenders are left holding the risk.</div>
     </div>
   </div>
@@ -321,14 +382,51 @@
 </section>
 
 <!-- ================= 13 · HOUSEHOLDS ================= -->
-<section class="slide" data-title="Households pay too">
-  <div class="bgphoto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/960px-BalticServers_data_center.jpg" alt=""></div>
+<section class="slide" data-title="Data centres across the US">
   <div class="kicker">Part 1 · Households too</div>
   <h2 class="t">Data centres need <em>huge power</em></h2>
-  <div data-step="1" class="pop"><div class="num xl a">&gt;2×</div></div>
-  <p class="lead" data-step="1">data-centre electricity demand <b>by 2030</b> (IEA)</p>
-  <p class="lbl" data-step="2" style="margin-top:50px">Some estimates link this to <b>higher power bills</b> — the US Energy Secretary disputes it.</p>
-  <div class="src">AP (2026b). Photo: BalticServers.com · CC BY-SA 3.0</div>
+  <div class="dcmap">
+    <div class="dcl">
+      <div class="num l a pop" data-step="3">&gt;2×</div>
+      <p class="lead" data-step="3">data-centre electricity demand <b>by 2030</b> (IEA)</p>
+      <p class="lbl" data-step="4" style="margin-top:36px">Some link this to <b>higher power bills</b>. The US Energy Secretary disputes it.</p>
+    </div>
+    <svg class="usmap" viewBox="40 -45 1080 690">
+      <path class="states" d="M767 386L803 383L809 404L818 435L821 442L824 446L823 449L826 450L823 453L823 457L822 461L825 468L824 475L827 482L817 483L771 488L771 491L776 496L776 500L778 502L775 506L772 507L766 503L765 497L763 496L762 501L761 506L756 505L751 467L752 418L752 390L750 387L767 386ZM330 325L310 468L267 462L243 448L193 418L196 413L201 413L202 411L202 406L199 405L200 396L204 393L206 390L206 384L209 380L213 379L216 376L213 371L211 364L209 360L209 356L211 353L212 348L211 343L213 328L220 329L222 332L224 333L227 329L231 309L301 321L330 325ZM621 355L708 352L710 357L707 360L704 365L717 364L717 369L714 371L713 375L710 379L711 385L709 390L708 393L705 395L704 399L702 400L702 405L699 407L695 413L696 416L693 420L690 428L694 431L692 433L693 439L692 442L640 444L631 444L631 430L628 429L624 431L622 428L622 383L618 355L621 355ZM88 143L104 147L128 154L147 159L136 202L127 233L146 261L165 289L179 311L190 327L209 356L209 360L211 364L213 371L216 376L213 379L209 380L206 384L206 390L204 393L200 396L199 405L202 406L202 411L201 413L196 413L168 410L145 407L144 403L145 398L145 392L143 387L138 379L131 372L129 373L126 371L127 369L125 363L120 363L112 357L112 354L107 349L101 347L96 344L89 343L86 339L89 332L90 326L86 321L87 316L85 315L83 310L81 309L81 306L76 293L73 289L75 281L79 278L77 273L74 273L70 267L70 264L71 261L70 256L72 250L75 251L76 242L73 246L69 246L65 242L66 236L65 230L62 226L61 222L57 214L58 204L61 200L61 192L59 184L55 179L56 174L63 165L65 162L65 159L69 152L70 145L68 143L71 137L88 143ZM365 226L406 231L438 234L475 237L474 262L469 339L450 338L423 336L373 330L362 329L330 325L334 295L337 271L344 224L365 226ZM1014 163L1037 157L1041 172L1040 175L1031 179L1021 181L1018 185L1014 187L1009 191L1007 189L1011 185L1010 183L1006 164L1014 163ZM983 228L982 232L981 234L982 238L986 241L988 247L993 252L998 261L985 263L977 232L979 228L983 228ZM957 255L960 257L958 260L956 257L957 255ZM817 483L827 482L831 489L861 487L889 485L890 490L893 490L893 484L892 480L893 478L899 479L905 479L908 490L912 501L921 516L934 532L932 533L934 541L940 549L949 566L951 571L952 577L953 598L951 599L950 606L948 613L946 612L942 615L935 617L932 615L932 611L926 600L921 599L918 601L914 595L913 590L907 586L906 582L906 577L903 576L904 579L902 580L893 568L889 565L895 554L890 555L888 559L884 554L886 540L885 528L882 526L881 522L877 522L871 517L867 515L866 511L863 510L860 506L851 502L844 504L845 508L842 507L834 513L824 515L822 510L810 503L801 501L794 501L788 502L775 506L778 502L776 500L776 496L771 491L771 488L817 483ZM854 376L851 382L851 385L858 389L860 388L864 393L865 396L869 401L874 404L878 408L884 411L884 414L889 418L895 421L897 425L898 431L901 432L905 438L906 442L911 444L907 453L907 458L906 462L906 466L904 468L905 479L899 479L893 478L892 480L893 484L893 490L890 490L889 485L861 487L831 489L827 482L824 475L825 468L822 461L823 457L823 453L826 450L823 449L824 446L821 442L818 435L809 404L803 383L830 379L844 378L854 376ZM255 3L250 28L254 36L253 43L255 46L259 48L264 58L264 61L268 64L273 67L268 75L267 81L268 85L264 87L265 90L263 93L267 96L272 93L274 91L276 94L276 101L278 107L280 109L279 114L281 116L284 117L285 125L287 127L289 125L295 126L299 125L302 126L306 126L307 128L310 127L315 123L317 128L320 131L310 193L290 190L255 183L201 172L211 126L215 119L214 116L211 115L210 112L216 104L218 103L220 100L221 98L223 95L225 91L230 84L230 81L226 78L225 73L226 69L224 64L225 62L232 29L239 -1L255 3ZM689 199L724 197L742 196L742 201L745 206L749 215L754 275L752 280L755 285L756 290L754 294L753 297L750 303L749 307L747 314L748 316L745 320L748 324L740 327L739 330L741 333L739 335L731 332L726 337L724 338L719 331L721 329L719 325L718 321L712 316L707 313L701 308L701 304L704 298L703 295L705 292L702 290L698 290L696 292L694 291L692 282L686 277L679 271L676 263L676 258L678 254L678 250L683 247L683 243L685 240L686 236L682 232L683 228L691 226L696 222L697 218L699 217L699 212L699 209L694 206L689 199ZM777 211L799 209L803 241L807 276L806 278L808 284L805 285L801 288L796 287L797 292L794 295L793 298L790 299L789 306L786 308L782 306L781 303L777 307L777 310L773 311L772 309L767 312L765 314L760 311L758 312L756 311L754 312L749 313L748 316L747 314L748 308L748 303L753 297L754 294L756 290L755 285L752 280L754 275L749 215L751 217L756 216L762 213L777 211ZM675 175L678 178L681 181L679 184L679 190L681 194L688 196L689 199L694 204L699 209L699 212L699 217L697 218L696 222L691 226L683 228L682 232L686 236L685 240L683 243L683 247L678 250L678 254L675 254L671 249L642 251L616 251L594 251L592 248L593 241L591 235L592 229L588 227L588 223L589 220L588 216L585 214L582 203L578 197L580 193L581 188L582 186L580 184L580 179L579 177L582 177L675 175ZM477 263L603 266L605 268L611 270L607 278L610 280L613 286L617 287L618 343L508 341L469 339L474 262L477 263ZM826 283L831 285L833 283L841 284L843 281L845 280L847 284L849 285L852 288L853 296L856 300L860 303L861 306L865 308L868 309L861 316L855 321L852 325L849 329L848 332L837 337L820 339L805 340L801 341L779 342L754 345L749 344L750 349L725 351L723 348L726 349L727 338L729 332L739 335L741 333L739 330L740 327L748 324L745 320L748 316L749 313L754 312L756 311L758 312L760 311L765 314L767 312L772 309L773 311L777 310L777 307L781 303L782 306L786 308L789 306L790 299L793 298L794 295L797 292L796 287L801 288L805 285L808 284L806 278L807 276L814 275L819 280L820 282L826 283ZM640 444L692 442L694 445L693 451L696 454L697 462L695 468L690 472L689 478L687 477L687 486L684 487L686 492L684 494L725 491L724 500L727 505L729 509L731 512L725 516L730 519L732 515L737 519L737 522L734 524L729 523L730 525L729 529L733 532L740 532L743 536L741 541L737 540L734 536L726 534L725 530L721 531L722 535L720 538L717 539L715 536L710 536L708 540L705 541L701 539L698 539L695 533L690 530L688 531L686 525L680 526L680 523L675 527L671 531L664 530L656 527L651 526L639 527L637 528L636 526L640 517L639 512L640 509L639 506L641 503L644 497L643 491L637 481L637 475L632 470L631 444L640 444ZM1050 127L1047 125L1043 121L1033 89L1028 73L1035 68L1033 67L1035 62L1037 60L1036 58L1038 55L1036 51L1036 44L1038 41L1037 34L1045 12L1048 12L1050 17L1057 13L1060 12L1062 10L1068 12L1072 15L1080 42L1082 48L1088 48L1088 51L1090 53L1090 56L1093 59L1096 57L1102 65L1100 70L1097 69L1096 72L1094 75L1091 75L1087 82L1085 79L1085 83L1082 86L1080 83L1078 85L1074 87L1073 83L1070 85L1072 87L1071 93L1069 98L1066 98L1065 102L1062 103L1061 106L1058 106L1056 104L1053 109L1055 112L1053 113L1053 116L1051 119L1050 127ZM907 246L977 232L985 263L998 261L996 272L994 273L989 276L985 278L984 273L982 272L984 270L980 266L979 268L975 269L973 265L973 258L974 256L971 248L972 243L975 242L974 237L972 238L968 245L967 248L968 255L967 259L969 264L973 268L973 271L975 274L970 273L963 272L960 269L957 272L955 269L957 265L958 260L960 257L957 255L956 257L953 255L949 255L948 251L945 249L942 249L939 243L936 243L932 242L930 244L927 244L927 247L921 247L918 251L915 251L912 256L909 259L907 246ZM1047 132L1051 136L1051 140L1049 144L1050 147L1054 147L1057 150L1058 153L1060 154L1061 156L1067 157L1072 153L1072 157L1064 163L1061 164L1058 162L1055 163L1056 165L1053 167L1050 163L1047 161L1044 155L1042 156L1037 158L1014 163L1006 164L1006 146L1021 143L1042 138L1043 136L1047 132ZM824 206L799 211L777 211L762 213L765 209L767 203L769 200L770 195L771 187L769 180L763 166L764 160L762 154L765 146L766 141L765 138L767 136L767 132L772 130L775 125L776 135L779 130L779 122L780 120L785 118L782 113L785 108L789 108L794 110L798 110L801 113L804 113L810 116L812 115L815 120L813 123L816 127L818 131L818 140L815 143L814 148L810 150L809 156L810 159L814 160L817 156L820 149L826 146L830 148L832 151L835 161L836 166L839 172L839 182L836 184L835 180L833 182L832 189L829 193L829 199L825 204L824 206ZM775 110L776 113L773 114L774 110ZM740 130L737 127L738 124L734 123L735 120L735 115L731 113L729 110L721 108L719 109L711 106L693 102L691 98L687 96L694 93L697 90L704 88L709 84L713 81L718 77L721 74L724 71L728 73L722 81L721 84L721 88L724 85L730 85L735 87L740 93L743 94L747 93L752 95L761 88L766 87L772 86L777 84L780 83L781 90L785 91L788 89L790 91L792 89L797 87L798 96L801 99L804 100L804 97L808 97L810 99L809 101L799 101L794 103L789 100L788 103L789 105L783 102L777 101L774 101L772 104L767 106L762 106L760 107L760 110L755 113L755 110L752 109L752 113L748 113L746 115L744 121L739 129ZM713 59L709 63L707 61L717 54L715 58L713 59ZM659 94L655 95L655 110L654 112L649 114L645 120L645 123L647 124L650 127L648 131L648 135L647 144L652 149L656 149L658 152L663 154L665 157L670 162L673 162L677 168L676 172L677 175L582 177L582 131L578 128L575 123L580 118L580 115L580 105L577 102L576 97L576 90L575 73L572 64L571 60L570 49L571 46L569 38L604 38L604 28L607 29L610 31L612 44L614 45L619 45L620 47L627 47L627 50L633 49L637 46L641 47L645 49L647 51L652 56L653 54L657 53L658 55L663 56L663 59L666 60L671 59L674 56L678 55L679 58L682 57L686 58L690 57L695 60L699 59L693 64L685 67L680 70L673 77L670 81L666 86L658 92L659 94ZM745 388L750 387L752 390L752 418L751 467L756 505L753 506L748 506L746 505L741 506L734 510L731 512L729 509L727 505L724 500L725 491L684 494L686 492L684 487L687 486L687 477L689 478L690 472L695 468L697 462L696 454L693 451L693 446L692 442L693 439L692 433L694 431L690 428L693 420L696 416L695 413L699 409L702 405L702 400L704 399L705 395L708 393L707 390L745 388ZM669 249L675 254L678 254L676 258L676 263L679 271L686 277L692 282L694 291L696 292L698 290L702 290L705 292L703 295L704 298L701 304L701 308L707 313L710 316L718 321L719 325L721 329L719 331L724 338L727 338L726 349L723 348L723 351L720 351L721 357L717 364L704 365L707 360L710 357L708 352L621 355L618 355L618 343L617 287L613 286L610 280L607 278L611 270L605 268L603 266L599 259L594 251L616 251L642 251L669 249ZM455 32L453 61L448 109L446 133L413 130L357 123L322 118L320 131L317 128L315 123L310 127L307 128L306 126L302 126L299 125L295 126L289 125L287 127L285 125L284 117L281 116L279 114L280 109L278 107L276 101L276 96L274 91L272 93L267 96L263 93L265 90L264 87L268 85L267 81L268 75L273 67L268 66L264 61L264 58L259 50L255 46L253 43L254 36L250 28L255 3L331 17L365 22L455 32ZM455 184L486 187L544 189L554 195L556 193L559 193L568 193L577 198L578 202L582 203L585 214L588 216L589 220L588 223L588 227L592 229L591 235L593 241L592 248L594 251L599 259L603 266L477 263L474 262L475 237L438 234L442 183L455 184ZM201 172L255 183L231 309L227 329L224 333L222 332L220 329L213 328L211 343L212 348L211 353L209 356L190 327L179 311L165 289L146 261L127 233L136 202L147 159L170 165L201 172ZM1028 73L1033 89L1043 121L1047 123L1050 127L1049 132L1043 136L1042 138L1021 143L1019 141L1018 138L1019 136L1018 133L1017 122L1019 116L1019 110L1020 108L1018 102L1023 98L1025 93L1022 89L1024 85L1023 82L1024 75L1028 75ZM998 190L1005 192L1004 200L1002 202L1001 206L1006 207L1008 210L1008 224L1005 235L1002 239L1000 246L997 242L991 241L983 237L982 234L983 228L988 225L993 218L993 215L987 212L986 208L983 208L982 205L984 200L982 198L986 192L986 189L988 187L998 190ZM362 329L373 330L423 336L450 338L449 350L443 414L441 439L439 465L364 458L363 460L365 463L329 459L328 470L310 468L330 325L362 329ZM991 90L992 96L993 100L995 104L996 109L995 115L998 121L1002 127L1005 144L1006 146L1006 163L1010 183L1011 185L1007 189L1009 191L1018 192L1019 190L1026 188L1029 186L1034 181L1035 184L1038 184L1032 190L1019 198L1014 201L1010 202L1007 204L1004 200L1005 192L998 190L988 187L987 185L984 186L980 182L979 178L977 176L972 173L892 189L891 183L901 173L902 170L905 167L903 163L901 162L899 155L909 151L918 149L922 149L927 151L929 149L937 148L941 145L945 140L948 139L947 132L948 128L943 126L944 122L950 117L952 113L958 102L965 96L977 94L991 90ZM891 330L905 328L920 326L992 311L997 321L991 321L984 326L979 328L980 330L985 328L992 326L994 328L997 326L1000 332L999 335L997 336L993 343L987 345L987 349L990 353L993 353L990 361L986 361L980 363L976 366L970 372L965 379L964 388L959 387L952 390L925 370L902 373L902 370L898 367L896 369L896 366L870 369L865 370L861 373L854 376L844 378L830 379L829 373L833 372L834 368L839 364L844 363L849 358L854 356L857 350L860 348L861 350L868 344L872 345L874 339L877 338L877 332L891 330ZM569 38L571 46L570 49L571 60L572 64L575 73L576 89L576 97L577 102L580 105L580 115L448 109L453 61L455 32L569 38ZM878 192L883 226L881 228L883 230L883 234L882 241L881 250L875 260L873 261L871 260L869 264L865 269L866 272L864 274L861 271L858 278L860 281L858 283L857 287L852 288L849 285L847 284L845 280L843 281L841 284L833 283L831 285L826 283L820 282L819 280L814 275L807 276L803 241L799 211L824 206L832 209L835 211L836 208L841 212L844 213L852 208L857 208L862 203L869 197L878 192ZM508 341L618 343L618 355L622 383L622 428L614 426L612 423L606 420L605 423L599 422L593 424L591 422L587 423L583 427L581 425L577 423L572 423L571 420L565 426L564 423L561 424L560 422L555 420L551 423L549 419L545 416L541 415L538 417L537 415L532 415L528 413L524 413L522 408L516 407L513 408L509 403L509 354L473 352L449 350L450 338L469 339L508 341ZM119 41L123 45L124 48L123 56L131 61L139 59L144 60L149 63L159 64L161 66L167 66L171 65L180 65L186 66L189 65L225 73L226 78L230 81L230 84L225 91L223 95L221 98L220 100L218 103L216 104L210 112L211 115L214 116L215 119L211 126L201 172L170 165L147 159L128 154L104 147L88 143L71 137L69 134L70 126L72 120L71 115L74 112L77 106L82 99L85 94L93 74L94 71L98 62L103 50L104 43L106 39L114 37L116 41L119 41ZM891 183L892 189L972 173L975 176L979 178L980 182L984 186L987 185L988 187L986 189L986 192L982 198L984 200L982 205L983 208L986 208L987 212L993 215L993 218L988 223L983 228L979 228L977 232L907 246L887 249L883 226L878 192L881 190L891 182ZM1050 163L1053 167L1049 169L1050 163ZM1042 156L1044 155L1047 161L1049 162L1046 167L1047 172L1040 175L1041 172L1037 158L1042 156ZM861 373L865 370L870 369L896 366L896 369L898 367L902 370L902 373L925 370L952 390L949 392L945 397L942 404L942 409L939 414L935 415L934 418L930 422L928 426L923 428L919 433L915 438L911 444L906 442L905 438L901 432L898 431L897 425L895 421L889 418L884 414L884 411L878 408L874 404L869 401L865 396L864 393L860 388L858 389L851 385L851 382L854 376L861 373ZM448 109L580 115L580 118L575 123L578 128L582 131L582 177L579 177L580 179L580 184L582 186L581 188L580 193L578 197L582 203L578 202L577 198L568 193L559 193L556 193L554 195L545 190L486 187L455 184L442 183L446 133L448 109ZM750 349L749 344L754 345L779 342L801 341L805 340L820 339L837 337L877 332L877 338L874 339L872 345L868 344L861 350L860 348L857 350L854 356L849 358L844 363L839 364L834 368L833 372L829 373L830 379L803 383L767 386L750 387L745 388L707 390L711 385L710 379L713 375L714 371L717 369L717 364L721 357L720 351L723 351L750 349ZM473 352L509 354L507 403L513 408L516 407L522 408L524 413L528 413L532 415L537 415L538 417L541 415L545 416L547 419L551 423L555 420L560 422L561 424L564 423L565 426L571 420L572 423L577 423L581 425L583 427L587 423L591 422L593 424L598 421L605 423L606 420L612 423L614 426L622 428L624 431L628 429L631 430L631 444L632 470L637 475L637 481L643 491L644 497L641 503L639 506L640 509L639 512L640 517L636 526L637 528L634 529L623 532L618 530L618 526L615 529L612 532L614 534L614 538L610 543L604 550L590 556L585 557L579 556L577 553L575 554L581 561L577 563L573 561L572 566L567 570L562 579L558 588L556 587L555 591L558 590L556 597L554 601L557 603L557 610L560 613L560 618L562 622L555 624L552 621L547 620L540 620L534 616L529 615L525 612L521 610L518 607L516 600L512 595L512 591L511 587L512 583L509 579L506 579L503 575L502 570L499 566L494 562L492 555L490 552L487 546L487 541L484 538L479 534L478 532L474 530L471 524L462 522L456 522L451 520L450 522L445 523L440 528L437 536L432 541L429 541L424 536L411 529L408 525L403 522L400 514L400 508L397 502L397 498L395 494L387 489L383 483L379 481L376 475L371 472L368 465L365 463L363 460L364 458L439 465L441 439L443 414L448 350L473 352ZM290 190L310 193L306 218L344 224L337 271L334 293L330 325L301 321L231 309L255 183L290 190ZM1023 82L1024 85L1022 89L1025 93L1023 98L1018 102L1020 108L1019 110L1019 116L1017 122L1018 133L1019 136L1018 138L1019 141L1021 143L1006 146L1005 144L1002 127L998 123L995 115L996 109L995 104L993 100L992 96L991 90L1009 86L1023 82ZM994 273L996 272L995 277L993 279L992 285L990 295L987 298L985 294L986 286L989 276L994 273ZM930 248L941 255L942 249L945 249L948 251L949 255L953 255L956 257L958 260L957 265L955 266L954 270L956 272L961 271L962 274L969 275L972 277L978 280L977 287L981 292L978 295L979 298L982 300L980 303L975 300L974 302L978 304L988 303L992 311L920 326L905 328L891 330L877 332L837 337L848 332L849 329L852 327L855 323L861 316L868 309L871 315L875 316L881 312L884 314L888 312L897 305L898 307L901 304L900 299L902 295L905 291L905 286L908 281L909 275L913 277L916 278L918 276L920 266L923 268L930 256L930 248ZM239 -1L232 29L225 62L224 64L226 69L225 73L189 65L186 66L180 65L171 65L167 66L161 66L159 64L149 65L144 60L139 59L131 61L123 56L124 48L123 45L120 41L116 41L114 37L111 36L108 36L105 33L107 30L110 29L108 23L110 9L109 7L110 -3L108 -7L109 -15L112 -19L114 -16L120 -11L125 -9L129 -7L134 -7L135 -4L139 -3L140 3L141 10L140 17L142 11L144 6L148 1L146 -2L147 -6L147 -11L149 -14L149 -18L146 -19L145 -22L146 -25L239 -1ZM142 -8L143 -4L141 -6L142 -8ZM139 -16L142 -19L143 -14L141 -11L138 -13L139 -16ZM883 226L887 249L907 246L909 259L912 256L915 251L918 251L921 247L927 247L927 244L930 244L932 242L936 243L939 243L942 249L941 255L930 248L930 256L923 268L920 266L918 276L916 278L913 277L909 275L908 281L905 286L905 291L902 295L900 299L901 304L898 307L897 305L888 312L884 314L881 312L877 316L871 315L868 311L865 308L861 306L860 303L856 300L853 296L852 288L857 287L858 283L860 281L858 278L861 271L864 274L866 272L865 269L867 264L871 260L873 261L875 260L881 250L882 241L883 234L883 230L881 228L883 226ZM687 96L691 98L693 102L711 106L719 109L721 108L729 110L731 113L735 115L735 120L734 123L738 124L737 127L740 130L739 133L736 134L734 140L733 144L738 142L740 136L744 134L746 127L750 126L750 129L747 132L743 143L742 149L743 153L741 155L740 161L741 166L740 169L738 177L739 183L742 189L742 196L724 197L689 199L688 196L681 194L679 190L679 184L681 181L678 178L677 175L676 172L677 168L673 162L670 162L665 157L663 154L658 152L656 149L652 149L647 144L648 135L648 131L650 127L647 124L645 123L645 120L649 114L654 112L655 110L655 95L658 93L663 94L675 90L680 87L681 89L679 92L685 96ZM357 123L413 130L446 133L442 183L438 234L406 231L365 226L344 224L306 218L310 193L320 131L322 118L357 123Z"/>
+<g class="hub s3" data-step="1" style="--dl:0.09s"><circle class="glow" cx="948" cy="256" r="50"/><circle class="dc" cx="933" cy="263" r="5"/><circle class="dc" cx="940" cy="259" r="5"/><circle class="dc" cx="933" cy="278" r="5"/><circle class="dc" cx="928" cy="274" r="5"/><circle class="dc" cx="936" cy="271" r="5"/><circle class="dc" cx="950" cy="233" r="5"/><circle class="dc" cx="960" cy="230" r="5"/><circle class="dc" cx="940" cy="262" r="5"/><circle class="dc" cx="948" cy="256" r="5"/><circle class="dc" cx="937" cy="283" r="5"/><circle class="dc" cx="952" cy="245" r="5"/><circle class="dc" cx="961" cy="278" r="5"/><circle class="dc" cx="965" cy="281" r="5"/><circle class="dc" cx="934" cy="239" r="5"/><circle class="dc" cx="974" cy="236" r="5"/><circle class="dc" cx="938" cy="264" r="5"/><circle class="dc" cx="956" cy="246" r="5"/><circle class="dc" cx="943" cy="226" r="5"/><circle class="dc" cx="956" cy="252" r="5"/><circle class="dc" cx="971" cy="260" r="5"/><circle class="dc" cx="930" cy="256" r="5"/><circle class="dc" cx="964" cy="226" r="5"/><text x="948" y="208">Northern Virginia</text></g>
+<g class="hub s2" data-step="1" style="--dl:0.35s"><circle class="glow" cx="571" cy="449" r="38"/><circle class="dc" cx="567" cy="438" r="5"/><circle class="dc" cx="571" cy="438" r="5"/><circle class="dc" cx="566" cy="436" r="5"/><circle class="dc" cx="580" cy="465" r="5"/><circle class="dc" cx="587" cy="447" r="5"/><circle class="dc" cx="554" cy="463" r="5"/><circle class="dc" cx="568" cy="432" r="5"/><circle class="dc" cx="551" cy="458" r="5"/><circle class="dc" cx="558" cy="454" r="5"/><circle class="dc" cx="577" cy="459" r="5"/><circle class="dc" cx="557" cy="449" r="5"/><text x="571" y="413">Dallas-Fort Worth</text></g>
+<g class="hub s2" data-step="1" style="--dl:0.29s"><circle class="glow" cx="255" cy="405" r="38"/><circle class="dc" cx="237" cy="415" r="5"/><circle class="dc" cx="270" cy="407" r="5"/><circle class="dc" cx="250" cy="394" r="5"/><circle class="dc" cx="244" cy="411" r="5"/><circle class="dc" cx="251" cy="407" r="5"/><circle class="dc" cx="264" cy="394" r="5"/><circle class="dc" cx="275" cy="403" r="5"/><circle class="dc" cx="274" cy="404" r="5"/><circle class="dc" cx="235" cy="409" r="5"/><circle class="dc" cx="275" cy="413" r="5"/><circle class="dc" cx="253" cy="416" r="5"/><text x="255" y="369">Phoenix</text></g>
+<g class="hub s2" data-step="1" style="--dl:0.61s"><circle class="glow" cx="741" cy="212" r="38"/><circle class="dc" cx="749" cy="223" r="5"/><circle class="dc" cx="743" cy="218" r="5"/><circle class="dc" cx="727" cy="216" r="5"/><circle class="dc" cx="744" cy="195" r="5"/><circle class="dc" cx="731" cy="195" r="5"/><circle class="dc" cx="758" cy="200" r="5"/><circle class="dc" cx="749" cy="214" r="5"/><circle class="dc" cx="727" cy="212" r="5"/><circle class="dc" cx="737" cy="191" r="5"/><circle class="dc" cx="759" cy="218" r="5"/><circle class="dc" cx="747" cy="219" r="5"/><text x="741" y="176">Chicago</text></g>
+<g class="hub s2" data-step="1" style="--dl:0.24s"><circle class="glow" cx="79" cy="264" r="38"/><circle class="dc" cx="87" cy="261" r="5"/><circle class="dc" cx="66" cy="279" r="5"/><circle class="dc" cx="87" cy="258" r="5"/><circle class="dc" cx="79" cy="285" r="5"/><circle class="dc" cx="64" cy="275" r="5"/><circle class="dc" cx="69" cy="253" r="5"/><circle class="dc" cx="73" cy="250" r="5"/><circle class="dc" cx="80" cy="256" r="5"/><circle class="dc" cx="68" cy="253" r="5"/><circle class="dc" cx="73" cy="246" r="5"/><circle class="dc" cx="93" cy="271" r="5"/><text x="79" y="228">Silicon Valley</text></g>
+<g class="hub s2" data-step="1" style="--dl:0.52s"><circle class="glow" cx="832" cy="411" r="38"/><circle class="dc" cx="811" cy="405" r="5"/><circle class="dc" cx="835" cy="429" r="5"/><circle class="dc" cx="830" cy="432" r="5"/><circle class="dc" cx="853" cy="409" r="5"/><circle class="dc" cx="831" cy="406" r="5"/><circle class="dc" cx="841" cy="409" r="5"/><circle class="dc" cx="848" cy="426" r="5"/><circle class="dc" cx="848" cy="420" r="5"/><circle class="dc" cx="835" cy="395" r="5"/><circle class="dc" cx="847" cy="399" r="5"/><circle class="dc" cx="840" cy="415" r="5"/><text x="832" y="375">Atlanta</text></g>
+<g class="hub s2" data-step="1" style="--dl:0.79s"><circle class="glow" cx="839" cy="250" r="38"/><circle class="dc" cx="844" cy="232" r="5"/><circle class="dc" cx="823" cy="248" r="5"/><circle class="dc" cx="850" cy="245" r="5"/><circle class="dc" cx="850" cy="235" r="5"/><circle class="dc" cx="841" cy="235" r="5"/><circle class="dc" cx="840" cy="254" r="5"/><circle class="dc" cx="838" cy="257" r="5"/><circle class="dc" cx="855" cy="241" r="5"/><circle class="dc" cx="840" cy="247" r="5"/><circle class="dc" cx="823" cy="254" r="5"/><circle class="dc" cx="848" cy="254" r="5"/><text x="839" y="214">Columbus</text></g>
+<g class="hub s2" data-step="1" style="--dl:0.38s"><circle class="glow" cx="118" cy="58" r="38"/><circle class="dc" cx="98" cy="66" r="5"/><circle class="dc" cx="109" cy="68" r="5"/><circle class="dc" cx="101" cy="45" r="5"/><circle class="dc" cx="111" cy="55" r="5"/><circle class="dc" cx="123" cy="59" r="5"/><circle class="dc" cx="123" cy="65" r="5"/><circle class="dc" cx="118" cy="62" r="5"/><circle class="dc" cx="137" cy="67" r="5"/><circle class="dc" cx="108" cy="66" r="5"/><circle class="dc" cx="131" cy="43" r="5"/><circle class="dc" cx="113" cy="46" r="5"/><text x="118" y="22">Oregon</text></g>
+<g class="hub s1" data-step="2" style="--dl:0.76s"><circle class="glow" cx="182" cy="31" r="29"/><circle class="dc" cx="171" cy="34" r="5"/><circle class="dc" cx="185" cy="21" r="5"/><circle class="dc" cx="182" cy="34" r="5"/><circle class="dc" cx="183" cy="34" r="5"/><circle class="dc" cx="192" cy="35" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.41s"><circle class="glow" cx="635" cy="225" r="29"/><circle class="dc" cx="643" cy="227" r="5"/><circle class="dc" cx="629" cy="234" r="5"/><circle class="dc" cx="634" cy="213" r="5"/><circle class="dc" cx="629" cy="224" r="5"/><circle class="dc" cx="631" cy="233" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.43s"><circle class="glow" cx="289" cy="221" r="29"/><circle class="dc" cx="300" cy="225" r="5"/><circle class="dc" cx="288" cy="232" r="5"/><circle class="dc" cx="285" cy="210" r="5"/><circle class="dc" cx="289" cy="212" r="5"/><circle class="dc" cx="300" cy="227" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.27s"><circle class="glow" cx="134" cy="221" r="29"/><circle class="dc" cx="129" cy="216" r="5"/><circle class="dc" cx="128" cy="221" r="5"/><circle class="dc" cx="128" cy="221" r="5"/><circle class="dc" cx="143" cy="227" r="5"/><circle class="dc" cx="130" cy="211" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.29s"><circle class="glow" cx="131" cy="364" r="29"/><circle class="dc" cx="140" cy="373" r="5"/><circle class="dc" cx="123" cy="370" r="5"/><circle class="dc" cx="124" cy="363" r="5"/><circle class="dc" cx="122" cy="362" r="5"/><circle class="dc" cx="125" cy="372" r="5"/></g>
+<g class="hub s2" data-step="1" style="--dl:0.47s"><circle class="glow" cx="1001" cy="200" r="38"/><circle class="dc" cx="992" cy="192" r="5"/><circle class="dc" cx="1003" cy="203" r="5"/><circle class="dc" cx="994" cy="216" r="5"/><circle class="dc" cx="1005" cy="183" r="5"/><circle class="dc" cx="990" cy="204" r="5"/><circle class="dc" cx="1001" cy="184" r="5"/><circle class="dc" cx="991" cy="198" r="5"/><circle class="dc" cx="1010" cy="187" r="5"/><circle class="dc" cx="1002" cy="221" r="5"/><circle class="dc" cx="1004" cy="189" r="5"/><circle class="dc" cx="1002" cy="207" r="5"/><text x="1001" y="164">New York / New Jersey</text></g>
+<g class="hub s1" data-step="2" style="--dl:0.08s"><circle class="glow" cx="205" cy="325" r="29"/><circle class="dc" cx="203" cy="326" r="5"/><circle class="dc" cx="198" cy="331" r="5"/><circle class="dc" cx="197" cy="334" r="5"/><circle class="dc" cx="211" cy="316" r="5"/><circle class="dc" cx="197" cy="324" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.28s"><circle class="glow" cx="417" cy="265" r="29"/><circle class="dc" cx="424" cy="267" r="5"/><circle class="dc" cx="411" cy="255" r="5"/><circle class="dc" cx="420" cy="273" r="5"/><circle class="dc" cx="413" cy="266" r="5"/><circle class="dc" cx="415" cy="268" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.75s"><circle class="glow" cx="591" cy="234" r="29"/><circle class="dc" cx="583" cy="234" r="5"/><circle class="dc" cx="583" cy="233" r="5"/><circle class="dc" cx="600" cy="229" r="5"/><circle class="dc" cx="594" cy="233" r="5"/><circle class="dc" cx="590" cy="231" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.53s"><circle class="glow" cx="535" cy="535" r="29"/><circle class="dc" cx="538" cy="545" r="5"/><circle class="dc" cx="537" cy="537" r="5"/><circle class="dc" cx="543" cy="535" r="5"/><circle class="dc" cx="544" cy="537" r="5"/><circle class="dc" cx="546" cy="529" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.65s"><circle class="glow" cx="604" cy="527" r="29"/><circle class="dc" cx="597" cy="520" r="5"/><circle class="dc" cx="596" cy="522" r="5"/><circle class="dc" cx="617" cy="526" r="5"/><circle class="dc" cx="616" cy="523" r="5"/><circle class="dc" cx="603" cy="532" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.76s"><circle class="glow" cx="511" cy="457" r="29"/><circle class="dc" cx="503" cy="451" r="5"/><circle class="dc" cx="518" cy="466" r="5"/><circle class="dc" cx="521" cy="454" r="5"/><circle class="dc" cx="503" cy="454" r="5"/><circle class="dc" cx="503" cy="463" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.28s"><circle class="glow" cx="899" cy="363" r="29"/><circle class="dc" cx="903" cy="369" r="5"/><circle class="dc" cx="905" cy="358" r="5"/><circle class="dc" cx="889" cy="360" r="5"/><circle class="dc" cx="907" cy="355" r="5"/><circle class="dc" cx="889" cy="361" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.50s"><circle class="glow" cx="618" cy="289" r="29"/><circle class="dc" cx="614" cy="298" r="5"/><circle class="dc" cx="620" cy="301" r="5"/><circle class="dc" cx="609" cy="284" r="5"/><circle class="dc" cx="620" cy="287" r="5"/><circle class="dc" cx="608" cy="283" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.45s"><circle class="glow" cx="639" cy="139" r="29"/><circle class="dc" cx="643" cy="145" r="5"/><circle class="dc" cx="636" cy="149" r="5"/><circle class="dc" cx="639" cy="136" r="5"/><circle class="dc" cx="646" cy="135" r="5"/><circle class="dc" cx="641" cy="151" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.44s"><circle class="glow" cx="552" cy="514" r="29"/><circle class="dc" cx="547" cy="518" r="5"/><circle class="dc" cx="557" cy="520" r="5"/><circle class="dc" cx="555" cy="506" r="5"/><circle class="dc" cx="548" cy="518" r="5"/><circle class="dc" cx="544" cy="505" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.73s"><circle class="glow" cx="894" cy="229" r="29"/><circle class="dc" cx="896" cy="231" r="5"/><circle class="dc" cx="891" cy="226" r="5"/><circle class="dc" cx="896" cy="232" r="5"/><circle class="dc" cx="899" cy="237" r="5"/><circle class="dc" cx="892" cy="232" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.35s"><circle class="glow" cx="1048" cy="145" r="29"/><circle class="dc" cx="1050" cy="140" r="5"/><circle class="dc" cx="1048" cy="146" r="5"/><circle class="dc" cx="1044" cy="152" r="5"/><circle class="dc" cx="1048" cy="146" r="5"/><circle class="dc" cx="1052" cy="147" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.45s"><circle class="glow" cx="952" cy="598" r="29"/><circle class="dc" cx="947" cy="595" r="5"/><circle class="dc" cx="956" cy="607" r="5"/><circle class="dc" cx="957" cy="588" r="5"/><circle class="dc" cx="945" cy="592" r="5"/><circle class="dc" cx="961" cy="601" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.32s"><circle class="glow" cx="143" cy="11" r="29"/><circle class="dc" cx="149" cy="5" r="5"/><circle class="dc" cx="148" cy="1" r="5"/><circle class="dc" cx="131" cy="12" r="5"/><circle class="dc" cx="133" cy="7" r="5"/><circle class="dc" cx="146" cy="16" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.57s"><circle class="glow" cx="776" cy="355" r="29"/><circle class="dc" cx="780" cy="363" r="5"/><circle class="dc" cx="779" cy="354" r="5"/><circle class="dc" cx="786" cy="354" r="5"/><circle class="dc" cx="769" cy="349" r="5"/><circle class="dc" cx="776" cy="349" r="5"/></g>
+<g class="hub s1" data-step="2" style="--dl:0.18s"><circle class="glow" cx="956" cy="293" r="29"/><circle class="dc" cx="962" cy="297" r="5"/><circle class="dc" cx="963" cy="296" r="5"/><circle class="dc" cx="954" cy="294" r="5"/><circle class="dc" cx="961" cy="291" r="5"/><circle class="dc" cx="952" cy="288" r="5"/></g>
+    </svg>
+  </div>
+  <div class="maplegend"><i></i>each dot = data centres in a major hub (illustrative, not a full count)</div>
+  <div class="src">AP (2026b). Hub locations: public industry maps, simplified. State outlines: US Census-based GeoJSON (PublicaMundi).</div>
 </section>
 
 <!-- ================= 14 · DEBATE ================= -->
@@ -346,7 +444,7 @@
     </div>
     <div class="vs" data-step="1">VS</div>
     <div class="side" data-step="2">
-      <div class="tag r">“But a fall would be amplified” — IMF</div>
+      <div class="tag r">IMF: “But a fall would be amplified”</div>
       <div class="amp">
         <div data-step="2"><svg class="ic"><use href="#i-coins"/></svg>High debt</div>
         <div data-step="3"><svg class="ic"><use href="#i-layers"/></svg>Risk in a few firms</div>
@@ -354,7 +452,7 @@
       </div>
     </div>
   </div>
-  <div class="banner" data-step="5" style="margin-top:40px"><svg class="ic"><use href="#i-target"/></svg><span><b class="y">OpenAI shows all three</b> — so that is where we look next.</span></div>
+  <div class="banner" data-step="5" style="margin-top:40px"><svg class="ic"><use href="#i-target"/></svg><span><b class="y">OpenAI shows all three</b>, so that is where we look next.</span></div>
   <div class="src">MPA (2026); IMF (2026). Photo: Jensen Huang, Prime Minister's Office (India) · GODL-India</div>
 </section>
 
@@ -393,23 +491,43 @@
   <div class="src">Loizos (2019).</div>
 </section>
 
-<!-- ================= 17 · 70× ================= -->
-<section class="slide" data-title="Promises vs revenue">
+<!-- ================= 17 · CASH FLOW MORPH ================= -->
+<section class="slide" data-title="Money in vs money out (animated)" data-steps="4">
   <div class="kicker">Part 2 · OpenAI at the centre</div>
-  <h2 class="t">The promise is <em>70×</em> the revenue</h2>
-  <div class="pv">
-    <div class="vis">
-      <div class="big"><div><div class="num">$1.4T</div><div class="lbl">promised computing<br>8 years · Nov 2025</div></div></div>
-      <div class="sm"></div>
-      <div class="sml"><div class="num s g">$20B</div><div class="lbl" style="margin-top:0">revenue a year</div></div>
-      <div class="x70 pop" data-step="1"><div class="num xl r">70×</div><div class="lbl" style="margin-top:0">our calculation · areas to scale</div></div>
+  <h2 class="t">Money in vs <em>money promised out</em></h2>
+  <div class="scene">
+    <svg class="pipes" viewBox="0 0 1920 1080">
+      <path class="pipe in" data-on="1-4" d="M470 640 L 830 640"/>
+      <path class="pipe out" data-on="2-4" d="M1095 640 L 1440 640"/>
+      <path class="pipe loop" data-on="3-4" d="M1540 370 C 1420 230, 1100 230, 990 505"/>
+    </svg>
+
+    <div data-k="0:330,640,.6,0; 1:330,640,1,1"><div class="tile sm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ChatGPT-Logo.svg/960px-ChatGPT-Logo.svg.png" alt="ChatGPT" style="max-height:70px">Users &amp; businesses<small>pay for ChatGPT</small></div></div>
+    <div data-k="0:960,640,1.15,1; 1:960,640,1,1" data-c="4:alarm"><div class="tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/OpenAI_logo_2025_%28symbol%29.svg/960px-OpenAI_logo_2025_%28symbol%29.svg.png" alt="OpenAI" style="max-height:110px">OpenAI</div></div>
+
+    <div class="partners" data-k="0:1640,640,.7,0; 2:1640,640,1,1">
+      <div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nvidia_logo.svg/960px-Nvidia_logo.svg.png" alt="Nvidia"></div>
+      <div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Oracle_logo.svg/960px-Oracle_logo.svg.png" alt="Oracle"></div>
+      <div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Microsoft_logo_%282012%29.svg/960px-Microsoft_logo_%282012%29.svg.png" alt="Microsoft"></div>
+      <div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/AMD_Logo.svg/960px-AMD_Logo.svg.png" alt="AMD"></div>
+      <div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/960px-Amazon_logo.svg.png" alt="Amazon"></div>
+      <span>compute partners</span>
     </div>
-    <div style="display:flex;flex-direction:column;gap:36px">
-      <div class="card" data-step="2"><div class="tag">Even at the faster 2026 pace</div><div class="num s">35 years</div><p style="margin-top:10px">of revenue to cover it</p></div>
-      <div class="card hot" data-step="3"><div class="tag r">HSBC's optimistic case</div><div class="num s r">$207B short</div><p style="margin-top:10px">even with <b>3 billion users</b> by 2030</p></div>
+
+    <div data-k="0:650,575,.6,0; 1:650,570,1,1"><div class="badge g">≈$20B a year</div></div>
+    <div data-k="0:1270,520,.6,0; 2:1270,515,1,1"><div class="badge r">≈$1.4T promised · 8 yrs</div></div>
+    <div data-k="0:1270,240,.6,0; 3:1270,235,1,1"><div class="badge">partners invest in OpenAI</div></div>
+    <div data-k="0:960,860,.6,0; 4:960,850,1,1"><div class="badge r" style="font-size:30px">gap filled by partners &amp; lenders</div></div>
+
+    <div class="caps">
+      <div class="c" data-on="0">Where does OpenAI's money <b>come from</b>, and where is it <b>promised to go</b>?</div>
+      <div class="c" data-on="1">Money <b>in</b>: people and companies paying for ChatGPT.</div>
+      <div class="c" data-on="2">Money <b>out</b>: computing promised to its partners, a pipe about <b>70× wider</b>.</div>
+      <div class="c" data-on="3">The gap is partly filled by <b>the same partners</b> investing in OpenAI. The circle closes.</div>
+      <div class="c" data-on="4">Even HSBC's optimistic case says OpenAI <b>still runs short</b>. The risk sits with partners and lenders.</div>
     </div>
   </div>
-  <div class="src">Bort (2025); Cohen (2026); Fortune (2025). 70× and 35 years are our calculations. OpenAI's figures are unaudited.</div>
+  <div class="src top">Bort (2025); Cohen (2026); Fortune (2025); CRS (2026a). Pipe widths drawn to scale (our calculation). Unaudited.</div>
 </section>
 
 <!-- ================= 18 · REVENUE vs LOSS ================= -->
@@ -420,21 +538,20 @@
     <div>
       <div class="legend"><span><i style="background:var(--blue)"></i>Revenue</span><span><i style="background:var(--red)"></i>Operating loss</span><span>($ billions)</span></div>
       <div class="chart">
-        <div class="grp" data-step="1"><div class="pair"><div class="bar rev" style="--h:272px"><span class="bl">13.1</span></div><div class="bar loss" style="--h:434px"><span class="r">20.9</span></div></div><div class="gl">2025 · full year</div></div>
-        <div class="grp" data-step="2"><div class="pair"><div class="bar rev" style="--h:139px"><span class="bl">6.7</span></div><div class="bar loss" style="--h:210px"><span class="r">10.1</span></div></div><div class="gl">Q2 2026</div></div>
-        <div class="grp" data-step="3"><div class="pair"><div class="bar rev" style="--h:207px"><span class="bl">10.0</span></div><div class="bar loss" style="--h:226px"><span class="r">10.9</span></div></div><div class="gl">Q3 2026</div></div>
+        <div class="grp" data-step="1"><div class="pair"><div class="bar rev" style="--h:139px"><span class="bl">6.7</span></div><div class="bar loss" style="--h:210px"><span class="r">10.1</span></div></div><div class="gl">Q2 2026</div></div>
+        <div class="grp" data-step="2"><div class="pair"><div class="bar rev" style="--h:207px"><span class="bl">10.0</span></div><div class="bar loss" style="--h:226px"><span class="r">10.9</span></div></div><div class="gl">Q3 2026</div></div>
       </div>
     </div>
     <div style="display:flex;flex-direction:column;gap:34px">
-      <div class="card hot pop" data-step="4"><div class="num r">$1.09</div><p style="margin-top:12px">lost for every <b>$1</b> earned (Q3 2026)</p></div>
-      <div class="card ok" data-step="5"><div class="tag g">Rival Anthropic, same quarter</div><p><span class="num xs bl">≈$17B</span> revenue<br><span class="num xs g">$567M</span> loss</p></div>
+      <div class="card hot pop" data-step="3"><div class="num r">$1.09</div><p style="margin-top:12px">lost for every <b>$1</b> earned (Q3 2026)</p></div>
+      <div class="card ok" data-step="4"><div class="tag g">Not unavoidable</div><h3>Rival Anthropic: <span class="g">more revenue, far smaller loss</span></h3></div>
     </div>
   </div>
-  <div class="src">Tolomia (2026); Cohen (2026); AI Business Weekly (2026). Unaudited. Don't compare the annual bar with quarterly bars.</div>
+  <div class="src">Tolomia (2026); Cohen (2026); AI Business Weekly (2026). Unaudited, from documents reviewed by the WSJ.</div>
 </section>
 
 <!-- ================= 19 · CIRCULAR MONEY MORPH ================= -->
-<section class="slide" data-title="How circular money works (animated)" data-steps="5">
+<section class="slide" data-title="How circular money works (animated)" data-steps="6">
   <div class="kicker">Part 2 · Circular deals</div>
   <h2 class="t">How the money <em>goes round</em></h2>
   <div class="scene">
@@ -442,69 +559,85 @@
       <div class="pill" data-c="1:on;2:done">1 · Nvidia invests</div><span class="arr">→</span>
       <div class="pill" data-c="2:on;3:done">2 · OpenAI buys chips</div><span class="arr">→</span>
       <div class="pill" data-c="3:on;4:done">3 · Nvidia books sales</div><span class="arr">→</span>
-      <div class="pill" data-c="4:on;5:done">4 · Valuation rises</div><span class="arr">→</span>
-      <div class="pill r" data-c="5:on">5 · Who holds the risk?</div>
+      <div class="pill" data-c="4:on;5:done">4 · Value rises</div><span class="arr">→</span>
+      <div class="pill" data-c="5:on;6:done">5 · Is it legal?</div><span class="arr">→</span>
+      <div class="pill r" data-c="6:on">6 · Who holds the risk?</div>
     </div>
 
-    <i class="flow gold" data-on="1" data-d="M680 560 Q 960 400 1240 560" data-g="$"></i>
-    <i class="flow gold" data-on="2" data-d="M1240 700 Q 960 860 680 700" data-g="$"></i>
-    <i class="flow green" data-on="2" data-d="M680 600 Q 960 520 1240 600" data-g="AI" data-n="3"></i>
-    <i class="flow gold" data-on="3-4" data-d="M680 560 Q 960 400 1240 560 M1240 700 Q 960 860 680 700" data-g="$" data-n="6" data-dur="3.2"></i>
+    <i class="flow gold" data-on="1" data-d="M680 560 Q 960 400 1240 560" data-g="$" data-n="3" data-dur="5"></i>
+    <i class="flow gold" data-on="2" data-d="M1240 700 Q 960 860 680 700" data-g="$" data-n="3" data-dur="5"></i>
+    <i class="flow green" data-on="2" data-d="M680 600 Q 960 520 1240 600" data-g="AI" data-n="2" data-dur="5"></i>
+    <i class="flow gold" data-on="3-4" data-d="M680 560 Q 960 400 1240 560 M1240 700 Q 960 860 680 700" data-g="$" data-n="4" data-dur="7"></i>
 
-    <div data-k="0:520,630,1.1,1; 1:520,630,1,1; 5:520,600,.8,.6" data-c="3:glow">
+    <div data-k="0:520,630,1.1,1; 1:520,630,1,1; 5:520,630,.85,.3; 6:520,600,.8,.6" data-c="3:glow">
       <div class="tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nvidia_logo.svg/960px-Nvidia_logo.svg.png" alt="Nvidia">Chip maker</div></div>
-    <div data-k="0:1400,630,1.1,1; 1:1400,630,1,1; 5:1400,600,.8,.6" data-c="4:glow">
+    <div data-k="0:1400,630,1.1,1; 1:1400,630,1,1; 5:1400,630,.85,.3; 6:1400,600,.8,.6" data-c="4:glow">
       <div class="tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/OpenAI_logo_2025_%28symbol%29.svg/960px-OpenAI_logo_2025_%28symbol%29.svg.png" alt="OpenAI" style="max-height:110px">OpenAI</div></div>
 
     <div data-k="0:960,520,.6,0; 1:960,450,1,1; 3:960,450,.8,.5; 5:960,450,.7,0"><div class="badge">invests up to $100B</div></div>
     <div data-k="0:960,800,.6,0; 2:960,820,1,1; 3:960,820,.8,.5; 5:960,820,.7,0"><div class="badge">pays it back for chips</div></div>
 
-    <div data-k="0:520,440,.6,0; 3:520,420,1,1; 5:520,440,.8,.6"><div class="badge g">▲ “sales” &amp; share price</div></div>
-    <div data-k="0:1400,440,.6,0; 4:1400,420,1,1; 5:1400,440,.8,.6"><div class="badge g">▲ valuation $1.25T</div></div>
+    <div data-k="0:520,440,.6,0; 3:520,420,1,1; 5:520,440,.8,0; 6:520,440,.8,.6"><div class="badge g">▲ “sales” &amp; share price</div></div>
+    <div data-k="0:1400,440,.6,0; 4:1400,420,1,1; 5:1400,440,.8,0; 6:1400,440,.8,.6"><div class="badge g">▲ valuation $1.25T</div></div>
 
-    <div data-k="0:960,630,.3,0; 4:960,630,1,1; 5:960,610,.9,1"><div class="badge r" style="font-size:30px">same money, counted twice?</div></div>
+    <div data-k="0:960,630,.3,0; 4:960,630,1,1; 5:960,630,.7,0; 6:960,610,.9,1"><div class="badge r" style="font-size:30px">same money, counted twice?</div></div>
 
-    <div data-k="0:330,880,.8,0; 5:330,860,1,1"><div class="risk">Partners</div></div>
-    <div data-k="0:740,880,.8,0; 5:740,860,1,1"><div class="risk">Their lenders</div></div>
-    <div data-k="0:1180,880,.8,0; 5:1180,860,1,1"><div class="risk">Small investors</div></div>
-    <div data-k="0:1590,880,.8,0; 5:1590,860,1,1"><div class="risk">Possibly taxpayers</div></div>
+    <div data-k="0:330,880,.8,0; 6:330,860,1,1"><div class="risk">Partners</div></div>
+    <div data-k="0:740,880,.8,0; 6:740,860,1,1"><div class="risk">Their lenders</div></div>
+    <div data-k="0:1180,880,.8,0; 6:1180,860,1,1"><div class="risk">Small investors</div></div>
+    <div data-k="0:1590,880,.8,0; 6:1590,860,1,1"><div class="risk">Possibly taxpayers</div></div>
+    <div class="law" data-k="0:960,650,.85,0; 5:960,650,1,1; 6:960,650,.85,0">
+      <div class="lawtag">The accounting rule</div>
+      <h3>ASU 2016-01</h3>
+      <p>US accounting rule, in force since 2018. Investors report the <b>rising value of their stake as profit</b>, even when no cash changes hands.</p>
+      <p>Nvidia's chip sales are <b>real sales</b> too.</p>
+      <div class="legal">✔ Legal: no rule is broken</div>
+    </div>
+
 
     <div class="caps">
       <div class="c" data-on="0">Two partners: a <b>chip supplier</b> and its <b>biggest customer</b>.</div>
       <div class="c" data-on="1">Nvidia plans to <b>invest up to $100B</b> in OpenAI…</div>
       <div class="c" data-on="2">…and OpenAI spends that money <b>buying Nvidia's chips</b>.</div>
-      <div class="c" data-on="3">Nvidia reports it as <b>sales</b> — even though the money started as its own.</div>
+      <div class="c" data-on="3">Nvidia reports it as <b>sales</b>, even though the money started as its own.</div>
       <div class="c" data-on="4">Like giving a friend <b>$10,000</b> for your lemonade stand, then counting it as <b>$10,000 of sales</b>.</div>
-      <div class="c" data-on="5">If it fails, the people who <b>lose first</b> were never part of the deal.</div>
+      <div class="c" data-on="5">It all follows the rules. The problem is <b>what the public cannot see</b>.</div>
+      <div class="c" data-on="6">If it fails, the people who <b>lose first</b> were never part of the deal.</div>
     </div>
   </div>
   <div class="src top">Nvidia &amp; OpenAI (2025); CRS (2026a) calls this “circular financing”; Cohen (2026). Logos: Wikimedia Commons.</div>
 </section>
 
 <!-- ================= 20 · THE DEAL WEB ================= -->
-<section class="slide" data-title="The deal web" data-steps="6">
+<section class="slide" data-title="The deal web (animated)" data-steps="6">
   <div class="kicker">Part 2 · Circular deals</div>
-  <h2 class="t">The web of <em>OpenAI deals</em></h2>
+  <h2 class="t">Everyone is <em>tied to OpenAI</em></h2>
+  <div class="netlegend"><span><i class="gd"></i>money or shares into OpenAI</span><span><i class="bd"></i>OpenAI's spending flowing back</span></div>
+
+  <i class="flow gold" data-on="1-5" data-d="M935 390 Q 890 450 935 520" data-g="$" data-n="3"></i>
+  <i class="flow blue" data-on="1-5" data-d="M985 520 Q 1030 450 985 390" data-g="↩" data-n="3"></i>
+  <i class="flow gold" data-on="2-5" data-d="M1390 500 Q 1240 500 1090 590" data-g="$" data-n="3"></i>
+  <i class="flow blue" data-on="2-5" data-d="M1090 650 Q 1250 610 1390 550" data-g="↩" data-n="3"></i>
+  <i class="flow gold" data-on="3-5" data-d="M1310 770 Q 1200 700 1085 690" data-g="$" data-n="3"></i>
+  <i class="flow blue" data-on="3-5" data-d="M1085 735 Q 1190 810 1310 820" data-g="↩" data-n="3"></i>
+  <i class="flow gold" data-on="4-5" data-d="M610 770 Q 720 700 835 690" data-g="$" data-n="3"></i>
+  <i class="flow blue" data-on="4-5" data-d="M835 735 Q 730 810 610 820" data-g="↩" data-n="3"></i>
+  <i class="flow gold" data-on="5" data-d="M530 500 Q 680 500 830 590" data-g="$" data-n="3"></i>
+  <i class="flow blue" data-on="5" data-d="M830 650 Q 670 610 530 550" data-g="↩" data-n="3"></i>
+
   <div class="web">
-    <svg viewBox="0 0 1920 1080">
-      <line data-on="1-9" x1="960" y1="640" x2="960" y2="370"/>
-      <line data-on="2-9" x1="960" y1="640" x2="1500" y2="530"/>
-      <line data-on="3-9" x1="960" y1="640" x2="1420" y2="810"/>
-      <line data-on="4-9" x1="960" y1="640" x2="500" y2="810"/>
-      <line data-on="5-9" x1="960" y1="640" x2="420" y2="530"/>
-    </svg>
     <div class="core logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/OpenAI_logo_2025_%28symbol%29.svg/960px-OpenAI_logo_2025_%28symbol%29.svg.png" alt="OpenAI"></div>
-    <div class="co pop" data-step="1" style="left:960px;top:330px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nvidia_logo.svg/960px-Nvidia_logo.svg.png" alt="Nvidia"></div><div class="bd">up to $100B</div><div class="ds">investment, paid as chips are installed</div></div>
-    <div class="co pop" data-step="2" style="left:1560px;top:500px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/AMD_Logo.svg/960px-AMD_Logo.svg.png" alt="AMD"></div><div class="bd">160M shares</div><div class="ds">≈10% of AMD; OpenAI buys AMD chips</div></div>
-    <div class="co pop" data-step="3" style="left:1480px;top:790px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Oracle_logo.svg/960px-Oracle_logo.svg.png" alt="Oracle"></div><div class="bd">$300B+</div><div class="ds">of Oracle's future contracts</div></div>
-    <div class="co pop" data-step="4" style="left:440px;top:790px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/960px-Amazon_logo.svg.png" alt="Amazon"></div><div class="bd">$50B</div><div class="ds">invested; OpenAI uses its chips</div></div>
-    <div class="co pop" data-step="5" style="left:360px;top:500px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Microsoft_logo_%282012%29.svg/960px-Microsoft_logo_%282012%29.svg.png" alt="Microsoft"></div><div class="bd">≈24% owner</div><div class="ds">earned $10B from OpenAI in one quarter</div></div>
+    <div class="co pop" data-step="1" style="left:960px;top:300px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nvidia_logo.svg/960px-Nvidia_logo.svg.png" alt="Nvidia"></div><div class="rel"><b>invests</b> in OpenAI<br><b>sells</b> it chips</div></div>
+    <div class="co pop" data-step="2" style="left:1560px;top:500px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/AMD_Logo.svg/960px-AMD_Logo.svg.png" alt="AMD"></div><div class="rel"><b>gives</b> OpenAI shares<br><b>sells</b> it chips</div></div>
+    <div class="co pop" data-step="3" style="left:1480px;top:790px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Oracle_logo.svg/960px-Oracle_logo.svg.png" alt="Oracle"></div><div class="rel"><b>borrows</b> to build data centres<br>OpenAI <b>rents</b> them</div></div>
+    <div class="co pop" data-step="4" style="left:440px;top:790px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/960px-Amazon_logo.svg.png" alt="Amazon"></div><div class="rel"><b>invests</b> in OpenAI<br><b>sells</b> it cloud &amp; chips</div></div>
+    <div class="co pop" data-step="5" style="left:360px;top:500px"><div class="logo-tile"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Microsoft_logo_%282012%29.svg/960px-Microsoft_logo_%282012%29.svg.png" alt="Microsoft"></div><div class="rel"><b>owns</b> about a quarter<br><b>sells</b> it cloud</div></div>
   </div>
-  <div data-step="6" style="position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(5,13,38,.82);display:flex;align-items:center;justify-content:center;gap:50px;padding:0 120px">
+  <div data-step="6" style="position:absolute;inset:0;background:rgba(5,13,38,.86);display:flex;align-items:center;justify-content:center;gap:50px;padding:0 120px">
     <div class="card ok" style="flex:1"><div class="tag g">If it works</div><h3>OpenAI keeps <span class="g">most of the gains</span></h3></div>
     <div class="card hot" style="flex:1"><div class="tag r">If it fails</div><h3><span class="r">Partners &amp; their lenders</span> lose first</h3></div>
   </div>
-  <div class="src">Nvidia &amp; OpenAI (2025); The Register (2025b); Fast Company (2026); 24/7 Wall St (2026); MarketWatch (2025).</div>
+  <div class="src">Nvidia &amp; OpenAI (2025); The Register (2025b); Fast Company (2026); 24/7 Wall St (2026); MarketWatch (2025). Logos: Wikimedia Commons.</div>
 </section>
 
 <!-- ================= 21 · PAPER PROFITS ================= -->
@@ -516,7 +649,7 @@
     <div class="mid"><div>ASU 2016-01<small>US accounting rule</small></div></div>
     <div class="st" data-step="1" style="left:40px;top:40px"><i>1</i>OpenAI raises money at a <b>higher value</b></div>
     <div class="st" data-step="2" style="right:40px;top:40px"><i>2</i>Investors <b>mark up</b> their stakes</div>
-    <div class="st w" data-step="3" style="right:40px;bottom:40px"><i>3</i>Mark-up is <b>booked as profit</b> — no cash moved</div>
+    <div class="st w" data-step="3" style="right:40px;bottom:40px"><i>3</i>Mark-up is <b>booked as profit</b>, though no cash moved</div>
     <div class="st w" data-step="4" style="left:40px;bottom:40px"><i>4</i>The higher price may be paid by <b>the same tech firms</b></div>
   </div>
   <div class="src">The Register (2025a); CRS (2026a).</div>
@@ -527,12 +660,12 @@
   <div class="kicker">Part 2 · Disclosure</div>
   <h2 class="t">How the public <em>found out</em></h2>
   <div class="tl" style="max-width:1500px">
-    <div class="i" data-step="1"><div class="y">Rule</div><p>Listed firms publish audited results. <b>OpenAI is private — it doesn't have to.</b></p></div>
+    <div class="i" data-step="1"><div class="y">Rule</div><p>Listed firms publish audited results. <b>OpenAI is private, so it doesn't have to.</b></p></div>
     <div class="i" data-step="2"><div class="y">Oct 2025</div><p>Microsoft's filings suggest a loss of <span class="num xs r">$11.5B+</span> in one quarter</p></div>
     <div class="i" data-step="3"><div class="y">2025</div><p>Full-year results came from <b>leaked documents</b></p></div>
-    <div class="i" data-step="4"><div class="y">Jun 2026</div><p>IPO document (S-1) sent to the SEC — <b>in confidence</b></p></div>
+    <div class="i" data-step="4"><div class="y">Jun 2026</div><p>IPO document (S-1) sent to the SEC <b>in confidence</b></p></div>
   </div>
-  <div class="banner" data-step="5" style="margin-top:36px;font-size:32px"><svg class="ic"><use href="#i-scale"/></svg><span><b>To be fair:</b> confidential filing is normal. Our sources show the public <b class="y">lacks information</b> — not that OpenAI broke rules.</span></div>
+  <div class="banner" data-step="5" style="margin-top:36px;font-size:32px"><svg class="ic"><use href="#i-scale"/></svg><span><b>To be fair:</b> confidential filing is normal. Our sources show the public <b class="y">lacks information</b>, not that OpenAI broke rules.</span></div>
   <div class="src">The Register (2025a); Tolomia (2026); OpenAI (2026); Al Jazeera (2026).</div>
 </section>
 
@@ -577,23 +710,36 @@
 </section>
 
 <!-- ================= 25 · STAKEHOLDERS ================= -->
-<section class="slide" data-title="Stakeholders">
+<section class="slide" data-title="Stakeholders (animated)" data-steps="4">
   <div class="kicker">Part 3 · Stakeholders</div>
-  <h2 class="t">Six groups — <em>one power imbalance</em></h2>
-  <div class="sh-row dec" data-step="1">
-    <div class="rh">Decide</div>
-    <div class="c"><div class="icbox g"><svg class="ic"><use href="#i-chip"/></svg></div><div><h4>OpenAI</h4><p>signs the deals</p></div></div>
-    <div class="c"><div class="icbox g"><svg class="ic"><use href="#i-handshake"/></svg></div><div><h4>Partners</h4><p>Nvidia, Oracle, Microsoft…</p></div></div>
-    <div class="c"><div class="icbox g"><svg class="ic"><use href="#i-bank"/></svg></div><div><h4>Big investors</h4><p>banks, funds</p></div></div>
+  <h2 class="t">Who decides, and <em>who carries the risk?</em></h2>
+  <div class="scene">
+    <i class="flow gold" data-on="1-4" data-d="M690 470 L 830 470" data-g="⇄" data-n="2" data-dur="1.6"></i>
+    <i class="flow gold" data-on="1-4" data-d="M1230 470 L 1090 470" data-g="⇄" data-n="2" data-dur="1.6"></i>
+    <i class="flow red" data-on="3-4" data-d="M900 560 Q 700 640 560 740" data-g="!" data-n="3"></i>
+    <i class="flow red" data-on="3-4" data-d="M960 570 L 960 735" data-g="!" data-n="3"></i>
+    <i class="flow red" data-on="3-4" data-d="M1020 560 Q 1220 640 1360 740" data-g="!" data-n="3"></i>
+
+    <div class="grp g" data-k="0:230,470,1,0; 1:230,470,1,1">Decide</div>
+    <div class="grp r" data-k="0:230,830,1,0; 2:230,830,1,1">Live with<br>the results</div>
+
+    <div data-k="0:960,470,1.1,1; 1:960,470,1,1" data-c="3:glow"><div class="tile sm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/OpenAI_logo_2025_%28symbol%29.svg/960px-OpenAI_logo_2025_%28symbol%29.svg.png" alt="OpenAI" style="max-height:80px">OpenAI</div></div>
+    <div data-k="0:560,470,.6,0; 1:560,470,1,1"><div class="tile sm dark"><svg class="ic"><use href="#i-handshake"/></svg>Partners<small>Nvidia, Oracle…</small></div></div>
+    <div data-k="0:1360,470,.6,0; 1:1360,470,1,1"><div class="tile sm dark"><svg class="ic"><use href="#i-bank"/></svg>Big investors<small>banks, funds</small></div></div>
+
+    <div data-k="0:560,840,.6,0; 2:560,840,1,1" data-c="3:alarm"><div class="tile sm dark"><svg class="ic"><use href="#i-brief"/></svg>Employees<small>jobs</small></div></div>
+    <div data-k="0:960,840,.6,0; 2:960,840,1,1" data-c="3:alarm"><div class="tile sm dark"><svg class="ic"><use href="#i-home"/></svg>Households<small>savings, power bills</small></div></div>
+    <div data-k="0:1360,840,.6,0; 2:1360,840,1,1" data-c="3:alarm"><div class="tile sm dark"><svg class="ic"><use href="#i-gov"/></svg>Taxpayers<small>bailout pressure</small></div></div>
+
+    <div class="caps" style="left:300px;right:300px">
+      <div class="c" data-on="0">OpenAI sits at the centre.</div>
+      <div class="c" data-on="1">OpenAI, its partners and big investors <b>make the deals</b>.</div>
+      <div class="c" data-on="2">Other groups <b>have no seat</b> at the table…</div>
+      <div class="c" data-on="3">…but the risk <b>flows down to them</b>.</div>
+      <div class="c" data-on="4">Those with <b>the least say</b> may carry <b>the most risk</b>.</div>
+    </div>
   </div>
-  <div class="sh-row liv" data-step="2">
-    <div class="rh">Live with the results</div>
-    <div class="c"><div class="icbox r"><svg class="ic"><use href="#i-brief"/></svg></div><div><h4>Employees</h4><p>job losses if it reverses</p></div></div>
-    <div class="c"><div class="icbox r"><svg class="ic"><use href="#i-home"/></svg></div><div><h4>Households</h4><p>savings, power bills</p></div></div>
-    <div class="c"><div class="icbox r"><svg class="ic"><use href="#i-gov"/></svg></div><div><h4>Taxpayers</h4><p>pressure for bailouts</p></div></div>
-  </div>
-  <div class="banner r" data-step="3"><svg class="ic"><use href="#i-alert"/></svg><span>Those with <b class="r">the least say</b> may carry <b class="r">the most risk.</b></span></div>
-  <div class="src">Group analysis; Contreras (2026); Federal Reserve (2026); Lovich (2025); AP (2026b).</div>
+  <div class="src top">Group analysis; Contreras (2026); Federal Reserve (2026); Lovich (2025); AP (2026b).</div>
 </section>
 
 <!-- ================= 26 · WHY HARD ================= -->
@@ -602,7 +748,7 @@
   <h2 class="t">Why doing right is <em>hard</em> for OpenAI</h2>
   <div class="grid2" style="gap:34px">
     <div class="card" data-step="1"><h3><span class="y">01</span> Honesty could trigger the fall</h3><p>Admitting trouble could <b>move markets</b></p></div>
-    <div class="card" data-step="2"><h3><span class="y">02</span> Every contract deepens lock-in</h3><p>Someone is hurt either way — <b>but who?</b></p></div>
+    <div class="card" data-step="2"><h3><span class="y">02</span> Every contract deepens lock-in</h3><p>Someone is hurt either way. <b>But who?</b></p></div>
     <div class="card" data-step="3"><h3><span class="y">03</span> Partners wear several hats</h3><p>Investor, supplier <b>and</b> customer</p></div>
     <div class="card" data-step="4"><h3><span class="y">04</span> The weakest have no voice</h3><p>Taxpayers &amp; savers <b>can't negotiate</b></p></div>
   </div>
@@ -659,7 +805,7 @@
 
 <!-- ================= 30 · KANT ================= -->
 <section class="slide" data-title="Kantian ethics">
-  <div class="kicker">Part 4 · Theory 2 — main framework</div>
+  <div class="kicker">Part 4 · Theory 2 · Main framework</div>
   <h2 class="t">Kant: <em>two tests, two fails</em></h2>
   <div class="kt" style="height:620px">
     <div class="photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Immanuel_Kant_-_Gemaelde_1.jpg/960px-Immanuel_Kant_-_Gemaelde_1.jpg" alt="Immanuel Kant" style="object-position:top"><div class="cap">Immanuel Kant<small>1724–1804</small></div></div>
@@ -686,7 +832,7 @@
   <div class="kicker">Part 4 · Which fits best</div>
   <h2 class="t">Kant leads, <em>utilitarianism supports</em></h2>
   <div class="grid2">
-    <div class="card ok" data-step="1"><div class="tag g">Supporting</div><h3>Utilitarianism</h3><p>Shows <b>how many</b> could be harmed — but depends on whether it bursts</p></div>
+    <div class="card ok" data-step="1"><div class="tag g">Supporting</div><h3>Utilitarianism</h3><p>Shows <b>how many</b> could be harmed, but depends on whether it bursts</p></div>
     <div class="card gold" data-step="2"><div class="tag y">Main</div><h3>Kantian ethics</h3><p>Judges <b>what OpenAI does now:</b> honesty and consent</p></div>
   </div>
   <div class="banner" data-step="3" style="margin-top:60px;font-size:48px;justify-content:center;text-align:center">
@@ -713,9 +859,9 @@
   <div class="kicker">Conclusion</div>
   <h2 class="t">Disclose first, <em>then ask for money</em></h2>
   <div class="tl" style="max-width:1500px">
-    <div class="i" data-step="1"><div class="y">Bubble</div><p>All the classic signs — Korea &amp; China <b class="r">down ≈40%</b></p></div>
+    <div class="i" data-step="1"><div class="y">Bubble</div><p>All the classic signs. Korea &amp; China <b class="r">down ≈40%</b></p></div>
     <div class="i" data-step="2"><div class="y">OpenAI</div><p><b class="y">$1.4T</b> promised, losses &gt; revenue, risk passed on</p></div>
-    <div class="i" data-step="3"><div class="y">Ethics</div><p>No rule broken — but <b class="r">fails both Kant tests</b></p></div>
+    <div class="i" data-step="3"><div class="y">Ethics</div><p>No rule broken, but <b class="r">fails both Kant tests</b></p></div>
   </div>
   <p class="lead" data-step="4" style="margin-top:60px;font:800 52px/1.25 Montserrat;color:#fff">“A valuation that falls once the facts are public <span class="y">was never safe to begin with.</span>”</p>
 </section>
@@ -725,7 +871,7 @@
   <div class="kicker">Looking ahead</div>
   <h2 class="t">Three things <em>to watch</em></h2>
   <div class="grid3">
-    <div class="card" data-step="1"><div class="no num s">1</div><h3>OpenAI's S-1</h3><p>Does it go public — and what does it show?</p></div>
+    <div class="card" data-step="1"><div class="no num s">1</div><h3>OpenAI's S-1</h3><p>Does it go public, and what does it show?</p></div>
     <div class="card" data-step="2"><div class="no num s">2</div><h3>The next Fed survey</h3><p>Is the 87% still rising?</p></div>
     <div class="card" data-step="3"><div class="no num s">3</div><h3>Neocloud defaults</h3><p>Do the loans start to fail?</p></div>
   </div>
