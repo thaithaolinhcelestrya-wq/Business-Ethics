@@ -354,3 +354,11 @@
 .seesaw2 .sl,.seesaw2 .sr{width:320px}
 .dlm .banner{font-size:34px;padding:24px 40px}
 .bigask{font-size:44px}
+
+/* deal web: centre each company on its point (the pop animation used to cancel translate(-50%,-50%)) */
+.web .co{margin:-85px 0 0 -165px}
+.web .co.pop{transform:scale(.7)}
+.web .co.pop.shown{transform:none}
+.web.fallen .co.pop.shown{transform:translateY(50px) rotate(-6deg)}
+.web.fallen .co.pop.shown:nth-child(odd){transform:translateY(50px) rotate(6deg)}
+.netlegend{left:0;right:0;top:300px;bottom:auto;justify-content:center;flex-direction:row;gap:40px}
