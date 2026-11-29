@@ -438,11 +438,11 @@
 
 /* ===== Stakeholder impact (Raine) ===== */
 .shk .shg{position:absolute;left:120px;right:120px;top:300px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px 30px}
-.shk .sc{height:270px;padding:24px 30px;border-radius:28px;background:var(--card);border:2px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.shk .sc{height:270px;padding:20px 28px;border-radius:28px;background:var(--card);border:2px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .shk .sc.top{border-color:rgba(46,229,157,.45)} .shk .sc.low{border-color:rgba(255,77,109,.45)}
-.shk .sc h4{display:flex;align-items:center;gap:16px;font:900 38px Montserrat}
+.shk .sc h4{display:flex;align-items:center;gap:16px;font:900 36px Montserrat}
 .shk .sc h4 .ic{font-size:50px;color:var(--blue)}
-.shk .sc p{position:relative;padding-left:44px;font:600 27px/1.25 Inter}
+.shk .sc p{position:relative;padding-left:44px;font:600 25px/1.22 Inter}
 .shk .sc p::before{position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:900 24px Montserrat}
 .shk .sc .gp::before{content:"+";background:var(--green);color:#063b27}
 .shk .sc .rk{color:#ffc2cd}

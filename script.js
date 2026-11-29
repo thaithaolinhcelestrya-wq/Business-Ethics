@@ -187,5 +187,5 @@
   }
 
   const h = parseInt(location.hash.slice(1), 10);
-  go(isNaN(h) ? 0 : h - 1);
+  go(isNaN(h) ? 0 : h - 1, /[?&]end(&|$)/.test(location.search));   // ?end opens a slide fully revealed (used for PDF export)
 })();
