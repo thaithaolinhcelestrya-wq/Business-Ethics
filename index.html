@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="script-slides.css">
+<link rel="stylesheet" href="tv-news.css">
 </head>
 <body>
 <!-- shared SVG: icons + gradients -->
@@ -70,23 +71,41 @@
 <div id="progress"></div>
 <div id="stage">
 <div id="track"></div>
-<!-- ================= 1 · TITLE ================= -->
-<section data-sec="0" class="slide s-title" data-title="Title">
-  <div>
-    <div class="kicker">MANA3021 Business Ethics · Final Case Study</div>
-    <h1>The AI Bubble<br><span class="hl">&amp; OpenAI</span></h1>
-    <div class="sub">Who carries the risk?</div>
-    <div class="team"><b>Group 8 · Section 1</b><br>Thai Thao Linh · Duong Khanh Ha · Nguyen Quang Khanh<br>Pham Khanh Ngoc · Ethan Raine Montellano Abad</div>
-  </div>
-  <div class="photo">
+<!-- ================= 1 · TITLE (TV NEWS INTRO) ================= -->
+<section data-sec="0" class="slide tv" data-title="News intro">
+  <div class="studio"><i></i><i></i><i></i></div>
+  <div class="tvbug"><b>G8</b> NEWS</div>
+  <div class="live"><i></i>LIVE</div>
+  <div class="tvscreen">
     <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29.jpg/960px-Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29.jpg" alt="Sam Altman">
-    <div class="cap">Sam Altman<small>CEO of OpenAI, maker of ChatGPT</small></div>
-    <span class="credit">Photo: TechCrunch · CC BY 2.0</span>
+    <span class="credit">TechCrunch · CC BY 2.0</span>
   </div>
-  <div class="chip pop" data-step="1" style="position:absolute;left:1020px;top:150px">
-    <div class="num count" data-to="1.4" data-dec="1" data-prefix="$" data-suffix="T">$1.4T</div>
-    <span>computing promised · Nov 2025</span>
+  <div class="sting"><span>SPECIAL REPORT</span></div>
+  <div class="l3">
+    <div class="l3tag">BREAKING NEWS</div>
+    <div class="l3main">The AI Bubble &amp; OpenAI: <span>who carries the risk?</span></div>
+    <div class="l3sub">MANA3021 Business Ethics · Group 8 · Section 1 · Reporting: Thai Thao Linh, Duong Khanh Ha, Nguyen Quang Khanh, Pham Khanh Ngoc, Ethan Raine Montellano Abad</div>
   </div>
+  <div class="ticker"><b>LATEST</b><div class="crawl"><span>Wall Street calls it the “circular money machine” · A bubble predicted to be bigger than dot-com · OpenAI filed confidentially to go public · HSBC estimates a $207 billion funding gap · Who pays if the bubble pops? ·&nbsp;</span><span>Wall Street calls it the “circular money machine” · A bubble predicted to be bigger than dot-com · OpenAI filed confidentially to go public · HSBC estimates a $207 billion funding gap · Who pays if the bubble pops? ·&nbsp;</span></div></div>
+</section>
+
+<!-- ================= 1b · TV NEWS REPORT ================= -->
+<section data-sec="0" class="slide tv" data-title="News report (video)">
+  <div class="studio"><i></i><i></i><i></i></div>
+  <div class="tvbug"><b>G8</b> NEWS</div>
+  <div class="live"><i></i>LIVE</div>
+  <div class="tvframe">
+    <video src="https://upload.wikimedia.org/wikipedia/commons/1/15/The_White_House_-_American_AI_investment.webm" muted loop playsinline preload="auto"></video>
+    <div class="vl3"><b>REPORT</b><span>AI investment announced at the White House, January 2025</span></div>
+  </div>
+  <div class="rundown">
+    <div class="rt">TODAY'S REPORT</div>
+    <div class="ri" data-step="1"><i>1</i>The “circular money machine”</div>
+    <div class="ri" data-step="2"><i>2</i>A bubble bigger than dot-com?</div>
+    <div class="ri" data-step="3"><i>3</i>Who carries the risk?</div>
+  </div>
+  <div class="ticker"><b>LATEST</b><div class="crawl"><span>AI is now the engine of the US economy · Money floods into data centres and power grids · Chipmakers, cloud providers and AI start-ups pass the same money back and forth · At the centre sits OpenAI ·&nbsp;</span><span>AI is now the engine of the US economy · Money floods into data centres and power grids · Chipmakers, cloud providers and AI start-ups pass the same money back and forth · At the centre sits OpenAI ·&nbsp;</span></div></div>
+  <div class="src" style="bottom:96px">Video: The White House (2025), public domain, via Wikimedia Commons. Sound off.</div>
 </section>
 
 <!-- ================= LEMONADE MORPH ================= -->
@@ -505,7 +524,7 @@
 <!-- ================= 20 · THE DEAL WEB ================= -->
 <section data-sec="2" class="slide" data-title="The web of OpenAI deals (animated)" data-steps="5">
   <div class="kicker">The ethical dilemma · Linh</div>
-  <h2 class="t">In almost every deal, <em>the supplier also invests</em></h2>
+  <h2 class="t">Suppliers <em>also invest</em></h2>
   <div class="netlegend"><span><i class="gd"></i>money or shares into OpenAI</span><span><i class="bd"></i>OpenAI's spending flowing back</span></div>
 
   <i class="flow gold" data-on="1-4" data-d="M700 470 Q 790 500 840 575" data-g="$" data-n="3" data-dur="4.5"></i>
@@ -618,24 +637,26 @@
 </section>
 
 <!-- ================= SCOTT · E-BOOK HIGHLIGHT ================= -->
-<section data-sec="2" class="slide" data-title="What the analysts wrote">
+<section data-sec="2" class="slide" data-title="What the Treasury analysts wrote">
   <div class="kicker">The ethical dilemma · Linh</div>
-  <h2 class="t">What the <em>analysts</em> wrote</h2>
+  <h2 class="t">What the <em>Treasury analysts</em> wrote</h2>
   <div class="reader">
-    <div class="page" data-k="0:0,0,1,1; 2:0,-120,1,1; 3:0,-300,1,1">
-      <p class="src-line">ECONOMIC CLUB · Scott</p>
+    <div class="page" data-c="2:p2;3:p3">
+      <p class="src-line">THE WASHINGTON SUN · JULY 6, 2026 · BY ERIC KATZ</p>
+      <h3 class="rh">Treasury Has an Internal Report Warning About the Dangers of an AI Bubble</h3>
       <p><span class="hlt" data-step="1">A downturn in the AI market would send shockwaves throughout the entire economic ecosystem,</span> the analysts wrote.</p>
       <p>The report concluded that the AI bubble's popping would lead to less of an immediate crash than the U.S. economy experienced with dotcoms in the early 2000s. But the analysts predicted that companies would cut back, investors would lose confidence, and the economy would grow more slowly should the industry falter. <span class="hlt" data-step="2">Stock markets, private credit markets, companies financing data center buildouts, cloud providers, chip manufacturers and utilities would all feel the effect,</span> according to the report.</p>
       <p class="gap">· · ·</p>
-      <p><span class="hlt red" data-step="3">“We just have to keep an open mind about where this will take us.”</span></p>
+      <p class="src-line">ECONOMIC CLUB OF DALLAS · FEB 22, 2026 · SCOTT BESSENT</p>
+      <p>Asked about AI's impact on the economy: <span class="hlt red" data-step="3">“I think that you've got to have an open mind…”</span></p>
     </div>
   </div>
-  <div class="aside" data-step="4">
-    <div class="icbox" style="width:96px;height:96px;font-size:52px"><svg class="ic"><use href="#i-users"/></svg></div>
-    <p>Those who reported how bad it is now say <b class="y">“keep an open mind”</b>…</p>
-    <p style="margin-top:22px">…while <b class="r">millions of people</b> could suffer if this bubble pops.</p>
+  <div class="aside" data-step="3">
+    <div class="who2"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Official_portrait_of_Treasury_Secretary_Scott_Bessent_%28head_cropped%29.jpg" alt="Scott Bessent"><div><b>Scott Bessent</b><span>US Treasury Secretary</span></div></div>
+    <p data-step="4" style="margin-top:30px">The report on how bad it could be was written for him. His answer: <b class="y">keep an open mind</b>…</p>
+    <p data-step="4" style="margin-top:20px">…while <b class="r">millions of people</b> could suffer if this bubble pops.</p>
   </div>
-  <div class="src">(Scott, Economic Club). Full citation to be confirmed.</div>
+  <div class="src">Katz (2026), The Washington Sun; Bessent (2026), Economic Club of Dallas. Photo: US Department of the Treasury, public domain.</div>
 </section>
 
 <!-- ================= THE DILEMMA ================= -->
@@ -658,7 +679,7 @@
 <section data-sec="3" class="slide" data-title="Six stakeholder groups (animated)" data-steps="4">
   <div class="kicker">Stakeholder analysis · Raine</div>
   <h2 class="t">Who is affected by <em>this network?</em></h2>
-  <div class="scene">
+  <div class="scene" style="transform:translateX(170px)">
     <i class="flow gold" data-on="1-4" data-d="M690 470 L 830 470" data-g="⇄" data-n="2" data-dur="3"></i>
     <i class="flow gold" data-on="1-4" data-d="M1230 470 L 1090 470" data-g="⇄" data-n="2" data-dur="3"></i>
     <i class="flow red" data-on="3-4" data-d="M900 570 Q 700 650 560 740" data-g="!" data-n="3" data-dur="4"></i>
@@ -676,7 +697,7 @@
     <div data-k="0:960,840,.6,0; 2:960,840,1,1" data-c="3:alarm"><div class="tile sm dark"><svg class="ic"><use href="#i-home"/></svg>Consumers<small>privacy, power bills</small></div></div>
     <div data-k="0:1360,840,.6,0; 2:1360,840,1,1" data-c="3:alarm"><div class="tile sm dark"><svg class="ic"><use href="#i-gov"/></svg>Governments<small>public safety, regulation</small></div></div>
 
-    <div class="caps" style="left:300px;right:300px">
+    <div class="caps" style="left:130px;right:470px">
       <div class="c" data-on="0">We identified <b>six</b> major stakeholder groups.</div>
       <div class="c" data-on="1">AI companies, investors and suppliers <b>make many of the financial decisions</b>.</div>
       <div class="c" data-on="2">Employees, consumers and governments <b>don't have the same influence</b>…</div>
@@ -972,6 +993,7 @@
     <p>24/7 Wall St. (2026, October 29). [Report on Microsoft's quarterly filing and its OpenAI stake].</p>
     <p>AP. (2026a, November 5 and 17). [Market reports on US stock declines].</p>
     <p>Aristotle. (2009). <i>The Nicomachean ethics</i> (D. Ross, Trans.; L. Brown, Ed.). Oxford University Press.</p>
+    <p>Bessent, S. (2026, February 22). [Remarks and Q&amp;A at the Economic Club of Dallas]. Economic Club of Dallas.</p>
     <p>BG2 Pod. (2025, November). [Podcast interview with Sam Altman and Satya Nadella, hosted by Brad Gerstner].</p>
     <p>Bort, J. (2025, November 6). Sam Altman says OpenAI has $20B ARR and about $1.4 trillion in data center commitments. TechCrunch. <a href="https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/" target="_blank" rel="noopener">https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/</a></p>
     <p>Caixin. (2026, July 31). [Report on the STAR 50 index decline].</p>
@@ -989,6 +1011,7 @@
 <section data-sec="6" class="slide" data-title="References (2/2)" style="padding-top:70px">
   <div class="kicker">References · APA 7 · 2 / 2</div>
   <div class="refs" style="font-size:21px">
+    <p>Katz, E. (2026, July 6). Treasury has an internal report warning about the dangers of an AI bubble. <i>The Washington Sun</i>. <a href="https://www.washingtonsun.com/economy/treasury-internal-report-warning-dangers-ai-bubble" target="_blank" rel="noopener">https://www.washingtonsun.com/economy/treasury-internal-report-warning-dangers-ai-bubble</a></p>
     <p>Minsky, H. P. (1992). <i>The financial instability hypothesis</i> (Working Paper No. 74). The Jerome Levy Economics Institute of Bard College.</p>
     <p>Money Today. (2026, October 15). [Report on the fall in KOSPI market value].</p>
     <p>NBC News. (2025, August). [Report on Sam Altman's comments on an AI bubble].</p>
@@ -997,7 +1020,6 @@
     <p>OpenAI. (2026, June 8). Confidential submission of draft S-1 to the SEC. <a href="https://openai.com/index/openai-submits-confidential-s-1/" target="_blank" rel="noopener">https://openai.com/index/openai-submits-confidential-s-1/</a></p>
     <p>Porter, M. E., &amp; Kramer, M. R. (2011). Creating shared value. <i>Harvard Business Review, 89</i>(1/2), 62–77.</p>
     <p>Reuters via Business Day. (2026, October 26). [Report on China's STAR 50 index].</p>
-    <p>Scott. (n.d.). [Article on analysts' report about an AI market downturn]. Economic Club. <b>Full citation to be confirmed.</b></p>
     <p>TechCrunch. (2025, November 6). [Report on OpenAI's CFO and a government “backstop”].</p>
     <p>The Korea Times. (2026, January 2). [Report on the KOSPI's 2025 gain].</p>
     <p>The Star. (2026, May 14). OpenAI chief Altman has over $2 billion stake in companies that dealt with OpenAI, court filing shows (Reuters). <a href="https://www.thestar.com.my/tech/tech-news/2026/05/14/openai-chief-altman-has-over-2-billion-stake-in-companies-that-dealt-with-openai-court-filing-shows" target="_blank" rel="noopener">https://www.thestar.com.my/tech/tech-news/2026/05/14/openai-chief-altman-has-over-2-billion-stake-in-companies-that-dealt-with-openai-court-filing-shows</a></p>

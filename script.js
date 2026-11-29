@@ -136,6 +136,7 @@
     document.getElementById('progress').style.width = ((cur + 1) / slides.length * 100) + '%';
     history.replaceState(null, '', '#' + (cur + 1));
     updTrack();
+    document.querySelectorAll('video').forEach(v => { if (s.contains(v)) { v.muted = true; v.currentTime = 0; v.play().catch(() => {}); } else v.pause(); });
   }
   function next() {
     const s = slides[cur];
