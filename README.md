@@ -26,22 +26,17 @@ Xem thử trên máy: chỉ cần mở `index.html` bằng Chrome/Edge (không c
 | `←` `PgUp` | Lùi lại |
 | `Home` / `End` | Slide đầu / slide cuối |
 | `F` | Toàn màn hình |
-| `O` | Xem tổng quan tất cả slide, bấm để nhảy tới |
+| `O` | Xem tổng quan tất cả slide |
 | `B` | Màn hình đen (tạm dừng) |
-| `L` | Bút laser |
-| `T` | Đồng hồ bấm giờ |
-| `M` | Tắt/bật tiếng "pop" bong bóng |
-| `?` | Bảng phím tắt |
 
 Remote/clicker thuyết trình dùng được luôn (nó gửi phím PgUp/PgDn). Trên điện thoại/tablet: vuốt trái/phải.
 Có thể mở thẳng một slide bằng `#số`, ví dụ `.../index.html#12`.
 
-**Tương tác trong slide:** bấm vào bong bóng để làm vỡ · slide *Circular deals* bấm vào từng công ty · slide *Stakeholders* lật thẻ (hoặc *Flip all cards*) · slide *Six actions* bấm từng thẻ để xem chi tiết · slide cuối bấm bong bóng "Questions?".
+**Không cần bấm chuột:** mọi hiệu ứng (kể cả hai slide morph "neocloud" và "circular money") chạy theo phím → / ←.
 
 ## Sửa nội dung
 
-- Chữ trên slide: `index.html` (mỗi slide là một `<section class="slide">`, có chú thích số slide).
-- Dữ liệu thẻ stakeholder (`SH`), sáu khuyến nghị (`ACTS`) và các thương vụ vòng tròn (`DEALS`): trong `script.js`.
+- Chữ trên slide: `index.html` (mỗi slide là một `<section class="slide">`). Slide morph dùng `data-k` (vị trí theo từng bước) và `data-on` (bật theo bước) — xem chú thích đầu `script.js`.
 - Màu sắc, bố cục: `style.css` (biến màu ở đầu file).
 
 ## Ghi chú về số liệu
