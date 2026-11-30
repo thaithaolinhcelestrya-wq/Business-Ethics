@@ -19,7 +19,16 @@
   let cur = -1, step = 0;
 
   function fit() {
-    stage.style.setProperty('--s', Math.min(innerWidth / W, innerHeight / H));
+    const s = Math.min(innerWidth / W, innerHeight / H);
+    stage.style.setProperty('--s', s);
+    /* timer sits just under the section track (stage y 66) and above the kicker (stage y ~98) */
+    const tm = document.getElementById('timer');
+    if (tm) {
+      const x0 = (innerWidth - W * s) / 2, y0 = (innerHeight - H * s) / 2;
+      tm.style.left = (x0 + 120 * s) + 'px';
+      tm.style.top = (y0 + 68 * s) + 'px';
+      tm.style.transform = 'scale(' + Math.min(1, s) + ')';
+    }
   }
   addEventListener('resize', fit); fit();
 
