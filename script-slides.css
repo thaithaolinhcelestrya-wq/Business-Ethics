@@ -51,13 +51,6 @@
 .pillars .pl1 .ic{font-size:56px;color:var(--blue)}
 .pillars .beam2{position:absolute;left:30px;right:30px;top:20px;height:60px;border-radius:14px;background:var(--yellow);color:#3d2e00;font:900 28px/60px Montserrat;text-align:center}
 
-/* warning signs (6) */
-.signs6{gap:26px}
-.signs6 .card{padding:30px 34px}
-.signs6 .icbox{width:84px;height:84px;font-size:46px;margin-bottom:14px}
-.signs6 h3{font-size:36px;margin-bottom:8px}
-.signs6 p{font-size:25px}
-
 /* IPO / irony */
 .ipo{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
 .race{width:100%;margin-top:26px;overflow:visible}
