@@ -28,6 +28,7 @@ Xem thử trên máy: chỉ cần mở `index.html` bằng Chrome/Edge (không c
 | `F` | Toàn màn hình |
 | `O` | Xem tổng quan tất cả slide |
 | `B` | Màn hình đen (tạm dừng) |
+| `T` / `R` / `H` | Đồng hồ góc trên trái: chạy-dừng / đặt lại / ẩn-hiện (nút −/+ đặt đếm ngược theo phút) |
 
 Remote/clicker thuyết trình dùng được luôn (nó gửi phím PgUp/PgDn). Trên điện thoại/tablet: vuốt trái/phải.
 Có thể mở thẳng một slide bằng `#số`, ví dụ `.../index.html#12`.

@@ -166,7 +166,45 @@
     else if (k === 'b' || k === 'B' || k === '.') black.classList.toggle('on');
     else if (k === 'o' || k === 'O') toggleOverview();
     else if (k === 'Escape') { ov.classList.remove('on'); black.classList.remove('on'); }
+    else if (k === 't' || k === 'T') timer.toggle();
+    else if (k === 'r' || k === 'R') timer.reset();
+    else if (k === 'h' || k === 'H') timer.el.classList.toggle('hide');
   });
+
+  /* ---------- presenter timer (top-left) ----------
+     Counts up by default. −/+ set a countdown in whole minutes; past zero it keeps going in red as overtime. */
+  const timer = (() => {
+    const el = document.getElementById('timer'), out = el.querySelector('.tm-time'), play = el.querySelector('.tm-play');
+    let target = 0, acc = 0, t0 = null, tick = null;           // target: countdown length in ms (0 = count up)
+    const elapsed = () => acc + (t0 === null ? 0 : Date.now() - t0);
+    const fmt = ms => { const s = Math.floor(Math.abs(ms) / 1000); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+    function draw() {
+      const e = elapsed(), left = target - e;
+      out.textContent = target ? (left < 0 ? '+' : '') + fmt(left < 0 ? left : left + 999) : fmt(e);
+      el.classList.toggle('cd', target > 0);
+      el.classList.toggle('warn', target > 0 && left >= 0 && left < 60000);
+      el.classList.toggle('over', target > 0 && left < 0);
+      el.classList.toggle('run', t0 !== null);
+      play.innerHTML = t0 === null ? '&#9654;' : '&#10074;&#10074;';
+    }
+    const api = {
+      el,
+      toggle() {
+        if (t0 === null) { t0 = Date.now(); tick = setInterval(draw, 250); }
+        else { acc = elapsed(); t0 = null; clearInterval(tick); }
+        draw();
+      },
+      reset() { acc = 0; if (t0 !== null) t0 = Date.now(); draw(); },
+      adjust(min) { target = Math.max(0, target + min * 60000); draw(); }
+    };
+    const btn = (sel, fn) => el.querySelector(sel).addEventListener('click', e => { fn(); e.currentTarget.blur(); });
+    btn('.tm-home', () => go(0));
+    btn('.tm-play', api.toggle); btn('.tm-reset', api.reset);
+    btn('.tm-dn', () => api.adjust(-1)); btn('.tm-up', () => api.adjust(1));
+    if (/[?&]end(&|$)/.test(location.search)) el.classList.add('hide');   // keep it out of PDF export
+    draw();
+    return api;
+  })();
 
   /* touch swipe (phones/tablets) */
   let tx = null;
