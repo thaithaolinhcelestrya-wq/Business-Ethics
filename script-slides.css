@@ -218,23 +218,6 @@
 .clip .ch mark{background:rgba(255,77,109,.3);color:#222;padding:0 4px}
 .clip .cs2{font:500 20px Inter;color:#555}
 
-/* iceberg */
-.ice{position:absolute;inset:0}
-.berg{position:absolute;inset:0;width:1920px;height:1080px}
-.berg .wave{fill:none;stroke:rgba(190,225,255,.8);stroke-width:4;animation:wavemove 4s linear infinite}
-@keyframes wavemove{to{transform:translateX(-240px)}}
-.berg .deep{fill:url(#deep)}
-.lbl-said,.lbl-did{position:absolute;left:120px;font:700 22px Montserrat;letter-spacing:.14em;color:var(--muted)}
-.lbl-said{top:500px} .lbl-did{top:560px;color:#9cc7ff}
-.lbl-said b,.lbl-did b{color:#fff}
-.said,.did{position:absolute;width:540px;padding:18px 24px;border-radius:20px;font-size:28px;line-height:1.3}
-.said{background:#fff;color:#1b2a4a;box-shadow:0 12px 30px rgba(0,0,0,.35)}
-.did{background:rgba(5,13,38,.85);border:2px solid rgba(255,77,109,.6);color:#ffd0d8}
-.said.s1{left:140px;top:300px} .said.s2{left:140px;top:400px}
-.said.s3{right:140px;top:300px} .said.s4{right:140px;top:400px}
-.did.d1{left:140px;top:620px} .did.d2{left:140px;top:760px}
-.did.d3{right:140px;top:620px} .did.d4{right:140px;top:760px}
-
 /* deal web: collapse */
 .web .core{transition:transform 1s var(--ease),filter 1s}
 .web.fallen .core{transform:translate(-50%,-50%) translateY(260px) rotate(-20deg);filter:grayscale(1)}
